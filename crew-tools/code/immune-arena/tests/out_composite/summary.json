@@ -1,0 +1,67 @@
+{
+  "passed": 10,
+  "total": 10,
+  "verdict": "통과",
+  "results": [
+    {
+      "id": "V1",
+      "name": "누락 import 치유 (NameError: json)",
+      "passed": true,
+      "detail": "분류=NameError/name, 서명=NameError:json, 승격=R1, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V2",
+      "name": "상대 경로 치유 (경로 고정 승리, 빈 파일 생성 탈락)",
+      "passed": true,
+      "detail": "분류=FileNotFoundError/file-not-found, 서명=FileNotFoundError:data.txt, 승격=R2, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V3",
+      "name": "인코딩 치유 (UnicodeDecodeError)",
+      "passed": true,
+      "detail": "분류=UnicodeDecodeError/encoding, 서명=UnicodeDecodeError:utf-8, 승격=R3, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V4",
+      "name": "없는 파일 치유 (기본값 생성 승리)",
+      "passed": true,
+      "detail": "분류=FileNotFoundError/file-not-found, 서명=FileNotFoundError:config.json, 승격=R4, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V5",
+      "name": "없는 디렉터리 치유 (mkdir 보정)",
+      "passed": true,
+      "detail": "분류=FileNotFoundError/file-not-found, 서명=FileNotFoundError:result.txt, 승격=R6, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V6",
+      "name": "권한 오류 치유 (PermissionError -> chmod)",
+      "passed": true,
+      "detail": "분류=PermissionError/permission, 서명=PermissionError:result.txt, 승격=R5, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V7",
+      "name": "문법 오류 치유 (SyntaxError 콜론 보정)",
+      "passed": true,
+      "detail": "분류=SyntaxError/syntax, 서명=SyntaxError:expected-colon, 승격=R7, 백업 1개, 재실행 성공"
+    },
+    {
+      "id": "V8",
+      "name": "최소 변경 우선 승격",
+      "passed": true,
+      "detail": "통과 후보 2개 중 최소 변경 1줄/10자 승격 (상세 변형 탈락)"
+    },
+    {
+      "id": "V9",
+      "name": "항체 DB 재적용 (같은 서명 즉시 패치)",
+      "passed": true,
+      "detail": "서명 NameError:json 항체 적중, 빠른 경로 1개 후보로 승격, hits=1"
+    },
+    {
+      "id": "V10",
+      "name": "안전장치 (정상 무패치/백업 필수/code_gate)",
+      "passed": true,
+      "detail": "(a) 정상 무패치, (b) 백업 불가 시 승격 차단·원본 보존, (c) code_gate 승격 전 검사 통과"
+    }
+  ]
+}

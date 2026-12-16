@@ -1,0 +1,26 @@
+{
+  "tool": "code_gate.py",
+  "checked_at": "2026-12-16 07:58:11 UTC",
+  "scripts": [
+    {
+      "script": "/home/hatch/workspace/crew-tools/code/tests/fixtures/fx_runtime_fail.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null,
+      "run": {
+        "command": "/usr/bin/python3 /home/hatch/workspace/crew-tools/code/tests/fixtures/fx_runtime_fail.py",
+        "ran": true,
+        "exit_code": 3,
+        "ok": true,
+        "stdout_tail": "",
+        "stderr_tail": "실패\n",
+        "elapsed_s": 0.026,
+        "error": null
+      }
+    }
+  ],
+  "outputs": [],
+  "failures": [],
+  "fail_count": 0,
+  "passed": true
+}

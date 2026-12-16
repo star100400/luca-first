@@ -1,0 +1,20 @@
+{
+  "tool": "immune_arena.py",
+  "script": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v10_healthy/healthy.py",
+  "checked_at": "2026-12-16 08:43:26 UTC",
+  "healthy": true,
+  "healed": true,
+  "failure": null,
+  "antibody_hit": false,
+  "candidates": [],
+  "winner": null,
+  "promoted": false,
+  "promotion_blocked": false,
+  "block_reason": null,
+  "backup_path": null,
+  "gate": null,
+  "post_check": null,
+  "rolled_back": false,
+  "db_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/antibody_db.json",
+  "dry_run": false
+}

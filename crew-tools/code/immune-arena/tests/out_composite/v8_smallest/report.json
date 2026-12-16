@@ -1,0 +1,89 @@
+{
+  "tool": "immune_arena.py",
+  "script": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v8_smallest/needs_os.py",
+  "checked_at": "2026-12-16 08:43:24 UTC",
+  "healthy": false,
+  "healed": true,
+  "failure": {
+    "exit_code": 1,
+    "error_type": "NameError",
+    "error_msg": "name 'os' is not defined. Did you forget to import 'os'?",
+    "category": "name",
+    "line_no": 2,
+    "stderr_tail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v8_smallest/needs_os.py\", line 2, in <module>\n    print('cwd 이름:', os.path.basename(os.getcwd()))\n                       ^^\nNameError: name 'os' is not defined. Did you forget to import 'os'?\n",
+    "stdout_tail": "",
+    "timed_out": false,
+    "signature": "NameError:os"
+  },
+  "antibody_hit": false,
+  "candidates": [
+    {
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "description": "누락 import 추가: import os",
+      "params": {
+        "name": "os",
+        "stmt": "import os",
+        "variant": "minimal"
+      },
+      "diff_lines": 1,
+      "diff_chars": 10,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    },
+    {
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "description": "누락 import 추가(상세 변형): import os",
+      "params": {
+        "name": "os",
+        "stmt": "import os",
+        "variant": "verbose"
+      },
+      "diff_lines": 3,
+      "diff_chars": 68,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    }
+  ],
+  "winner": {
+    "rule_id": "R1",
+    "rule_name": "missing-import",
+    "description": "누락 import 추가: import os",
+    "params": {
+      "name": "os",
+      "stmt": "import os",
+      "variant": "minimal"
+    },
+    "diff_lines": 1,
+    "diff_chars": 10,
+    "passed": true,
+    "exit_code": 0,
+    "test_exit_code": null,
+    "error": null,
+    "source_kind": "arena"
+  },
+  "promoted": true,
+  "promotion_blocked": false,
+  "block_reason": null,
+  "backup_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v8_smallest/needs_os.py.bak.20261216-084324",
+  "gate": {
+    "ran": true,
+    "passed": true,
+    "detail": "[code_gate] PASS — 스크립트 1개, 출력 0개, 실패 0건"
+  },
+  "post_check": {
+    "exit_code": 0,
+    "ok": true,
+    "stdout_tail": "cwd 이름: v8_smallest\n"
+  },
+  "rolled_back": false,
+  "db_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/antibody_db.json",
+  "dry_run": false
+}

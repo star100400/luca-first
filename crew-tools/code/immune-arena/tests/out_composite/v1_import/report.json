@@ -1,0 +1,89 @@
+{
+  "tool": "immune_arena.py",
+  "script": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v1_import/needs_json.py",
+  "checked_at": "2026-12-16 08:43:18 UTC",
+  "healthy": false,
+  "healed": true,
+  "failure": {
+    "exit_code": 1,
+    "error_type": "NameError",
+    "error_msg": "name 'json' is not defined. Did you forget to import 'json'?",
+    "category": "name",
+    "line_no": 3,
+    "stderr_tail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v1_import/needs_json.py\", line 3, in <module>\n    print(json.dumps(data))\n          ^^^^\nNameError: name 'json' is not defined. Did you forget to import 'json'?\n",
+    "stdout_tail": "",
+    "timed_out": false,
+    "signature": "NameError:json"
+  },
+  "antibody_hit": false,
+  "candidates": [
+    {
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "description": "누락 import 추가: import json",
+      "params": {
+        "name": "json",
+        "stmt": "import json",
+        "variant": "minimal"
+      },
+      "diff_lines": 1,
+      "diff_chars": 12,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    },
+    {
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "description": "누락 import 추가(상세 변형): import json",
+      "params": {
+        "name": "json",
+        "stmt": "import json",
+        "variant": "verbose"
+      },
+      "diff_lines": 3,
+      "diff_chars": 70,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    }
+  ],
+  "winner": {
+    "rule_id": "R1",
+    "rule_name": "missing-import",
+    "description": "누락 import 추가: import json",
+    "params": {
+      "name": "json",
+      "stmt": "import json",
+      "variant": "minimal"
+    },
+    "diff_lines": 1,
+    "diff_chars": 12,
+    "passed": true,
+    "exit_code": 0,
+    "test_exit_code": null,
+    "error": null,
+    "source_kind": "arena"
+  },
+  "promoted": true,
+  "promotion_blocked": false,
+  "block_reason": null,
+  "backup_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v1_import/needs_json.py.bak.20261216-084318",
+  "gate": {
+    "ran": true,
+    "passed": true,
+    "detail": "[code_gate] PASS — 스크립트 1개, 출력 0개, 실패 0건"
+  },
+  "post_check": {
+    "exit_code": 0,
+    "ok": true,
+    "stdout_tail": "{\"mode\": \"arena\", \"n\": 7}\n"
+  },
+  "rolled_back": false,
+  "db_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/antibody_db.json",
+  "dry_run": false
+}

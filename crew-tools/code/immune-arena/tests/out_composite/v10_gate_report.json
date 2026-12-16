@@ -1,0 +1,26 @@
+{
+  "tool": "code_gate.py",
+  "checked_at": "2026-12-16 08:43:27 UTC",
+  "scripts": [
+    {
+      "script": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v1_import/needs_json.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null,
+      "run": {
+        "command": "/usr/bin/python3 /home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v1_import/needs_json.py",
+        "ran": true,
+        "exit_code": 0,
+        "ok": true,
+        "stdout_tail": "{\"mode\": \"arena\", \"n\": 7}\n",
+        "stderr_tail": "",
+        "elapsed_s": 0.105,
+        "error": null
+      }
+    }
+  ],
+  "outputs": [],
+  "failures": [],
+  "fail_count": 0,
+  "passed": true
+}

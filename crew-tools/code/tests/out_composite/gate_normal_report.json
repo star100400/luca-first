@@ -1,0 +1,57 @@
+{
+  "tool": "code_gate.py",
+  "checked_at": "2026-12-16 07:58:10 UTC",
+  "scripts": [
+    {
+      "script": "/home/hatch/workspace/crew-tools/code/tests/fixtures/fx_ok.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null,
+      "run": {
+        "command": "/usr/bin/python3 /home/hatch/workspace/crew-tools/code/tests/fixtures/fx_ok.py --outdir /home/hatch/workspace/crew-tools/code/tests/out_composite/gate_normal_out",
+        "ran": true,
+        "exit_code": 0,
+        "ok": true,
+        "stdout_tail": "fx_ok 완료\n",
+        "stderr_tail": "",
+        "elapsed_s": 0.203,
+        "error": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "output": "/home/hatch/workspace/crew-tools/code/tests/out_composite/gate_normal_out/ok_output.webp",
+      "exists": true,
+      "size": 536,
+      "format": "WEBP",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "640x400 RGB"
+    },
+    {
+      "output": "/home/hatch/workspace/crew-tools/code/tests/out_composite/gate_normal_out/ok_output.json",
+      "exists": true,
+      "size": 16,
+      "format": "JSON",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "최상위 타입 dict, 키 1개"
+    },
+    {
+      "output": "/home/hatch/workspace/crew-tools/code/tests/out_composite/gate_normal_out/ok_output.md",
+      "exists": true,
+      "size": 16,
+      "format": "MD",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "1줄, 8자"
+    }
+  ],
+  "failures": [],
+  "fail_count": 0,
+  "passed": true
+}

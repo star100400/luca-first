@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "entries": {
+    "NameError:json": {
+      "signature": "NameError:json",
+      "error_type": "NameError",
+      "category": "name",
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "params": {
+        "name": "json",
+        "stmt": "import json",
+        "variant": "minimal"
+      },
+      "description": "누락 import 추가: import json",
+      "diff": "--- \n+++ \n@@ -1,2 +1,3 @@\n \"\"\"다른 파일이지만 같은 NameError:json 패턴.\"\"\"\n+import json\n payload = json.loads('{\"a\": 1}')",
+      "diff_lines": 1,
+      "diff_chars": 12,
+      "source_script": "another_json.py",
+      "promoted_at": "2026-12-16T08:43:25+0000",
+      "hits": 1,
+      "last_used": null
+    },
+    "FileNotFoundError:data.txt": {
+      "signature": "FileNotFoundError:data.txt",
+      "error_type": "FileNotFoundError",
+      "category": "file-not-found",
+      "rule_id": "R2",
+      "rule_name": "relative-path-anchor",
+      "params": {
+        "path": "data.txt"
+      },
+      "description": "상대 경로 고정: 'data.txt' -> 스크립트 위치 기준",
+      "diff": "--- \n+++ \n@@ -1,3 +1,4 @@\n \"\"\"상대 경로로 data.txt를 읽는 샘플.\"\"\"\n-text = open('data.txt', encoding='utf-8').read().strip()\n+from pathlib import Path\n+text = open((str(Path(__file__).parent / 'data.txt')), encoding='utf-8').read().strip()\n assert text == 'SECRET-42', f'내용 불일치: {text!r}'",
+      "diff_lines": 3,
+      "diff_chars": 170,
+      "source_script": "reader.py",
+      "promoted_at": "2026-12-16T08:43:19+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "UnicodeDecodeError:utf-8": {
+      "signature": "UnicodeDecodeError:utf-8",
+      "error_type": "UnicodeDecodeError",
+      "category": "encoding",
+      "rule_id": "R3",
+      "rule_name": "encoding-fix",
+      "params": {
+        "encoding": "cp949",
+        "errors": "replace"
+      },
+      "description": "인코딩 보정: encoding='cp949', errors='replace'",
+      "diff": "--- \n+++ \n@@ -1,3 +1,3 @@\n \"\"\"인코딩 지정 없이 파일을 읽는 샘플.\"\"\"\n-text = open('msg.txt').read()\n+text = open('msg.txt', encoding='cp949', errors='replace').read()\n assert 'OK' in text, 'OK 마커 없음'",
+      "diff_lines": 2,
+      "diff_chars": 96,
+      "source_script": "read_msg.py",
+      "promoted_at": "2026-12-16T08:43:20+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "FileNotFoundError:config.json": {
+      "signature": "FileNotFoundError:config.json",
+      "error_type": "FileNotFoundError",
+      "category": "file-not-found",
+      "rule_id": "R4",
+      "rule_name": "missing-file-create",
+      "params": {
+        "path": "config.json",
+        "default": "{}"
+      },
+      "description": "없는 파일 'config.json' 기본값('{}')으로 생성",
+      "diff": "--- \n+++ \n@@ -1,2 +1,8 @@\n \"\"\"없는 config.json을 읽는 샘플.\"\"\"\n+# [immune-arena] 없는 파일 기본값 생성\n+from pathlib import Path as _ImmunePath\n+_immune_p = _ImmunePath('config.json')\n+if not _immune_p.exists():\n+    _immune_p.parent.mkdir(parents=True, exist_ok=True)\n+    _immune_p.write_text('{}', encoding='utf-8')\n import json",
+      "diff_lines": 6,
+      "diff_chars": 241,
+      "source_script": "load_config.py",
+      "promoted_at": "2026-12-16T08:43:21+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "FileNotFoundError:result.txt": {
+      "signature": "FileNotFoundError:result.txt",
+      "error_type": "FileNotFoundError",
+      "category": "file-not-found",
+      "rule_id": "R6",
+      "rule_name": "missing-dir-create",
+      "params": {
+        "path": "out/result.txt",
+        "parent": "out"
+      },
+      "description": "없는 디렉터리 생성: 'out'",
+      "diff": "--- \n+++ \n@@ -1,2 +1,4 @@\n \"\"\"없는 out/ 디렉터리에 쓰는 샘플.\"\"\"\n+from pathlib import Path\n+Path('out').mkdir(parents=True, exist_ok=True)\n with open('out/result.txt', 'w', encoding='utf-8') as f:",
+      "diff_lines": 2,
+      "diff_chars": 72,
+      "source_script": "write_out.py",
+      "promoted_at": "2026-12-16T08:43:21+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "PermissionError:result.txt": {
+      "signature": "PermissionError:result.txt",
+      "error_type": "PermissionError",
+      "category": "permission",
+      "rule_id": "R5",
+      "rule_name": "permission-fix",
+      "params": {
+        "path": "result.txt",
+        "variant": "chmod-file"
+      },
+      "description": "권한 복구: chmod 0o644 'result.txt'",
+      "diff": "--- \n+++ \n@@ -1,2 +1,6 @@\n \"\"\"읽기 전용 파일을 덮어쓰는 샘플.\"\"\"\n+try:\n+    __import__('os').chmod('result.txt', 0o644)\n+except Exception:\n+    pass\n with open('result.txt', 'w', encoding='utf-8') as f:",
+      "diff_lines": 4,
+      "diff_chars": 80,
+      "source_script": "overwrite.py",
+      "promoted_at": "2026-12-16T08:43:23+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "SyntaxError:expected-colon": {
+      "signature": "SyntaxError:expected-colon",
+      "error_type": "SyntaxError",
+      "category": "syntax",
+      "rule_id": "R7",
+      "rule_name": "syntax-fix",
+      "params": {
+        "kind": "colon",
+        "line_no": 2
+      },
+      "description": "누락된 콜론 추가 (줄 2)",
+      "diff": "--- \n+++ \n@@ -1,3 +1,3 @@\n \"\"\"콜론 누락 문법 오류 샘플.\"\"\"\n-def main()\n+def main():\n     print('문법 복구 성공')",
+      "diff_lines": 2,
+      "diff_chars": 23,
+      "source_script": "broken_def.py",
+      "promoted_at": "2026-12-16T08:43:23+0000",
+      "hits": 0,
+      "last_used": null
+    },
+    "NameError:os": {
+      "signature": "NameError:os",
+      "error_type": "NameError",
+      "category": "name",
+      "rule_id": "R1",
+      "rule_name": "missing-import",
+      "params": {
+        "name": "os",
+        "stmt": "import os",
+        "variant": "minimal"
+      },
+      "description": "누락 import 추가: import os",
+      "diff": "--- \n+++ \n@@ -1,2 +1,3 @@\n \"\"\"os import 누락 샘플 (최소 변경 검증용).\"\"\"\n+import os\n print('cwd 이름:', os.path.basename(os.getcwd()))",
+      "diff_lines": 1,
+      "diff_chars": 10,
+      "source_script": "needs_os.py",
+      "promoted_at": "2026-12-16T08:43:24+0000",
+      "hits": 0,
+      "last_used": null
+    }
+  }
+}

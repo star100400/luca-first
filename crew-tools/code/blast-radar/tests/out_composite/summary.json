@@ -1,0 +1,67 @@
+{
+  "passed": 10,
+  "total": 10,
+  "verdict": "통과",
+  "results": [
+    {
+      "id": "B1",
+      "name": "import 그래프 정확성 (직접 import 역방향)",
+      "passed": true,
+      "detail": "종료=0, 직접 import=['mid.py', 'tests/test_core.py', 'user.py']"
+    },
+    {
+      "id": "B2",
+      "name": "전이 의존성 (깊이 2 전파)",
+      "passed": true,
+      "detail": "top 깊이=2, 최대 깊이=2, 영향=['core.py', 'mid.py', 'tests/test_core.py', 'tests/test_mid.py', 'top.py', 'user.py']"
+    },
+    {
+      "id": "B3",
+      "name": "함수 호출 지점 탐지 (별칭+속성+메서드)",
+      "passed": true,
+      "detail": "add 호출=['mid.py', 'tests/test_core.py'], ignite 호출=['tests/test_core.py', 'user.py'], compute 호출=['tests/test_mid.py', 'top.py']"
+    },
+    {
+      "id": "B4",
+      "name": "순환 import 안전성",
+      "passed": true,
+      "detail": "종료=0, 영향=['cycle_a.py', 'cycle_b.py']"
+    },
+    {
+      "id": "B5",
+      "name": "문법 오류 파일 내성",
+      "passed": true,
+      "detail": "종료=0, 파일=15, 파싱 오류=['broken.py'], 정의=21"
+    },
+    {
+      "id": "B6",
+      "name": "위험 점수 변별 (허브>리프, 시그니처 가중)",
+      "passed": true,
+      "detail": "허브=55(HIGH), 리프=19(LOW), core=61, core+시그니처=84.6, 시그니처 변경=['add']"
+    },
+    {
+      "id": "B7",
+      "name": "그림자 실행 정상 변경 통과",
+      "passed": true,
+      "detail": "종료=0, 러너=direct, 통과=2, 실패=0, 원본 무결성=True"
+    },
+    {
+      "id": "B8",
+      "name": "그림자 실행 파괴 변경 탐지",
+      "passed": true,
+      "detail": "종료=1, 통과=0, 실패=2, 원본 무결성=True"
+    },
+    {
+      "id": "B9",
+      "name": "그림자 문법 파괴 탐지 (code_gate 연동)",
+      "passed": true,
+      "detail": "종료=1, 문법 ok=False, via=code_gate.py, 원본 무결성=True"
+    },
+    {
+      "id": "B10",
+      "name": "리포트 완전성 + 테스트 선별 + 오류 처리",
+      "passed": true,
+      "detail": "관련 테스트=['tests/test_core.py', 'tests/test_mid.py'], diff에 변경 포함=True, 오류 종료 코드: 함수=2, 파일=2, 교체=2"
+    }
+  ]
+}

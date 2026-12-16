@@ -1,0 +1,97 @@
+{
+  "tool": "blast_radar.py",
+  "command": "analyze",
+  "checked_at": "2026-12-16 08:44:09 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code/blast-radar/tests/fixtures/app",
+  "scan": {
+    "files_scanned": 15,
+    "modules": 15,
+    "import_edges": 10,
+    "definitions": 21,
+    "call_sites": 19,
+    "parse_errors": [
+      {
+        "file": "broken.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      }
+    ]
+  },
+  "target": {
+    "file": "mid.py",
+    "module": "mid",
+    "function": "compute"
+  },
+  "impact": {
+    "direct_importers": [
+      "tests/test_mid.py",
+      "top.py"
+    ],
+    "transitive_importers": [
+      "tests/test_mid.py",
+      "top.py"
+    ],
+    "importer_depth": {
+      "tests/test_mid.py": 1,
+      "top.py": 1
+    },
+    "max_depth": 1,
+    "call_sites": [
+      {
+        "file": "top.py",
+        "lineno": 6,
+        "caller": "main_val",
+        "callee_raw": "mid.compute",
+        "resolved_file": "mid.py",
+        "resolved_qualname": "compute",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "tests/test_mid.py",
+        "lineno": 8,
+        "caller": "test_compute",
+        "callee_raw": "compute",
+        "resolved_file": "mid.py",
+        "resolved_qualname": "compute",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      }
+    ],
+    "possible_call_sites": [],
+    "affected_files": [
+      "mid.py",
+      "tests/test_mid.py",
+      "top.py"
+    ],
+    "related_tests": [
+      "tests/test_mid.py"
+    ],
+    "coverage_ratio": 0.5
+  },
+  "risk": {
+    "score": 33,
+    "level": "MEDIUM",
+    "factors": {
+      "affected_files_points": 12,
+      "direct_importers_points": 10,
+      "call_sites_points": 4,
+      "depth_points": 3,
+      "change_scale_points": 0,
+      "api_break_points": 0,
+      "coverage_gap_points": 4
+    },
+    "inputs": {
+      "affected_files": 3,
+      "direct_importers": 2,
+      "call_sites": 2,
+      "max_depth": 1,
+      "related_tests": 1,
+      "coverage_ratio": 0.5
+    }
+  },
+  "change": null,
+  "shadow": null,
+  "error": null
+}

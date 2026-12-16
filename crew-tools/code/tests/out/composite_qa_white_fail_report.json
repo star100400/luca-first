@@ -1,0 +1,29 @@
+{
+  "tool": "composite_qa.py",
+  "checked_at": "2026-12-16 07:49:36 UTC",
+  "composites": [
+    {
+      "composite": "/home/hatch/workspace/party/characters/images/luca-model-sheet.webp",
+      "exists": true,
+      "size": 531464,
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1600,
+      "mode": "RGB",
+      "resolution_ok": true,
+      "edge_white_ratio": 1.0,
+      "overall_white_ratio": 0.6124,
+      "edge_band_px": 16,
+      "warnings": [],
+      "ok": false,
+      "error": "가장자리 흰 픽셀 비율 100.0% > 실패 기준 25% (흰 배경 잔재 의심)"
+    }
+  ],
+  "cutouts": null,
+  "contact_sheet": null,
+  "failures": [
+    "luca-model-sheet.webp: 가장자리 흰 픽셀 비율 100.0% > 실패 기준 25% (흰 배경 잔재 의심)"
+  ],
+  "fail_count": 1,
+  "passed": false
+}

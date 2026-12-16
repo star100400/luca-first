@@ -1,0 +1,87 @@
+{
+  "tool": "blast_radar.py",
+  "command": "analyze",
+  "checked_at": "2026-12-16 08:42:52 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code/blast-radar/sample_app",
+  "scan": {
+    "files_scanned": 6,
+    "modules": 6,
+    "import_edges": 4,
+    "definitions": 10,
+    "call_sites": 13,
+    "parse_errors": []
+  },
+  "target": {
+    "file": "calc.py",
+    "module": "calc",
+    "function": "add"
+  },
+  "impact": {
+    "direct_importers": [
+      "pricing.py"
+    ],
+    "transitive_importers": [
+      "checkout.py",
+      "pricing.py",
+      "tests/test_checkout.py",
+      "tests/test_pricing.py"
+    ],
+    "importer_depth": {
+      "checkout.py": 2,
+      "pricing.py": 1,
+      "tests/test_checkout.py": 3,
+      "tests/test_pricing.py": 2
+    },
+    "max_depth": 3,
+    "call_sites": [
+      {
+        "file": "pricing.py",
+        "lineno": 8,
+        "caller": "total",
+        "callee_raw": "add",
+        "resolved_file": "calc.py",
+        "resolved_qualname": "add",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      }
+    ],
+    "possible_call_sites": [],
+    "affected_files": [
+      "calc.py",
+      "checkout.py",
+      "pricing.py",
+      "tests/test_checkout.py",
+      "tests/test_pricing.py"
+    ],
+    "related_tests": [
+      "tests/test_checkout.py",
+      "tests/test_pricing.py"
+    ],
+    "coverage_ratio": 1.0
+  },
+  "risk": {
+    "score": 36,
+    "level": "MEDIUM",
+    "factors": {
+      "affected_files_points": 20,
+      "direct_importers_points": 5,
+      "call_sites_points": 2,
+      "depth_points": 9,
+      "change_scale_points": 0,
+      "api_break_points": 0,
+      "coverage_gap_points": 0
+    },
+    "inputs": {
+      "affected_files": 5,
+      "direct_importers": 1,
+      "call_sites": 1,
+      "max_depth": 3,
+      "related_tests": 2,
+      "coverage_ratio": 1.0
+    }
+  },
+  "change": null,
+  "shadow": null,
+  "error": null
+}

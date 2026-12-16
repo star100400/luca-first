@@ -1,0 +1,80 @@
+{
+  "tool": "blast_radar.py",
+  "command": "analyze",
+  "checked_at": "2026-12-16 08:44:09 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code/blast-radar/tests/fixtures/app",
+  "scan": {
+    "files_scanned": 15,
+    "modules": 15,
+    "import_edges": 10,
+    "definitions": 21,
+    "call_sites": 19,
+    "parse_errors": [
+      {
+        "file": "broken.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      }
+    ]
+  },
+  "target": {
+    "file": "cycle_b.py",
+    "module": "cycle_b",
+    "function": null
+  },
+  "impact": {
+    "direct_importers": [
+      "cycle_a.py"
+    ],
+    "transitive_importers": [
+      "cycle_a.py"
+    ],
+    "importer_depth": {
+      "cycle_a.py": 1
+    },
+    "max_depth": 1,
+    "call_sites": [
+      {
+        "file": "cycle_a.py",
+        "lineno": 5,
+        "caller": "fa",
+        "callee_raw": "cycle_b.fb",
+        "resolved_file": "cycle_b.py",
+        "resolved_qualname": "fb",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      }
+    ],
+    "possible_call_sites": [],
+    "affected_files": [
+      "cycle_a.py",
+      "cycle_b.py"
+    ],
+    "related_tests": [],
+    "coverage_ratio": 0.0
+  },
+  "risk": {
+    "score": 33,
+    "level": "MEDIUM",
+    "factors": {
+      "affected_files_points": 8,
+      "direct_importers_points": 5,
+      "call_sites_points": 2,
+      "depth_points": 3,
+      "change_scale_points": 0,
+      "api_break_points": 0,
+      "coverage_gap_points": 15
+    },
+    "inputs": {
+      "affected_files": 2,
+      "direct_importers": 1,
+      "call_sites": 1,
+      "max_depth": 1,
+      "related_tests": 0,
+      "coverage_ratio": 0.0
+    }
+  },
+  "change": null,
+  "shadow": null,
+  "error": null
+}

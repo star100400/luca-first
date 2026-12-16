@@ -1,0 +1,101 @@
+{
+  "tool": "immune_arena.py",
+  "script": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v5_missing_dir/write_out.py",
+  "checked_at": "2026-12-16 08:43:21 UTC",
+  "healthy": false,
+  "healed": true,
+  "failure": {
+    "exit_code": 1,
+    "error_type": "FileNotFoundError",
+    "error_msg": "[Errno 2] No such file or directory: 'out/result.txt'",
+    "category": "file-not-found",
+    "line_no": 2,
+    "stderr_tail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v5_missing_dir/write_out.py\", line 2, in <module>\n    with open('out/result.txt', 'w', encoding='utf-8') as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'out/result.txt'\n",
+    "stdout_tail": "",
+    "timed_out": false,
+    "signature": "FileNotFoundError:result.txt"
+  },
+  "antibody_hit": false,
+  "candidates": [
+    {
+      "rule_id": "R2",
+      "rule_name": "relative-path-anchor",
+      "description": "상대 경로 고정: 'out/result.txt' -> 스크립트 위치 기준",
+      "params": {
+        "path": "out/result.txt"
+      },
+      "diff_lines": 3,
+      "diff_chars": 170,
+      "passed": false,
+      "exit_code": 1,
+      "test_exit_code": null,
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/immune-arena-tkbz1q2a/out/result.txt'",
+      "source_kind": "arena"
+    },
+    {
+      "rule_id": "R4",
+      "rule_name": "missing-file-create",
+      "description": "없는 파일 'out/result.txt' 기본값('')으로 생성",
+      "params": {
+        "path": "out/result.txt",
+        "default": ""
+      },
+      "diff_lines": 6,
+      "diff_chars": 242,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    },
+    {
+      "rule_id": "R6",
+      "rule_name": "missing-dir-create",
+      "description": "없는 디렉터리 생성: 'out'",
+      "params": {
+        "path": "out/result.txt",
+        "parent": "out"
+      },
+      "diff_lines": 2,
+      "diff_chars": 72,
+      "passed": true,
+      "exit_code": 0,
+      "test_exit_code": null,
+      "error": null,
+      "source_kind": "arena"
+    }
+  ],
+  "winner": {
+    "rule_id": "R6",
+    "rule_name": "missing-dir-create",
+    "description": "없는 디렉터리 생성: 'out'",
+    "params": {
+      "path": "out/result.txt",
+      "parent": "out"
+    },
+    "diff_lines": 2,
+    "diff_chars": 72,
+    "passed": true,
+    "exit_code": 0,
+    "test_exit_code": null,
+    "error": null,
+    "source_kind": "arena"
+  },
+  "promoted": true,
+  "promotion_blocked": false,
+  "block_reason": null,
+  "backup_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/v5_missing_dir/write_out.py.bak.20261216-084321",
+  "gate": {
+    "ran": true,
+    "passed": true,
+    "detail": "[code_gate] PASS — 스크립트 1개, 출력 0개, 실패 0건"
+  },
+  "post_check": {
+    "exit_code": 0,
+    "ok": true,
+    "stdout_tail": "쓰기 성공\n"
+  },
+  "rolled_back": false,
+  "db_path": "/home/hatch/workspace/crew-tools/code/immune-arena/tests/out_composite/antibody_db.json",
+  "dry_run": false
+}

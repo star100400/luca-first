@@ -1,0 +1,22 @@
+{
+  "tool": "code_gate.py",
+  "checked_at": "2026-12-16 07:49:24 UTC",
+  "scripts": [
+    {
+      "script": "code_gate.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null
+    },
+    {
+      "script": "composite_qa.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null
+    }
+  ],
+  "outputs": [],
+  "failures": [],
+  "fail_count": 0,
+  "passed": true
+}

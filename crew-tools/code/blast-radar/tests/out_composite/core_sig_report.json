@@ -1,0 +1,163 @@
+{
+  "tool": "blast_radar.py",
+  "command": "analyze",
+  "checked_at": "2026-12-16 08:44:10 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code/blast-radar/tests/fixtures/app",
+  "scan": {
+    "files_scanned": 15,
+    "modules": 15,
+    "import_edges": 10,
+    "definitions": 21,
+    "call_sites": 19,
+    "parse_errors": [
+      {
+        "file": "broken.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      }
+    ]
+  },
+  "target": {
+    "file": "core.py",
+    "module": "core",
+    "function": null
+  },
+  "impact": {
+    "direct_importers": [
+      "mid.py",
+      "tests/test_core.py",
+      "user.py"
+    ],
+    "transitive_importers": [
+      "mid.py",
+      "tests/test_core.py",
+      "tests/test_mid.py",
+      "top.py",
+      "user.py"
+    ],
+    "importer_depth": {
+      "mid.py": 1,
+      "tests/test_core.py": 1,
+      "tests/test_mid.py": 2,
+      "top.py": 2,
+      "user.py": 1
+    },
+    "max_depth": 2,
+    "call_sites": [
+      {
+        "file": "mid.py",
+        "lineno": 6,
+        "caller": "compute",
+        "callee_raw": "plus",
+        "resolved_file": "core.py",
+        "resolved_qualname": "add",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "user.py",
+        "lineno": 6,
+        "caller": "go",
+        "callee_raw": "Engine",
+        "resolved_file": "core.py",
+        "resolved_qualname": "Engine",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "user.py",
+        "lineno": 7,
+        "caller": "go",
+        "callee_raw": "e.ignite",
+        "resolved_file": "core.py",
+        "resolved_qualname": "Engine.ignite",
+        "confidence": "unique-name",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "tests/test_core.py",
+        "lineno": 8,
+        "caller": "test_add",
+        "callee_raw": "core.add",
+        "resolved_file": "core.py",
+        "resolved_qualname": "add",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "tests/test_core.py",
+        "lineno": 11,
+        "caller": "test_ignite",
+        "callee_raw": "core.Engine().ignite",
+        "resolved_file": "core.py",
+        "resolved_qualname": "Engine.ignite",
+        "confidence": "unique-name",
+        "candidates": [],
+        "kind": "call"
+      },
+      {
+        "file": "tests/test_core.py",
+        "lineno": 11,
+        "caller": "test_ignite",
+        "callee_raw": "core.Engine",
+        "resolved_file": "core.py",
+        "resolved_qualname": "Engine",
+        "confidence": "exact",
+        "candidates": [],
+        "kind": "call"
+      }
+    ],
+    "possible_call_sites": [],
+    "affected_files": [
+      "core.py",
+      "mid.py",
+      "tests/test_core.py",
+      "tests/test_mid.py",
+      "top.py",
+      "user.py"
+    ],
+    "related_tests": [
+      "tests/test_core.py",
+      "tests/test_mid.py"
+    ],
+    "coverage_ratio": 0.5
+  },
+  "risk": {
+    "score": 84.6,
+    "level": "CRITICAL",
+    "factors": {
+      "affected_files_points": 24,
+      "direct_importers_points": 15,
+      "call_sites_points": 12,
+      "depth_points": 6,
+      "change_scale_points": 8.6,
+      "api_break_points": 15,
+      "coverage_gap_points": 4
+    },
+    "inputs": {
+      "affected_files": 6,
+      "direct_importers": 3,
+      "call_sites": 6,
+      "max_depth": 2,
+      "related_tests": 2,
+      "coverage_ratio": 0.5
+    }
+  },
+  "change": {
+    "changed_lines": 4,
+    "total_lines": 14,
+    "diff": "--- a/target\n+++ b/target\n@@ -1,8 +1,8 @@\n \"\"\"핵심 연산 모듈.\"\"\"\n \n \n-def add(a, b):\n-    return a + b\n+def add(a, b, extra=0):\n+    return a + b + extra\n \n \n def mul(a, b):",
+    "syntax_ok": true,
+    "syntax_error": null,
+    "removed_defs": [],
+    "added_defs": [],
+    "signature_changed": [
+      "add"
+    ]
+  },
+  "shadow": null,
+  "error": null
+}

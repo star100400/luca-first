@@ -1,0 +1,147 @@
+{
+  "passed": 20,
+  "total": 20,
+  "verdict": "통과",
+  "results": [
+    {
+      "tool": "code_gate",
+      "id": "G1",
+      "name": "문법 오류 스크립트",
+      "passed": true,
+      "detail": "syntax_ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G2",
+      "name": "존재하지 않는 스크립트",
+      "passed": true,
+      "detail": "exists=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G3",
+      "name": "실행 실패 (종료 코드 3)",
+      "passed": true,
+      "detail": "exit_code=3, ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G4",
+      "name": "실행 타임아웃",
+      "passed": true,
+      "detail": "error=타임아웃 2.0s 초과"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G5",
+      "name": "출력 파일 없음",
+      "passed": true,
+      "detail": "exists=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G6",
+      "name": "빈 출력 (0바이트 + 공백 텍스트)",
+      "passed": true,
+      "detail": "empty.ok=False, whitespace.ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G7",
+      "name": "확장자 위조 (PNG->.webp)",
+      "passed": true,
+      "detail": "format=PNG, ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G8",
+      "name": "깨진 JSON",
+      "passed": true,
+      "detail": "ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G9",
+      "name": "깨진 이미지 (절단 JPEG + 절단 WEBP)",
+      "passed": true,
+      "detail": "jpg.ok=False, webp.ok=False"
+    },
+    {
+      "tool": "code_gate",
+      "id": "G10",
+      "name": "정상 통과 (오탐 없음)",
+      "passed": true,
+      "detail": "복합내 정상 실행=True, 정상 출력=True, 정상 전용 종료=0, 기대 종료 코드 일치 종료=0, 복합 종료=1"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C1",
+      "name": "흰 배경 잔재 (순백 + 근백색 246)",
+      "passed": true,
+      "detail": "255 edge=1.0, 246 edge=1.0"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C2",
+      "name": "투명 알파 잔재",
+      "passed": true,
+      "detail": "ok=False, edge_transparent=1.0"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C3",
+      "name": "경고 구간 (경고만, 판정 통과)",
+      "passed": true,
+      "detail": "edge=0.1235, warnings=1"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C4",
+      "name": "깨진/위조 이미지 (절단 + 텍스트 + PNG 위조)",
+      "passed": true,
+      "detail": "절단 ok=False, 텍스트 ok=False, 위조 ok=False (format=PNG)"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C5",
+      "name": "해상도 부족",
+      "passed": true,
+      "detail": "320x200, ok=False"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C6",
+      "name": "없는 파일",
+      "passed": true,
+      "detail": "exists=False"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C7",
+      "name": "0바이트 파일",
+      "passed": true,
+      "detail": "ok=False"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C8",
+      "name": "인원 수 불일치 (62 vs 61)",
+      "passed": true,
+      "detail": "count=61, ok=False"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C9",
+      "name": "컨택트 시트 저장 실패 처리",
+      "passed": true,
+      "detail": "종료=1, 리포트 존재=True, sheet.ok=False"
+    },
+    {
+      "tool": "composite_qa",
+      "id": "C10",
+      "name": "정상 통과 (실자산 + 인원 일치 + 시트 생성)",
+      "passed": true,
+      "detail": "복합내 실자산=True, 정상 전용 종료=0, 전원 ok=True, 인원 일치=True, 시트 유효=True, 복합 종료=1"
+    }
+  ]
+}

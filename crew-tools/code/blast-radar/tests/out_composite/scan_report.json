@@ -1,0 +1,25 @@
+{
+  "tool": "blast_radar.py",
+  "command": "scan",
+  "checked_at": "2026-12-16 08:44:07 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code/blast-radar/tests/fixtures/app",
+  "scan": {
+    "files_scanned": 15,
+    "modules": 15,
+    "import_edges": 10,
+    "definitions": 21,
+    "call_sites": 19,
+    "parse_errors": [
+      {
+        "file": "broken.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      }
+    ]
+  },
+  "target": null,
+  "impact": null,
+  "risk": null,
+  "change": null,
+  "shadow": null,
+  "error": null
+}

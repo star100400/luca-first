@@ -1,0 +1,35 @@
+{
+  "tool": "composite_qa.py",
+  "checked_at": "2026-12-16 07:58:14 UTC",
+  "composites": [
+    {
+      "composite": "/home/hatch/workspace/party/characters/images/lulu-crew-group-photo-62.webp",
+      "exists": true,
+      "size": 1061864,
+      "format": "WEBP",
+      "width": 2288,
+      "height": 1088,
+      "mode": "RGB",
+      "resolution_ok": true,
+      "edge_white_ratio": 0.0085,
+      "overall_white_ratio": 0.0338,
+      "edge_band_px": 10,
+      "edge_transparent_ratio": null,
+      "overall_transparent_ratio": null,
+      "warnings": [],
+      "ok": true,
+      "error": null
+    }
+  ],
+  "cutouts": null,
+  "contact_sheet": {
+    "path": "/home/hatch/workspace/crew-tools/code/tests/fixtures",
+    "ok": false,
+    "error": "컨택트 시트 저장 실패: ValueError: unknown file extension: "
+  },
+  "failures": [
+    "컨택트 시트 생성 실패: 컨택트 시트 저장 실패: ValueError: unknown file extension: "
+  ],
+  "fail_count": 1,
+  "passed": false
+}

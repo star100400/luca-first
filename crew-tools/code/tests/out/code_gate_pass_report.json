@@ -1,0 +1,57 @@
+{
+  "tool": "code_gate.py",
+  "checked_at": "2026-12-16 07:56:29 UTC",
+  "scripts": [
+    {
+      "script": "tests/ok_script.py",
+      "exists": true,
+      "syntax_ok": true,
+      "syntax_error": null,
+      "run": {
+        "command": "/usr/bin/python3 tests/ok_script.py --outdir tests/out",
+        "ran": true,
+        "exit_code": 0,
+        "ok": true,
+        "stdout_tail": "ok_script: 출력 3종 생성 완료\n",
+        "stderr_tail": "",
+        "elapsed_s": 0.283,
+        "error": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "output": "tests/out/ok_output.webp",
+      "exists": true,
+      "size": 200,
+      "format": "WEBP",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "320x200 RGB"
+    },
+    {
+      "output": "tests/out/ok_output.json",
+      "exists": true,
+      "size": 36,
+      "format": "JSON",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "최상위 타입 dict, 키 2개"
+    },
+    {
+      "output": "tests/out/ok_output.md",
+      "exists": true,
+      "size": 38,
+      "format": "MD",
+      "format_ok": true,
+      "ok": true,
+      "error": null,
+      "detail": "3줄, 18자"
+    }
+  ],
+  "failures": [],
+  "fail_count": 0,
+  "passed": true
+}

@@ -1,0 +1,37 @@
+{
+  "tool": "blast_radar.py",
+  "command": "scan",
+  "checked_at": "2026-12-16 08:42:59 UTC",
+  "root": "/home/hatch/workspace/crew-tools/code",
+  "scan": {
+    "files_scanned": 52,
+    "modules": 52,
+    "import_edges": 0,
+    "definitions": 226,
+    "call_sites": 2503,
+    "parse_errors": [
+      {
+        "file": "tests/bad_syntax.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      },
+      {
+        "file": "tests/fixtures/fx_bad_syntax.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      },
+      {
+        "file": "blast-radar/tests/fixtures/app/broken.py",
+        "error": "SyntaxError: invalid syntax (line 4)"
+      },
+      {
+        "file": "blast-radar/tests/fixtures/changes/core_syntax.py",
+        "error": "SyntaxError: '(' was never closed (line 4)"
+      }
+    ]
+  },
+  "target": null,
+  "impact": null,
+  "risk": null,
+  "change": null,
+  "shadow": null,
+  "error": null
+}
