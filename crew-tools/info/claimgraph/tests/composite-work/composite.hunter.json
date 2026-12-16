@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim": "운동은 수면 질을 20% 개선한다[1]",
+      "sources": [
+        "https://example.org/kim2020"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C2",
+      "claim": "카페인은 수면을 방해한다[3].",
+      "sources": [
+        "https://example.org/park2019"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C3",
+      "claim": "규칙적 운동은 수면 질을 20% 개선한다[1].",
+      "sources": [
+        "https://example.org/kim2020"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C4",
+      "claim": "운동은 수면 질 개선에 효과적이다[1].",
+      "sources": [
+        "https://example.org/kim2020"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C5",
+      "claim": "운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].",
+      "sources": [
+        "https://example.org/lee2021"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "부분지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C6",
+      "claim": "카페인은 수면을 방해하지 않는다[3].",
+      "sources": [
+        "https://example.org/park2019"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "반박",
+      "single_source": true
+    },
+    {
+      "claim_id": "C7",
+      "claim": "수면 연구 분야에서는 Kim의 연구[4]가 자주 인용된다",
+      "sources": [
+        "https://example.org/kim-review"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "언급",
+      "single_source": true
+    },
+    {
+      "claim_id": "C8",
+      "claim": "운동은 암 발생률을 낮춘다[5].",
+      "sources": [
+        "https://example.org/choi2022"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "문맥이탈",
+      "single_source": true
+    },
+    {
+      "claim_id": "C9",
+      "claim": "규칙적인 운동은 심혈관 건강에 좋다[^a].",
+      "sources": [
+        "https://example.org/who"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C10",
+      "claim": "성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide).",
+      "sources": [
+        "https://example.org/who-guide"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "언급",
+      "single_source": true
+    },
+    {
+      "claim_id": "C11",
+      "claim": "수면 부족은 집중력을 낮춘다[6].",
+      "sources": [
+        "https://example.org/a"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C12",
+      "claim": "성인 수면 권장량은 7시간이다[8].",
+      "sources": [
+        "https://example.org/jung2018"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C13",
+      "claim": "성인 수면 권장량은 9시간이다[9].",
+      "sources": [
+        "https://example.org/han2023"
+      ],
+      "source_count": 1,
+      "claimgraph_status": "지지",
+      "single_source": true
+    },
+    {
+      "claim_id": "C14",
+      "claim": "스마트폰 사용은 청소년 우울감을 높인다.",
+      "sources": [],
+      "source_count": 0,
+      "claimgraph_status": "근거없음"
+    }
+  ]
+}

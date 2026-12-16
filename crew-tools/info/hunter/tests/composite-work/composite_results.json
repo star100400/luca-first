@@ -1,0 +1,492 @@
+{
+  "results": [
+    {
+      "claim_id": "V1",
+      "claim": "MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 1,
+          "findings": "철회 공지 확인",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "철회 공지 확인",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "철회 공지 확인",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "철회 공지 확인",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "철회 공지 확인",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": true,
+        "corrected": false,
+        "detail": "Crossref update-to: retraction; OpenAlex is_retracted=true"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 0,
+        "failed": 1,
+        "detail": "후속 연구에서 연관성 미확인"
+      },
+      "source_corroboration": {
+        "independent_sources": 1,
+        "detail": "철회 논문 단독"
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V2",
+      "claim": "2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진한다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "해당 논문·DOI를 찾을 수 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "해당 논문·DOI를 찾을 수 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "해당 논문·DOI를 찾을 수 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "해당 논문·DOI를 찾을 수 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "해당 논문·DOI를 찾을 수 없음",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "not_found": true,
+        "verdict": "not_found",
+        "detail": "Crossref·OpenAlex 양쪽 미발견"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 0,
+        "failed": 0,
+        "detail": "원 연구 자체가 미확인"
+      },
+      "source_corroboration": {
+        "independent_sources": 0,
+        "detail": "독립 출처 없음"
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V3",
+      "claim": "지구는 태양 주위를 공전하며 공전 주기는 약 365.25일이다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 6,
+          "supporting_hits": 5,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "detail": "철회·정정 기록 없음"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "해당 없음",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 4,
+        "failed": 0,
+        "detail": "독립 관측 다수 일치"
+      },
+      "source_corroboration": {
+        "independent_sources": 5,
+        "detail": "천문 기관·교과서 다수"
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V4",
+      "claim": "복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨된다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 1,
+          "findings": "당첨 확률 통계와 모순",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "당첨 확률 통계와 모순",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "당첨 확률 통계와 모순",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "당첨 확률 통계와 모순",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "당첨 확률 통계와 모순",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "detail": "논문 주장 아님"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "로또 1등 확률 약 814만분의 1",
+        "contradicts": true,
+        "detail": "당첨자만 인터뷰한 생존자 편향. 기저율상 '대부분 쉽게 당첨'은 거짓"
+      },
+      "replication_check": {
+        "checked": false,
+        "successful": 0,
+        "failed": 0,
+        "detail": ""
+      },
+      "source_corroboration": {
+        "independent_sources": 2,
+        "detail": "인터뷰 기사 2건뿐"
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V5",
+      "claim": "특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "독립 corroboration 없음, 반박 자료도 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "독립 corroboration 없음, 반박 자료도 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "독립 corroboration 없음, 반박 자료도 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "독립 corroboration 없음, 반박 자료도 없음",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "독립 corroboration 없음, 반박 자료도 없음",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "detail": "논문 주장 아님"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": "기저율 자료 미확인"
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 0,
+        "failed": 0,
+        "detail": "재현 연구 없음"
+      },
+      "source_corroboration": {
+        "independent_sources": 1,
+        "detail": "블로그 체험담 1건뿐",
+        "single_source": true
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V6",
+      "claim": "무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 1,
+          "findings": "대규모 재현 프로젝트에서 효과 미재현",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "대규모 재현 프로젝트에서 효과 미재현",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "대규모 재현 프로젝트에서 효과 미재현",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "대규모 재현 프로젝트에서 효과 미재현",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 4,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "대규모 재현 프로젝트에서 효과 미재현",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "detail": "철회 기록 없음"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 0,
+        "failed": 3,
+        "detail": "Registered Replication Reports 등에서 재현 실패 3건, 성공 0건"
+      },
+      "source_corroboration": {
+        "independent_sources": 3,
+        "detail": "원 연구 3건"
+      },
+      "network_failures": []
+    },
+    {
+      "claim_id": "V10",
+      "claim": "새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 2,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "탐색 도중 네트워크 차단",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": false,
+        "retracted": false,
+        "corrected": false,
+        "detail": "조회 실패"
+      },
+      "base_rate_check": {
+        "checked": false,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": false,
+        "successful": 0,
+        "failed": 0,
+        "detail": ""
+      },
+      "source_corroboration": {
+        "independent_sources": 2,
+        "detail": ""
+      },
+      "network_failures": [
+        "Crossref/OpenAlex 조회 타임아웃",
+        "검색 API 차단"
+      ]
+    }
+  ]
+}

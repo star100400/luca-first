@@ -1,0 +1,417 @@
+{
+  "tool": "claimgraph",
+  "version": "1.0.0",
+  "source": "/home/hatch/workspace/crew-tools/info/claimgraph/tests/composite-work/composite.md",
+  "health": {
+    "score": 51.9,
+    "grade": "C",
+    "notes": [
+      "근거없음 주장 1/14건 (-2)",
+      "문맥이탈 주장 1건 (-8)",
+      "반박 주장 1건 (-6)",
+      "순환 인용 1건 (-10)",
+      "모순 쌍 2건 (-12)",
+      "단일출처 의존 주장 비율 93% (-10)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "운동은 수면 질을 20% 개선한다[1]",
+      "line": 8,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S2",
+          "label": "[1]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.85,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "수치 일치",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "카페인은 수면을 방해한다[3].",
+      "line": 8,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S4",
+          "label": "[3]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.75,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "규칙적 운동은 수면 질을 20% 개선한다[1].",
+      "line": 9,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S2",
+          "label": "[1]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.85,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 0.80",
+            "수치 일치",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "운동은 수면 질 개선에 효과적이다[1].",
+      "line": 10,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S2",
+          "label": "[1]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.75,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 0.75",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].",
+      "line": 11,
+      "section": "분석",
+      "status": "부분지지",
+      "links": [
+        {
+          "source": "S3",
+          "label": "[2]",
+          "kind": "번호인용",
+          "stance": "부분지지",
+          "confidence": 0.7,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 0.50",
+            "한정/부분 표현 존재"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "카페인은 수면을 방해하지 않는다[3].",
+      "line": 12,
+      "section": "분석",
+      "status": "반박",
+      "links": [
+        {
+          "source": "S4",
+          "label": "[3]",
+          "kind": "번호인용",
+          "stance": "반박",
+          "confidence": 0.8,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "주장과 근거의 극성(부정 여부) 불일치"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "수면 연구 분야에서는 Kim의 연구[4]가 자주 인용된다",
+      "line": 13,
+      "section": "분석",
+      "status": "언급",
+      "links": [
+        {
+          "source": "S5",
+          "label": "[4]",
+          "kind": "번호인용",
+          "stance": "언급",
+          "confidence": 0.65,
+          "reasons": [
+            "단순 언급/소개 맥락, 근거 본문 없음"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "운동은 암 발생률을 낮춘다[5].",
+      "line": 14,
+      "section": "분석",
+      "status": "문맥이탈",
+      "links": [
+        {
+          "source": "S6",
+          "label": "[5]",
+          "kind": "번호인용",
+          "stance": "문맥이탈",
+          "confidence": 0.75,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 0.00",
+            "근거 본문이 주장 주제와 겹치지 않음 — 인용이 주장을 뒷받침하지 않음"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "규칙적인 운동은 심혈관 건강에 좋다[^a].",
+      "line": 15,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S1",
+          "label": "[^a]",
+          "kind": "각주",
+          "stance": "지지",
+          "confidence": 0.75,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 0.80",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide).",
+      "line": 16,
+      "section": "분석",
+      "status": "언급",
+      "links": [
+        {
+          "source": "S11",
+          "label": "WHO 가이드라인",
+          "kind": "인라인링크",
+          "stance": "언급",
+          "confidence": 0.45,
+          "reasons": [
+            "근거 본문(스니펫/인용문) 없음 — 지지 여부 검증 불가, 언급으로 분류"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "수면 부족은 집중력을 낮춘다[6].",
+      "line": 17,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S7",
+          "label": "[6]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.75,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "성인 수면 권장량은 7시간이다[8].",
+      "line": 18,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S9",
+          "label": "[8]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.85,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "수치 일치",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "성인 수면 권장량은 9시간이다[9].",
+      "line": 19,
+      "section": "분석",
+      "status": "지지",
+      "links": [
+        {
+          "source": "S10",
+          "label": "[9]",
+          "kind": "번호인용",
+          "stance": "지지",
+          "confidence": 0.85,
+          "reasons": [
+            "근거(출처 스니펫) 토큰 겹침 1.00",
+            "수치 일치",
+            "근거가 주장 내용을 충분히 포함"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "스마트폰 사용은 청소년 우울감을 높인다.",
+      "line": 20,
+      "section": "분석",
+      "status": "근거없음",
+      "links": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "label": "[^a]",
+      "url": "https://example.org/who",
+      "doi": null,
+      "snippet": "규칙적인 운동은 심혈관 건강을 개선한다",
+      "cites": []
+    },
+    {
+      "id": "S2",
+      "label": "[1]",
+      "url": "https://example.org/kim2020",
+      "doi": null,
+      "snippet": "운동은 수면 질을 20% 개선한다",
+      "cites": []
+    },
+    {
+      "id": "S3",
+      "label": "[2]",
+      "url": "https://example.org/lee2021",
+      "doi": null,
+      "snippet": "운동은 수면 질 개선과 관련이 있다",
+      "cites": []
+    },
+    {
+      "id": "S4",
+      "label": "[3]",
+      "url": "https://example.org/park2019",
+      "doi": null,
+      "snippet": "카페인은 수면을 방해한다",
+      "cites": []
+    },
+    {
+      "id": "S5",
+      "label": "[4]",
+      "url": "https://example.org/kim-review",
+      "doi": null,
+      "snippet": null,
+      "cites": []
+    },
+    {
+      "id": "S6",
+      "label": "[5]",
+      "url": "https://example.org/choi2022",
+      "doi": null,
+      "snippet": "근육량 증가 훈련은 근력을 높인다",
+      "cites": []
+    },
+    {
+      "id": "S7",
+      "label": "[6]",
+      "url": "https://example.org/a",
+      "doi": null,
+      "snippet": "수면 부족은 집중력을 낮춘다",
+      "cites": [
+        "S8"
+      ]
+    },
+    {
+      "id": "S8",
+      "label": "[7]",
+      "url": "https://example.org/b",
+      "doi": null,
+      "snippet": "수면 부족은 집중력을 낮춘다",
+      "cites": [
+        "S7"
+      ]
+    },
+    {
+      "id": "S9",
+      "label": "[8]",
+      "url": "https://example.org/jung2018",
+      "doi": null,
+      "snippet": "성인 수면 권장량은 7시간이다",
+      "cites": []
+    },
+    {
+      "id": "S10",
+      "label": "[9]",
+      "url": "https://example.org/han2023",
+      "doi": null,
+      "snippet": "성인 수면 권장량은 9시간이다",
+      "cites": []
+    },
+    {
+      "id": "S11",
+      "label": "WHO 가이드라인",
+      "url": "https://example.org/who-guide",
+      "doi": null,
+      "snippet": null,
+      "cites": []
+    }
+  ],
+  "cycles": [
+    [
+      "S7",
+      "S8"
+    ]
+  ],
+  "contradictions": [
+    {
+      "a": "C2",
+      "b": "C6",
+      "reason": "극성(부정) 충돌 (주제 유사도 1.00)"
+    },
+    {
+      "a": "C12",
+      "b": "C13",
+      "reason": "수치 충돌 (주제 유사도 0.50)"
+    }
+  ],
+  "single_source_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13"
+  ],
+  "hhi": 0.12426035502958582
+}

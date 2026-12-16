@@ -1,0 +1,793 @@
+{
+  "tool": "falsification-hunter",
+  "version": "1.0.0",
+  "kind": "hunter_mission",
+  "created_at": "2026-12-16 17:46 KST",
+  "source_file": "/home/hatch/workspace/crew-tools/info/claimgraph/tests/composite-work/composite.hunter.json",
+  "claim_count": 14,
+  "missions": [
+    {
+      "claim_id": "C1",
+      "claim": "운동은 수면 질을 20% 개선한다[1]",
+      "claim_types": [
+        "statistical"
+      ],
+      "falsification_condition": "「운동은 수면 질을 20% 개선한다[1]」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장이 전제하는 비율과 모순되는 기저율(base rate) 통계, 또는 표본 선택 편향을 보여주는 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"운동은 수면 질을 20% 개선한다[1]\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"운동은 수면 질을 20% 개선한다[1]\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"운동은 수면 질을 20% 개선한다[1]\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"운동은 수면 질을 20% 개선한다[1]\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"운동은 수면 질을 20% 개선한다[1]\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가",
+        "base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/kim2020"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C2",
+      "claim": "카페인은 수면을 방해한다[3].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「카페인은 수면을 방해한다[3].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"카페인은 수면을 방해한다[3].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"카페인은 수면을 방해한다[3].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"카페인은 수면을 방해한다[3].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"카페인은 수면을 방해한다[3].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"카페인은 수면을 방해한다[3].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/park2019"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C3",
+      "claim": "규칙적 운동은 수면 질을 20% 개선한다[1].",
+      "claim_types": [
+        "statistical"
+      ],
+      "falsification_condition": "「규칙적 운동은 수면 질을 20% 개선한다[1].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장이 전제하는 비율과 모순되는 기저율(base rate) 통계, 또는 표본 선택 편향을 보여주는 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"규칙적 운동은 수면 질을 20% 개선한다[1].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"규칙적 운동은 수면 질을 20% 개선한다[1].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"규칙적 운동은 수면 질을 20% 개선한다[1].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"규칙적 운동은 수면 질을 20% 개선한다[1].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"규칙적 운동은 수면 질을 20% 개선한다[1].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가",
+        "base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/kim2020"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C4",
+      "claim": "운동은 수면 질 개선에 효과적이다[1].",
+      "claim_types": [
+        "causal",
+        "replication_sensitive"
+      ],
+      "falsification_condition": "「운동은 수면 질 개선에 효과적이다[1].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"운동은 수면 질 개선에 효과적이다[1].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"운동은 수면 질 개선에 효과적이다[1].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"운동은 수면 질 개선에 효과적이다[1].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"운동은 수면 질 개선에 효과적이다[1].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"운동은 수면 질 개선에 효과적이다[1].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/kim2020"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C5",
+      "claim": "운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"운동은 일부 집단에서 수면 질을 부분적으로 개선한다[2].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/lee2021"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "부분지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C6",
+      "claim": "카페인은 수면을 방해하지 않는다[3].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「카페인은 수면을 방해하지 않는다[3].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"카페인은 수면을 방해하지 않는다[3].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"카페인은 수면을 방해하지 않는다[3].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"카페인은 수면을 방해하지 않는다[3].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"카페인은 수면을 방해하지 않는다[3].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"카페인은 수면을 방해하지 않는다[3].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/park2019"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "반박",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C7",
+      "claim": "수면 연구 분야에서는 Kim의 연구[4]가 자주 인용된다",
+      "claim_types": [
+        "statistical",
+        "replication_sensitive"
+      ],
+      "falsification_condition": "「수면 연구 분야에서는 Kim의 연구[4]가 자주 인용」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 주장이 전제하는 비율과 모순되는 기저율(base rate) 통계, 또는 표본 선택 편향을 보여주는 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"수면 연구 분야에서는 Kim의 연구[4]가 자주 인용\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"수면 연구 분야에서는 Kim의 연구[4]가 자주 인용\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"수면 연구 분야에서는 Kim의 연구[4]가 자주 인용\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"수면 연구 분야에서는 Kim의 연구[4]가 자주 인용\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"수면 연구 분야에서는 Kim의 연구[4]가 자주 인용\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가",
+        "base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/kim-review"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "언급",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C8",
+      "claim": "운동은 암 발생률을 낮춘다[5].",
+      "claim_types": [
+        "causal"
+      ],
+      "falsification_condition": "「운동은 암 발생률을 낮춘다[5].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"운동은 암 발생률을 낮춘다[5].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"운동은 암 발생률을 낮춘다[5].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"운동은 암 발생률을 낮춘다[5].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"운동은 암 발생률을 낮춘다[5].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"운동은 암 발생률을 낮춘다[5].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/choi2022"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "문맥이탈",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C9",
+      "claim": "규칙적인 운동은 심혈관 건강에 좋다[^a].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「규칙적인 운동은 심혈관 건강에 좋다[^a].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"규칙적인 운동은 심혈관 건강에 좋다[^a].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"규칙적인 운동은 심혈관 건강에 좋다[^a].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"규칙적인 운동은 심혈관 건강에 좋다[^a].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"규칙적인 운동은 심혈관 건강에 좋다[^a].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"규칙적인 운동은 심혈관 건강에 좋다[^a].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/who"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C10",
+      "claim": "성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide).",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://e」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"성인 운동 권고량은 주 150분이다[WHO 가이드라인](https://example.org/who-guide\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/who-guide"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "언급",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C11",
+      "claim": "수면 부족은 집중력을 낮춘다[6].",
+      "claim_types": [
+        "causal"
+      ],
+      "falsification_condition": "「수면 부족은 집중력을 낮춘다[6].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"수면 부족은 집중력을 낮춘다[6].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"수면 부족은 집중력을 낮춘다[6].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"수면 부족은 집중력을 낮춘다[6].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"수면 부족은 집중력을 낮춘다[6].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"수면 부족은 집중력을 낮춘다[6].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/a"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C12",
+      "claim": "성인 수면 권장량은 7시간이다[8].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「성인 수면 권장량은 7시간이다[8].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"성인 수면 권장량은 7시간이다[8].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"성인 수면 권장량은 7시간이다[8].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"성인 수면 권장량은 7시간이다[8].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"성인 수면 권장량은 7시간이다[8].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"성인 수면 권장량은 7시간이다[8].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/jung2018"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C13",
+      "claim": "성인 수면 권장량은 9시간이다[9].",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「성인 수면 권장량은 9시간이다[9].」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"성인 수면 권장량은 9시간이다[9].\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"성인 수면 권장량은 9시간이다[9].\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"성인 수면 권장량은 9시간이다[9].\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"성인 수면 권장량은 9시간이다[9].\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"성인 수면 권장량은 9시간이다[9].\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "sources": [
+          "https://example.org/han2023"
+        ],
+        "source_count": 1,
+        "claimgraph_status": "지지",
+        "single_source": true
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "C14",
+      "claim": "스마트폰 사용은 청소년 우울감을 높인다.",
+      "claim_types": [
+        "causal"
+      ],
+      "falsification_condition": "「스마트폰 사용은 청소년 우울감을 높인다.」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"스마트폰 사용은 청소년 우울감을 높인다.\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"스마트폰 사용은 청소년 우울감을 높인다.\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"스마트폰 사용은 청소년 우울감을 높인다.\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"스마트폰 사용은 청소년 우울감을 높인다.\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"스마트폰 사용은 청소년 우울감을 높인다.\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [],
+      "metadata": {
+        "sources": [],
+        "source_count": 0,
+        "claimgraph_status": "근거없음"
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    }
+  ],
+  "result_schema_hint": {
+    "claim_id": "임무의 claim_id",
+    "attempts": [
+      {
+        "query_type": "negation|alternative|base_rate|retraction|replication_failure",
+        "query": "실제 사용한 쿼리",
+        "searched_count": 0,
+        "supporting_hits": 0,
+        "refuting_hits": 0,
+        "findings": "발견 요약",
+        "evidence_urls": [
+          "https://..."
+        ]
+      }
+    ],
+    "retraction": {
+      "checked": true,
+      "retracted": false,
+      "corrected": false,
+      "detail": ""
+    },
+    "base_rate_check": {
+      "checked": true,
+      "actual_base_rate": "",
+      "contradicts": false,
+      "detail": ""
+    },
+    "replication_check": {
+      "checked": true,
+      "successful": 0,
+      "failed": 0,
+      "detail": ""
+    },
+    "source_corroboration": {
+      "independent_sources": 0,
+      "detail": ""
+    },
+    "network_failures": [
+      "실패한 조회 설명"
+    ]
+  }
+}

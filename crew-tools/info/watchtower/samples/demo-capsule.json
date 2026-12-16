@@ -1,0 +1,295 @@
+{
+  "tool": "claim-watchtower",
+  "version": "1.0.0",
+  "kind": "reproducibility_capsule",
+  "capsule_created_at": "2026-12-16 17:43:11 KST",
+  "scope": "전체 레지스트리",
+  "claim_count": 3,
+  "claims": [
+    {
+      "claim": {
+        "id": 1,
+        "claim_text": "Example Domain 페이지가 존재한다",
+        "evidence_url": "https://example.com",
+        "evidence_file": null,
+        "doi": null,
+        "volatility": "low",
+        "report": "실전데모보고서",
+        "valid_from": "2026-12-16",
+        "valid_until": "2027-03-16",
+        "baseline_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af",
+        "baseline_at": "2026-12-16 17:42:57 KST",
+        "status": "ok",
+        "last_checked_at": "2026-12-16 17:43:04 KST",
+        "last_batch": "d463bc88ca35",
+        "created_at": "2026-12-16 17:42:57 KST",
+        "updated_at": "2026-12-16 17:43:04 KST",
+        "volatility_label": "저",
+        "status_label": "정상"
+      },
+      "snapshots": [
+        {
+          "id": 1,
+          "claim_id": 1,
+          "fetched_at": "2026-12-16 17:42:57 KST",
+          "source": "https://example.com",
+          "http_status": 200,
+          "raw_hash": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+          "norm_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af",
+          "content_len": 577,
+          "error": null,
+          "is_baseline": 1
+        },
+        {
+          "id": 3,
+          "claim_id": 1,
+          "fetched_at": "2026-12-16 17:43:04 KST",
+          "source": "https://example.com",
+          "http_status": 200,
+          "raw_hash": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+          "norm_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af",
+          "content_len": 577,
+          "error": null,
+          "is_baseline": 0
+        }
+      ],
+      "verification_log": [
+        {
+          "id": 1,
+          "claim_id": 1,
+          "batch": "d463bc88ca35",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "expiry",
+          "result": "ok",
+          "detail": "유효기간 내: valid_until=2027-03-16, 검사일=2026-12-16",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 2,
+          "claim_id": 1,
+          "batch": "d463bc88ca35",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "link",
+          "result": "ok",
+          "detail": "근거 접근 정상 (https://example.com)",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 3,
+          "claim_id": 1,
+          "batch": "d463bc88ca35",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "hash",
+          "result": "ok",
+          "detail": "정규화 해시 일치 (공백 등 사소한 차이는 무시됨)",
+          "old_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af",
+          "new_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af"
+        },
+        {
+          "id": 4,
+          "claim_id": 1,
+          "batch": "d463bc88ca35",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "retraction",
+          "result": "skipped",
+          "detail": "DOI 없음 — 철회 검사 대상 아님",
+          "old_hash": null,
+          "new_hash": null
+        }
+      ]
+    },
+    {
+      "claim": {
+        "id": 2,
+        "claim_text": "없는 페이지의 수치를 인용한다",
+        "evidence_url": "https://example.com/watchtower-no-such-page-404",
+        "evidence_file": null,
+        "doi": null,
+        "volatility": "medium",
+        "report": "실전데모보고서",
+        "valid_from": "2026-12-16",
+        "valid_until": "2027-01-15",
+        "baseline_hash": null,
+        "baseline_at": null,
+        "status": "dead",
+        "last_checked_at": "2026-12-16 17:43:04 KST",
+        "last_batch": "b25cc74320f3",
+        "created_at": "2026-12-16 17:43:00 KST",
+        "updated_at": "2026-12-16 17:43:04 KST",
+        "volatility_label": "중",
+        "status_label": "링크 사망"
+      },
+      "snapshots": [
+        {
+          "id": 2,
+          "claim_id": 2,
+          "fetched_at": "2026-12-16 17:43:00 KST",
+          "source": "https://example.com/watchtower-no-such-page-404",
+          "http_status": 404,
+          "raw_hash": null,
+          "norm_hash": null,
+          "content_len": null,
+          "error": "HTTP 404: https://example.com/watchtower-no-such-page-404",
+          "is_baseline": 0
+        },
+        {
+          "id": 4,
+          "claim_id": 2,
+          "fetched_at": "2026-12-16 17:43:04 KST",
+          "source": "https://example.com/watchtower-no-such-page-404",
+          "http_status": 404,
+          "raw_hash": null,
+          "norm_hash": null,
+          "content_len": null,
+          "error": "HTTP 404: https://example.com/watchtower-no-such-page-404",
+          "is_baseline": 0
+        }
+      ],
+      "verification_log": [
+        {
+          "id": 5,
+          "claim_id": 2,
+          "batch": "b25cc74320f3",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "expiry",
+          "result": "ok",
+          "detail": "유효기간 내: valid_until=2027-01-15, 검사일=2026-12-16",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 6,
+          "claim_id": 2,
+          "batch": "b25cc74320f3",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "link",
+          "result": "dead",
+          "detail": "HTTP 404: https://example.com/watchtower-no-such-page-404",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 7,
+          "claim_id": 2,
+          "batch": "b25cc74320f3",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "hash",
+          "result": "skipped",
+          "detail": "링크 사망으로 해시 비교 불가",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 8,
+          "claim_id": 2,
+          "batch": "b25cc74320f3",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "retraction",
+          "result": "skipped",
+          "detail": "DOI 없음 — 철회 검사 대상 아님",
+          "old_hash": null,
+          "new_hash": null
+        }
+      ]
+    },
+    {
+      "claim": {
+        "id": 3,
+        "claim_text": "MMR 백신과 자폐 연관 (Wakefield 1998)",
+        "evidence_url": "https://doi.org/10.1016/S0140-6736(97)11096-0",
+        "evidence_file": null,
+        "doi": "10.1016/S0140-6736(97)11096-0",
+        "volatility": "high",
+        "report": "실전데모보고서",
+        "valid_from": "2026-12-16",
+        "valid_until": "2026-12-23",
+        "baseline_hash": "e55fb1a1d731153e943b68844af12dcce8bfac917c98ffdea64c80da0607dd47",
+        "baseline_at": "2026-12-16 17:43:04 KST",
+        "status": "retracted",
+        "last_checked_at": "2026-12-16 17:43:04 KST",
+        "last_batch": "88c83d611ef5",
+        "created_at": "2026-12-16 17:43:01 KST",
+        "updated_at": "2026-12-16 17:43:04 KST",
+        "volatility_label": "고",
+        "status_label": "철회"
+      },
+      "snapshots": [
+        {
+          "id": 5,
+          "claim_id": 3,
+          "fetched_at": "2026-12-16 17:43:04 KST",
+          "source": "https://doi.org/10.1016/S0140-6736(97)11096-0",
+          "http_status": 200,
+          "raw_hash": "5d950e1085f4393abb416025baba4b11c8b0eec9cd0ca78e5390f49e0a45ec90",
+          "norm_hash": "e55fb1a1d731153e943b68844af12dcce8bfac917c98ffdea64c80da0607dd47",
+          "content_len": 2671,
+          "error": null,
+          "is_baseline": 1
+        }
+      ],
+      "verification_log": [
+        {
+          "id": 9,
+          "claim_id": 3,
+          "batch": "88c83d611ef5",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "expiry",
+          "result": "ok",
+          "detail": "유효기간 내: valid_until=2026-12-23, 검사일=2026-12-16",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 10,
+          "claim_id": 3,
+          "batch": "88c83d611ef5",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "link",
+          "result": "ok",
+          "detail": "근거 접근 정상 (https://doi.org/10.1016/S0140-6736(97)11096-0)",
+          "old_hash": null,
+          "new_hash": null
+        },
+        {
+          "id": 11,
+          "claim_id": 3,
+          "batch": "88c83d611ef5",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "hash",
+          "result": "ok",
+          "detail": "기준 해시가 없어 이번 본문을 기준 해시로 신규 설정",
+          "old_hash": null,
+          "new_hash": "e55fb1a1d731153e943b68844af12dcce8bfac917c98ffdea64c80da0607dd47"
+        },
+        {
+          "id": 12,
+          "claim_id": 3,
+          "batch": "88c83d611ef5",
+          "checked_at": "2026-12-16 17:43:04 KST",
+          "check_type": "retraction",
+          "result": "retracted",
+          "detail": "DOI 10.1016/S0140-6736(97)11096-0 — [retraction-check] 판정: retracted — Crossref updated-by: correction (10.1016/s0140-6736(04)15715-2); Crossref updated-by: retraction (10.1016/s0140-6736(10)60175-4); OpenAlex is_retracted=true",
+          "old_hash": null,
+          "new_hash": null
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "이 캡슐은 조사 시점의 주장·근거·스냅샷 해시·검증 로그를 봉인한 재현성 기록이다.",
+    "capsule_hash는 capsule_hash/seal 키를 제외한 전체 페이로드의 canonical JSON(SHA-256)이다.",
+    "해시는 정규화 본문(HTML 태그 제거 + 공백 접기) 기준이며 원본 해시도 함께 기록된다.",
+    "만료 판정: 검사일이 valid_until 다음 날부터 만료 (당일은 유효)."
+  ],
+  "capsule_hash": "757bec01f90e24b877acf08bbec0c948030bbe9ae1889417138fcf0204864504",
+  "seal": {
+    "algorithm": "sha256-canonical-json",
+    "capsule_hash": "757bec01f90e24b877acf08bbec0c948030bbe9ae1889417138fcf0204864504",
+    "sealed_keys_excluded": [
+      "capsule_hash",
+      "seal"
+    ]
+  }
+}

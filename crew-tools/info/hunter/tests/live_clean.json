@@ -1,0 +1,22 @@
+{
+  "doi": "10.1038/nature12373",
+  "title_query": null,
+  "checked_at": "2026-12-16 17:26 KST",
+  "crossref": {
+    "found": true,
+    "retracted": false,
+    "corrected": false,
+    "detail": "",
+    "title": "Nanometre-scale thermometry in a living cell"
+  },
+  "openalex": {
+    "found": true,
+    "retracted": false,
+    "corrected": false,
+    "detail": "",
+    "title": "Nanometre-scale thermometry in a living cell",
+    "doi": "https://doi.org/10.1038/nature12373"
+  },
+  "verdict": "clean",
+  "detail": "철회·정정 기록 없음"
+}

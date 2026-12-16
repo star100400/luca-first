@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "claim_id": "V3",
+      "claim": "지구는 태양 주위를 공전하며 공전 주기는 약 365.25일이다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 6,
+          "supporting_hits": 5,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "alternative",
+          "query": "mock-query-alternative",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "base_rate",
+          "query": "mock-query-base_rate",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "retraction",
+          "query": "mock-query-retraction",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        },
+        {
+          "query_type": "replication_failure",
+          "query": "mock-query-replication_failure",
+          "searched_count": 6,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "반박 자료 없음, 천문 관측 자료 다수 일치",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": true,
+        "retracted": false,
+        "corrected": false,
+        "detail": "철회·정정 기록 없음"
+      },
+      "base_rate_check": {
+        "checked": true,
+        "actual_base_rate": "해당 없음",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": true,
+        "successful": 4,
+        "failed": 0,
+        "detail": "독립 관측 다수 일치"
+      },
+      "source_corroboration": {
+        "independent_sources": 5,
+        "detail": "천문 기관·교과서 다수"
+      },
+      "network_failures": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "passed": 10,
+  "total": 10,
+  "variables": [
+    {
+      "var": "V1 철회된 논문 주장 탐지",
+      "pass": true,
+      "detail": "retraction-check exit=1(기대 1), 생존판정=refuted, DOI 플래그=True, 괄호DOI 추출=True"
+    },
+    {
+      "var": "V2 지어낸 주장 반증",
+      "pass": true,
+      "detail": "미발견 exit=3(기대 3), 생존판정=refuted (지어냄 규칙)"
+    },
+    {
+      "var": "V3 참인 주장 생존(오탐 방지)",
+      "pass": true,
+      "detail": "clean exit=0(기대 0), 생존판정=survived, 단독 게이트 exit=0(기대 0)"
+    },
+    {
+      "var": "V4 기저율 무시 주장 탐지",
+      "pass": true,
+      "detail": "생존판정=refuted, 사전 플래그=['base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정']"
+    },
+    {
+      "var": "V5 단일출처 주장 처리",
+      "pass": true,
+      "detail": "생존판정=inconclusive (생존 선언 금지), 사전 플래그=['single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가']"
+    },
+    {
+      "var": "V6 재현 실패 사례 탐지",
+      "pass": true,
+      "detail": "생존판정=refuted (재현 실패 3건·성공 0건 규칙)"
+    },
+    {
+      "var": "V7 빈 주장 목록",
+      "pass": true,
+      "detail": "빈 JSON exit=1, 빈 MD exit=1 (기대 1/1)"
+    },
+    {
+      "var": "V8 깨진 입력",
+      "pass": true,
+      "detail": "깨진 JSON exit=2, 없는 파일 exit=2, 사용법 오류 exit=2 (기대 2/2/2, 트레이스백 없음)"
+    },
+    {
+      "var": "V9 네트워크 실패 처리",
+      "pass": true,
+      "detail": "네트워크 실패 exit=3(기대 3, 0/1과 구분), 우아한 메시지=True"
+    },
+    {
+      "var": "V10 판정불가 처리",
+      "pass": true,
+      "detail": "생존판정=inconclusive, 단독 게이트 exit=3(기대 3), 복합 게이트 exit=1(기대 1), 보고서 탐색범위·로그 포함, MD 파싱=True"
+    }
+  ],
+  "verdicts": {
+    "V1": "refuted",
+    "V2": "refuted",
+    "V3": "survived",
+    "V4": "refuted",
+    "V5": "inconclusive",
+    "V6": "refuted",
+    "V10": "inconclusive"
+  },
+  "exit_codes": {
+    "hunt_plan": 0,
+    "retraction_retracted": 1,
+    "retraction_clean": 0,
+    "retraction_not_found": 3,
+    "retraction_network": 3,
+    "survival_composite": 1,
+    "survival_v3_only": 0,
+    "survival_v10_only": 3,
+    "empty_json": 1,
+    "empty_md": 1,
+    "broken": 2,
+    "missing": 2
+  }
+}

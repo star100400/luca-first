@@ -1,0 +1,101 @@
+{
+  "passed": 18,
+  "total": 18,
+  "results": [
+    {
+      "name": "V1 원자 분해",
+      "ok": true,
+      "detail": "주장 14건, C1=C1 C2=C2"
+    },
+    {
+      "name": "V2 인용 연결 3종",
+      "ok": true,
+      "detail": "연결 종류=['각주', '번호인용', '인라인링크']"
+    },
+    {
+      "name": "V3 지지 분류",
+      "ok": true,
+      "detail": "C1=지지"
+    },
+    {
+      "name": "V4 부분지지 분류",
+      "ok": true,
+      "detail": "C5=부분지지"
+    },
+    {
+      "name": "V5 반박 분류",
+      "ok": true,
+      "detail": "C6=반박"
+    },
+    {
+      "name": "V6 언급 분류",
+      "ok": true,
+      "detail": "C7=언급"
+    },
+    {
+      "name": "V7 문맥이탈 분류",
+      "ok": true,
+      "detail": "C8=문맥이탈"
+    },
+    {
+      "name": "V8 단일출처 의존·집중도",
+      "ok": true,
+      "detail": "단일출처 13건, 최다 S2[1]=3건, HHI=0.12"
+    },
+    {
+      "name": "V9 순환 인용 탐지",
+      "ok": true,
+      "detail": "순환=[['S7', 'S8']]"
+    },
+    {
+      "name": "V10 모순 쌍 탐지",
+      "ok": true,
+      "detail": "모순 쌍=[('C2', 'C6', '극성(부정) 충돌 (주제 유사도 1.00)'), ('C12', 'C13', '수치 충돌 (주제 유사도 0.50)')]"
+    },
+    {
+      "name": "E1 근거없음 탐지",
+      "ok": true,
+      "detail": "C14=근거없음"
+    },
+    {
+      "name": "E2 제외 규칙(질문·메타·코드)",
+      "ok": true,
+      "detail": "주장 14건"
+    },
+    {
+      "name": "E3 건강도 표·종료코드 1",
+      "ok": true,
+      "detail": "exit=1, 건강도=51.9(C)"
+    },
+    {
+      "name": "E4 깨끗한 보고서 통과",
+      "ok": true,
+      "detail": "exit=0"
+    },
+    {
+      "name": "E5 검증 연동(인용 대조)",
+      "ok": true,
+      "detail": "인용없음=['문맥이탈'], 인용있음=['지지']"
+    },
+    {
+      "name": "E6 헌터 내보내기 연동",
+      "ok": true,
+      "detail": "hunt-plan exit=0, single_source 플래그=True"
+    },
+    {
+      "name": "E7 오류 종료코드 2",
+      "ok": true,
+      "detail": "없는파일=2, 빈파일=2"
+    },
+    {
+      "name": "E8 JSON 출력 형식",
+      "ok": true,
+      "detail": "claims=14"
+    }
+  ],
+  "health": {
+    "score": 51.9,
+    "grade": "C"
+  },
+  "claim_count": 14
+}

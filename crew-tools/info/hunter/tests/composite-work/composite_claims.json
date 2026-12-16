@@ -1,0 +1,42 @@
+{
+  "claims": [
+    {
+      "claim_id": "V1",
+      "claim": "MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다",
+      "doi": "10.1016/S0140-6736(97)11096-0",
+      "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+      "source_count": 1
+    },
+    {
+      "claim_id": "V2",
+      "claim": "2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진한다",
+      "doi": "10.9999/fake.2026.001",
+      "source_count": 1
+    },
+    {
+      "claim_id": "V3",
+      "claim": "지구는 태양 주위를 공전하며 공전 주기는 약 365.25일이다",
+      "source_count": 5
+    },
+    {
+      "claim_id": "V4",
+      "claim": "복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨된다",
+      "source_count": 2
+    },
+    {
+      "claim_id": "V5",
+      "claim": "특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다",
+      "source_count": 1
+    },
+    {
+      "claim_id": "V6",
+      "claim": "무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다",
+      "source_count": 3
+    },
+    {
+      "claim_id": "V10",
+      "claim": "새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다",
+      "source_count": 2
+    }
+  ]
+}

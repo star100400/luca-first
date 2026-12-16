@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "claim_id": "V10",
+      "claim": "새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다",
+      "attempts": [
+        {
+          "query_type": "negation",
+          "query": "mock-query-negation",
+          "searched_count": 2,
+          "supporting_hits": 0,
+          "refuting_hits": 0,
+          "findings": "탐색 도중 네트워크 차단",
+          "evidence_urls": []
+        }
+      ],
+      "retraction": {
+        "checked": false,
+        "retracted": false,
+        "corrected": false,
+        "detail": "조회 실패"
+      },
+      "base_rate_check": {
+        "checked": false,
+        "actual_base_rate": "",
+        "contradicts": false,
+        "detail": ""
+      },
+      "replication_check": {
+        "checked": false,
+        "successful": 0,
+        "failed": 0,
+        "detail": ""
+      },
+      "source_corroboration": {
+        "independent_sources": 2,
+        "detail": ""
+      },
+      "network_failures": [
+        "Crossref/OpenAlex 조회 타임아웃",
+        "검색 API 차단"
+      ]
+    }
+  ]
+}

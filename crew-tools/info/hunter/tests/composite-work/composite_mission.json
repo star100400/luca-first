@@ -1,0 +1,391 @@
+{
+  "tool": "falsification-hunter",
+  "version": "1.0.0",
+  "kind": "hunter_mission",
+  "created_at": "2026-12-16 17:28 KST",
+  "source_file": "/home/hatch/workspace/crew-tools/info/hunter/tests/composite-work/composite_claims.json",
+  "claim_count": 7,
+  "missions": [
+    {
+      "claim_id": "V1",
+      "claim": "MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다",
+      "claim_types": [
+        "causal",
+        "replication_sensitive",
+        "paper_based"
+      ],
+      "falsification_condition": "「MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 근거 논문의 철회(retraction)·정정(correction) 기록, 또는 해당 DOI/논문이 실재하지 않는다는 확인; 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "DOI 10.1016/S0140-6736(97)11096-0 retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"MMR 백신 접종이 자폐증을 유발한다는 논문 연구 결과가 있다\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가",
+        "doi_present: DOI 있음 — 철회 검사(세라) 필수"
+      ],
+      "metadata": {
+        "doi": "10.1016/S0140-6736(97)11096-0",
+        "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+        "source_count": 1
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V2",
+      "claim": "2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진한다",
+      "claim_types": [
+        "statistical",
+        "paper_based"
+      ],
+      "falsification_condition": "「2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 근거 논문의 철회(retraction)·정정(correction) 기록, 또는 해당 DOI/논문이 실재하지 않는다는 확인; 주장이 전제하는 비율과 모순되는 기저율(base rate) 통계, 또는 표본 선택 편향을 보여주는 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "DOI 10.9999/fake.2026.001 retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"2026년 발표된 논문에 따르면 달빛이 식물 성장을 300% 촉진\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가",
+        "base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정",
+        "doi_present: DOI 있음 — 철회 검사(세라) 필수"
+      ],
+      "metadata": {
+        "doi": "10.9999/fake.2026.001",
+        "source_count": 1
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V3",
+      "claim": "지구는 태양 주위를 공전하며 공전 주기는 약 365.25일이다",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「지구는 태양 주위를 공전하며 공전 주기는 약 365.25일」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"지구는 태양 주위를 공전하며 공전 주기는 약 365.25일\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"지구는 태양 주위를 공전하며 공전 주기는 약 365.25일\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"지구는 태양 주위를 공전하며 공전 주기는 약 365.25일\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"지구는 태양 주위를 공전하며 공전 주기는 약 365.25일\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"지구는 태양 주위를 공전하며 공전 주기는 약 365.25일\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [],
+      "metadata": {
+        "source_count": 5
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V4",
+      "claim": "복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨된다",
+      "claim_types": [
+        "statistical"
+      ],
+      "falsification_condition": "「복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장이 전제하는 비율과 모순되는 기저율(base rate) 통계, 또는 표본 선택 편향을 보여주는 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"복권 당첨자 인터뷰를 보니 복권은 대부분 쉽게 당첨\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "base_rate_missing: 통계 주장인데 기저율이 제시되지 않음 — 기저율 헌터(바인) 우선 배정"
+      ],
+      "metadata": {
+        "source_count": 2
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V5",
+      "claim": "특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다",
+      "claim_types": [
+        "causal"
+      ],
+      "falsification_condition": "「특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"특정 허브차가 기억력을 크게 높인다는 블로그 체험담이 있다\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [
+        "single_source: 단일 출처 — 독립 corroboration 없이는 생존 판정 불가"
+      ],
+      "metadata": {
+        "source_count": 1
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V6",
+      "claim": "무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다",
+      "claim_types": [
+        "causal",
+        "replication_sensitive"
+      ],
+      "falsification_condition": "「무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 독립 재현 연구의 실패 보고(효과 없음/역효과), 또는 인과 방향을 뒤집는 통제 연구; 같은 현상을 더 잘 설명하는 대안 가설(교란 변수·역인과·우연)의 실증 자료; 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"무의식 점화(priming) 실험 효과는 사람의 행동을 크게 바꾼다\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [],
+      "metadata": {
+        "source_count": 3
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    },
+    {
+      "claim_id": "V10",
+      "claim": "새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다",
+      "claim_types": [
+        "general"
+      ],
+      "falsification_condition": "「새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다」 주장이 틀렸다면, 다음 중 하나 이상의 증거가 존재해야 한다: 주장과 정면으로 모순되는 1차 출처(공식 통계·원자료·반박 논문). 사전 등록: 탐색 시작 전에 이 조건을 고정하며, 결과에 맞춰 조건을 바꾸지 않는다.",
+      "queries": {
+        "negation": "\"새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다\" 반박 OR 비판 OR \"사실이 아니다\" OR debunked OR \"no evidence\" OR refuted",
+        "alternative": "\"새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다\" 대안 설명 OR 교란 변수 OR \"alternative explanation\" OR confounding OR \"reverse causation\"",
+        "base_rate": "\"새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다\" 기저율 OR 발생률 OR 통계 OR \"base rate\" OR prevalence OR \"how common\"",
+        "retraction": "\"새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다\" retraction OR correction OR 철회 OR 정정 OR \"expression of concern\"",
+        "replication_failure": "\"새로 발견된 심해 생물이 빛을 내는 방식이 기존 이론과 다르다\" 재현 실패 OR \"replication failure\" OR \"failed to replicate\" OR \"no effect\" OR 재현성"
+      },
+      "query_labels": {
+        "negation": "부정",
+        "alternative": "대안 가설",
+        "base_rate": "기저율",
+        "retraction": "철회·정정",
+        "replication_failure": "재현 실패"
+      },
+      "assigned_hunters": {
+        "negation": "카엘(반증 설계)",
+        "alternative": "바인(대안 가설·기저율)",
+        "base_rate": "바인(대안 가설·기저율)",
+        "retraction": "세라(추적·철회)",
+        "replication_failure": "세라(추적·철회)"
+      },
+      "risk_flags": [],
+      "metadata": {
+        "source_count": 2
+      },
+      "search_scope": {
+        "required_query_types": [
+          "negation",
+          "alternative",
+          "base_rate",
+          "retraction",
+          "replication_failure"
+        ],
+        "min_query_types_for_survival": 4,
+        "min_total_searched_for_survival": 10,
+        "note": "헌터는 쿼리별 탐색 건수(searched_count)와 결과(findings)를 반드시 기록한다. 탐색 범위 미달 시 생존 판정 불가."
+      },
+      "blind_packet_note": "헌터에게 전달할 것은 claim + falsification_condition + queries 뿐이다. 원 결론·보고서 본문은 전달 금지 (블라인드 원칙)."
+    }
+  ],
+  "result_schema_hint": {
+    "claim_id": "임무의 claim_id",
+    "attempts": [
+      {
+        "query_type": "negation|alternative|base_rate|retraction|replication_failure",
+        "query": "실제 사용한 쿼리",
+        "searched_count": 0,
+        "supporting_hits": 0,
+        "refuting_hits": 0,
+        "findings": "발견 요약",
+        "evidence_urls": [
+          "https://..."
+        ]
+      }
+    ],
+    "retraction": {
+      "checked": true,
+      "retracted": false,
+      "corrected": false,
+      "detail": ""
+    },
+    "base_rate_check": {
+      "checked": true,
+      "actual_base_rate": "",
+      "contradicts": false,
+      "detail": ""
+    },
+    "replication_check": {
+      "checked": true,
+      "successful": 0,
+      "failed": 0,
+      "detail": ""
+    },
+    "source_corroboration": {
+      "independent_sources": 0,
+      "detail": ""
+    },
+    "network_failures": [
+      "실패한 조회 설명"
+    ]
+  }
+}
