@@ -130,3 +130,5 @@ Suno 화면에 Exclude Styles 필드가 없을 때 사용한다. 제외 항목�
 `edm drops` → `orchestral arrangement`, `autotune` → `natural unprocessed vocal`.
 사용법: `python3 suno_optimizer.py build input.json --no-exclude --out-dir samples/out`
 검수: V11 변수로 검증 (12/12 통과).
+치환 태그는 새 디스크립터로 얹지 않고 보컬·악기·프로덕션 슬롯에 녹이며, 이미 담긴 치환은 중복으로 넣지 않는다.
+BPM 슬롯은 보호되어 치환 때문에 밀려나지 않는다. `off-key vocals`는 `pitch-perfect vocal`로 치환된다.

@@ -563,8 +563,12 @@ def dedup_slots(slots, warnings):
 
 
 def trim_slots(slots, profile, warnings):
-    """디스크립터 수(4~7 sweet spot)와 버전별 글자 수 제한에 맞게 줄인다."""
-    protected = {"language", "genre", "vocal"}
+    """디스크립터 수(4~7 sweet spot)와 버전별 글자 수 제한에 맞게 줄인다.
+
+    BPM은 바이블로 잠긴 템포라 보호한다. 치환 태그 때문에 BPM이 밀려나면
+    곡의 속도 정체성이 사라지므로, 과부하 시에는 mood/production 쪽을 먼저 줄인다.
+    """
+    protected = {"language", "genre", "vocal", "bpm"}
     slots = list(slots)
     max_desc = profile.get("max_descriptors")
     if max_desc:
@@ -1115,22 +1119,92 @@ def build_exclude(ctx, warnings, exclude_sink):
 
 POSITIVE_SUBSTITUTIONS = [
     # (Exclude 패턴, 긍정 치환 태그 목록) — Exclude 필드가 없을 때 공간을 긍정으로 채운다
+    # 구체 패턴(off-key vocals 등)이 일반 패턴(vocals → instrumental)보다 먼저 와야 한다.
+    # 일반 패턴이 먼저 걸리면 "off-key vocals"가 pitch-perfect가 아닌 instrumental로 잘못 바뀐다.
     (r"female vocals?", ["confident male lead vocal"]),
     (r"male vocals?", ["confident female lead vocal"]),
-    (r"\b(vocals?|singing|humming|lyrics)\b", ["instrumental"]),
     (r"off[- ]?key", ["pitch-perfect vocal"]),
     (r"autotune|auto[- ]?tune", ["natural unprocessed vocal"]),
+    (r"scream|growl|shout", ["smooth melodic vocal"]),
+    (r"choir|chorus vocals?", ["solo lead vocal"]),
     (r"trap hi[- ]?hats?|hi[- ]?hats?", ["live acoustic drums"]),
     (r"edm|drops?", ["orchestral arrangement"]),
     (r"distort", ["clean warm tone"]),
     (r"lo[- ]?fi", ["polished studio recording"]),
     (r"\brap(ping)?\b", ["melodic singing"]),
-    (r"scream|growl|shout", ["smooth melodic vocal"]),
     (r"synth|electronic", ["acoustic instruments"]),
     (r"muddy|muffled", ["crisp clear mix"]),
     (r"reverb", ["dry intimate recording"]),
-    (r"choir|chorus vocals?", ["solo lead vocal"]),
+    (r"\b(vocals?|singing|humming|lyrics)\b", ["instrumental"]),
 ]
+
+# 치환 태그를 새 디스크립터로 얹으면 상한 7개에 걸려 BPM 같은 핵심 슬롯이 밀린다.
+# 그래서 보컬 품질 태그는 보컬 디스크립터에 접두로 녹이고, 악기·프로덕션 태그는
+# 해당 슬롯에 "with/and"로 이어 붙여 디스크립터 수를 늘리지 않는다.
+VOCAL_MERGE_PREFIX = {
+    "pitch-perfect vocal": "pitch-perfect ",
+    "natural unprocessed vocal": "natural unprocessed ",
+    "smooth melodic vocal": "smooth melodic ",
+    "melodic singing": "melodic ",
+}
+INSTRUMENT_MERGE_TAGS = {"live acoustic drums", "acoustic instruments"}
+PRODUCTION_MERGE_TAGS = {
+    "clean warm tone", "polished studio recording",
+    "crisp clear mix", "dry intimate recording",
+}
+
+
+def _slot_index(slots, slot_name):
+    for i, (s, _t) in enumerate(slots):
+        if s == slot_name:
+            return i
+    return None
+
+
+def _substitution_covered(tag, slots):
+    """치환 태그가 이미 기존 슬롯에 담겨 있으면 True (중복 디스크립터 방지)."""
+    vocal_i = _slot_index(slots, "vocal")
+    vocal = slots[vocal_i][1].lower() if vocal_i is not None else ""
+    all_text = ", ".join(t for _s, t in slots).lower()
+    if tag == "confident male lead vocal":
+        return "male vocal" in vocal
+    if tag == "confident female lead vocal":
+        return "female vocal" in vocal
+    if tag == "orchestral arrangement":
+        return "orchestral" in all_text
+    if tag == "solo lead vocal":
+        return bool(vocal) and not any(w in vocal for w in ("choir", "group", "duet"))
+    if tag == "instrumental":
+        return vocal == "instrumental"
+    return tag.lower() in all_text
+
+
+def _merge_substitution(tag, slots):
+    """치환 태그를 기존 슬롯에 녹인다. 녹였으면 True."""
+    if tag in VOCAL_MERGE_PREFIX:
+        i = _slot_index(slots, "vocal")
+        if i is not None and slots[i][1] != "instrumental":
+            prefix = VOCAL_MERGE_PREFIX[tag]
+            if not slots[i][1].lower().startswith(prefix.strip()):
+                slots[i] = ("vocal", prefix + slots[i][1])
+            return True
+        return False
+    if tag in INSTRUMENT_MERGE_TAGS:
+        i = _slot_index(slots, "instrument")
+        if i is not None:
+            if tag not in slots[i][1].lower():
+                slots[i] = ("instrument", f"{slots[i][1]} with {tag}")
+            return True
+        return False
+    if tag in PRODUCTION_MERGE_TAGS:
+        i = _slot_index(slots, "production")
+        if i is not None:
+            if tag not in slots[i][1].lower():
+                joiner = " and " if " with " in slots[i][1] else " with "
+                slots[i] = ("production", f"{slots[i][1]}{joiner}{tag}")
+            return True
+        return False
+    return False
 
 
 def positive_substitutions_for(term):
@@ -1159,6 +1233,12 @@ def apply_no_exclude(ctx, slots, exclude, warnings):
         added = []
         for tag in tags:
             if tag.lower() in existing:
+                continue
+            # 이미 담긴 치환(예: 보컬 슬롯에 male vocal 명시)은 중복으로 얹지 않는다.
+            # 보컬 품질·악기·프로덕션 치환은 기존 슬롯에 녹여 BPM 등 핵심 슬롯을 지킨다.
+            if _substitution_covered(tag, new_slots) or _merge_substitution(tag, new_slots):
+                existing.add(tag.lower())
+                added.append(tag)
                 continue
             slot = "vocal" if "vocal" in tag or "singing" in tag else "production"
             new_slots.append((slot, tag))

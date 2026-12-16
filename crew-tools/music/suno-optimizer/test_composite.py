@@ -432,6 +432,14 @@ def test_v11():
          not any(w in style for w in ("trap", "edm", "autotune", "female")), style[:160]),
         ("검수 ERROR 0", not errors(issues), str(errors(issues))),
         ("디스크립터 상한 유지", len(r["descriptors"]) <= 7, str(r["descriptors"])),
+        ("BPM 슬롯 유지 (치환에 밀리지 않음)",
+         any(d.endswith("BPM") for d in r["descriptors"]), str(r["descriptors"])),
+        ("off-key vocals → pitch-perfect 반영 (instrumental 오치환 아님)",
+         "pitch-perfect" in style and "instrumental" not in style, style[:200]),
+        ("trap hi-hats 치환이 Style에 실제 반영", "live acoustic drums" in style, style[:200]),
+        ("autotune 치환이 Style에 실제 반영", "natural unprocessed" in style, style[:200]),
+        ("남성 보컬 중복 디스크립터 없음",
+         style.count("male vocal") == 1, style[:200]),
     ])
 
 
