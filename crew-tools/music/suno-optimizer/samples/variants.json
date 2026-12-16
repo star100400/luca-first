@@ -1,0 +1,414 @@
+{
+  "tournament_id": "t-1-42",
+  "title": "별빛 항해 — 루안 테마송 — Suno 프롬프트 토너먼트",
+  "generation": 1,
+  "seed": 42,
+  "lyrics_theme": "별빛 항해",
+  "extra_tags": [
+    "sung in Korean"
+  ],
+  "fixed": [
+    "instrument",
+    "vocal"
+  ],
+  "base": {
+    "elements": {
+      "genre": "heroic orchestral",
+      "mood": "epic",
+      "instrument": "brass & choir",
+      "vocal": "bright powerful tenor male vocal",
+      "tempo": "126 BPM",
+      "texture": "grand hall reverb with powerful brass"
+    },
+    "style_prompt": "heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, 126 BPM, grand hall reverb with powerful brass, sung in Korean"
+  },
+  "pools": {
+    "genre": [
+      "heroic orchestral",
+      "orchestral",
+      "cinematic",
+      "anime opening"
+    ],
+    "mood": [
+      "epic",
+      "adventurous",
+      "intense",
+      "hopeful"
+    ],
+    "instrument": [
+      "brass & choir"
+    ],
+    "vocal": [
+      "bright powerful tenor male vocal"
+    ],
+    "tempo": [
+      "126 BPM",
+      "114 BPM",
+      "139 BPM"
+    ],
+    "texture": [
+      "grand hall reverb with powerful brass",
+      "wide polished mix with plate reverb",
+      "punchy snare with tight dry kick",
+      "warm analog saturation with tape delay",
+      "deep sub-bass with sidechain compression"
+    ]
+  },
+  "variants": [
+    {
+      "id": "g1v04",
+      "label": "A",
+      "elements": {
+        "genre": "orchestral",
+        "mood": "hopeful",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, orchestral, hopeful, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {
+        "mood": {
+          "from": "epic",
+          "to": "hopeful"
+        },
+        "genre": {
+          "from": "heroic orchestral",
+          "to": "orchestral"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v09",
+      "label": "B",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "punchy snare with tight dry kick"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, punchy snare with tight dry kick, 126 BPM",
+      "changed": {
+        "texture": {
+          "from": "grand hall reverb with powerful brass",
+          "to": "punchy snare with tight dry kick"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v01",
+      "label": "C",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {},
+      "origin": "base",
+      "parents": [],
+      "is_base": true,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v08",
+      "label": "D",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "hopeful",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, hopeful, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {
+        "mood": {
+          "from": "epic",
+          "to": "hopeful"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v05",
+      "label": "E",
+      "elements": {
+        "genre": "anime opening",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, anime opening, epic, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {
+        "genre": {
+          "from": "heroic orchestral",
+          "to": "anime opening"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v03",
+      "label": "F",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "114 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 114 BPM",
+      "changed": {
+        "tempo": {
+          "from": "126 BPM",
+          "to": "114 BPM"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v10",
+      "label": "G",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "114 BPM",
+        "texture": "warm analog saturation with tape delay"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, warm analog saturation with tape delay, 114 BPM",
+      "changed": {
+        "texture": {
+          "from": "grand hall reverb with powerful brass",
+          "to": "warm analog saturation with tape delay"
+        },
+        "tempo": {
+          "from": "126 BPM",
+          "to": "114 BPM"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v06",
+      "label": "H",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "wide polished mix with plate reverb"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, wide polished mix with plate reverb, 126 BPM",
+      "changed": {
+        "texture": {
+          "from": "grand hall reverb with powerful brass",
+          "to": "wide polished mix with plate reverb"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v11",
+      "label": "I",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "warm analog saturation with tape delay"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal, warm analog saturation with tape delay, 126 BPM",
+      "changed": {
+        "texture": {
+          "from": "grand hall reverb with powerful brass",
+          "to": "warm analog saturation with tape delay"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v07",
+      "label": "J",
+      "elements": {
+        "genre": "orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "punchy snare with tight dry kick"
+      },
+      "style_prompt": "sung in Korean, orchestral, epic, brass & choir, bright powerful tenor male vocal, punchy snare with tight dry kick, 126 BPM",
+      "changed": {
+        "genre": {
+          "from": "heroic orchestral",
+          "to": "orchestral"
+        },
+        "texture": {
+          "from": "grand hall reverb with powerful brass",
+          "to": "punchy snare with tight dry kick"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v12",
+      "label": "K",
+      "elements": {
+        "genre": "heroic orchestral",
+        "mood": "intense",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, heroic orchestral, intense, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {
+        "mood": {
+          "from": "epic",
+          "to": "intense"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    },
+    {
+      "id": "g1v02",
+      "label": "L",
+      "elements": {
+        "genre": "orchestral",
+        "mood": "epic",
+        "instrument": "brass & choir",
+        "vocal": "bright powerful tenor male vocal",
+        "tempo": "126 BPM",
+        "texture": "grand hall reverb with powerful brass"
+      },
+      "style_prompt": "sung in Korean, orchestral, epic, brass & choir, bright powerful tenor male vocal, grand hall reverb with powerful brass, 126 BPM",
+      "changed": {
+        "genre": {
+          "from": "heroic orchestral",
+          "to": "orchestral"
+        }
+      },
+      "origin": "substitution",
+      "parents": [],
+      "is_base": false,
+      "checker_pass": true,
+      "checker_errors": []
+    }
+  ],
+  "created_at": "2026-12-16T09:16:34",
+  "optimizer": {
+    "version": "v5.5",
+    "character": "루안",
+    "language": "ko",
+    "checker_pass": "12/12",
+    "warnings": [],
+    "note": "우승 프롬프트는 suno_optimizer build로 재조립해 버전 프로파일·Exclude를 적용할 것"
+  },
+  "base_json": {
+    "title": "별빛 항해 — 루안 테마송 — Suno 프롬프트 토너먼트",
+    "lyrics_theme": "별빛 항해",
+    "elements": {
+      "genre": "heroic orchestral",
+      "mood": "epic",
+      "instrument": "brass & choir",
+      "vocal": "bright powerful tenor male vocal",
+      "tempo": "126 BPM",
+      "texture": "grand hall reverb with powerful brass"
+    },
+    "pools": {
+      "genre": [
+        "heroic orchestral",
+        "orchestral",
+        "cinematic",
+        "anime opening"
+      ],
+      "mood": [
+        "epic",
+        "adventurous",
+        "intense",
+        "hopeful"
+      ],
+      "tempo": [
+        "114 BPM",
+        "126 BPM",
+        "139 BPM"
+      ],
+      "texture": [
+        "grand hall reverb with powerful brass",
+        "wide polished mix with plate reverb",
+        "punchy snare with tight dry kick",
+        "warm analog saturation with tape delay",
+        "deep sub-bass with sidechain compression"
+      ],
+      "instrument": [
+        "brass & choir"
+      ],
+      "vocal": [
+        "bright powerful tenor male vocal"
+      ]
+    },
+    "fixed": [
+      "instrument",
+      "vocal"
+    ],
+    "extra_tags": [
+      "sung in Korean"
+    ]
+  }
+}

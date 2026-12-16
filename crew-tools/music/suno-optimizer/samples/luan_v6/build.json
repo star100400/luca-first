@@ -1,0 +1,111 @@
+{
+  "title": "별빛 항해 — 루안 테마송",
+  "version": "v6",
+  "style_prompt": "Sung in Korean. Epic heroic orchestral, around 126 BPM. Brass & choir carries the verse and opens up in the chorus; the rhythm stays light in the verses and hits full in the chorus. Bright powerful tenor male vocal with powerful belt delivery: close and conversational in the verses, full voice with harmonies on the hook in the chorus. Close-miked vocal clearly above the band, crisp transients. Mix character: grand hall reverb with powerful brass. Complete every written lyric before a short outro and a clean final stop.",
+  "descriptor_style": "sung in Korean, heroic orchestral, epic, brass & choir, bright powerful tenor male vocal with powerful belt delivery, grand hall reverb with powerful brass, 126 BPM",
+  "descriptors": [
+    "sung in Korean",
+    "heroic orchestral",
+    "epic",
+    "brass & choir",
+    "bright powerful tenor male vocal with powerful belt delivery",
+    "grand hall reverb with powerful brass",
+    "126 BPM"
+  ],
+  "lyrics_skeleton": "[Intro | brass & choir intro, soft entry]\n별빛 항해 향해 빛이 번져와\n\n[Verse 1 | close and conversational]\n작은 발걸음 모험이 시작돼\n별빛 향해 문이 열리고 있어\n손을 잡고 함께 걸어가자\n두려움은 바람에 날려버려\n\n[Pre-Chorus | rising, building into the hook]\n심장이 쿵쿵 뛰는 이 순간\n우리의 이야기가 빛나기 시작해\n\n[Chorus | full voice, hook up front]\n루안 함께 가자\n끝없는 하늘 저 너머로\n반짝이는 꿈을 향해 달려\n우리의 노래가 울려 퍼져\n(함께 가자)\n\n[Verse 2 | close and conversational]\n힘든 날도 함께 이겨낼 거야\n웃음소리 가득한 이 길 위에서\n포기하지 않는 마음 하나로\n내일을 향해 한 걸음 더\n\n[Bridge | stripped back, brass & choir only]\n잠시 멈춰 하늘을 올려봐\n우리가 만든 별자리 보여\n\n[Final Chorus | full voice, biggest lift]\n루안 함께 가자\n끝없는 하늘 저 너머로\n반짝이는 꿈을 향해 달려\n우리의 노래가 울려 퍼져\n(함께 가자)\n\n[Outro | short instrumental outro]\n루안 함께 가자\n영원히 빛나는 우리의 노래\n\n[End | clean ending]",
+  "effect_tags": [
+    "epic brass",
+    "choir harmonies",
+    "grand scale",
+    "soaring climax"
+  ],
+  "exclude_styles": [
+    "off-key vocals",
+    "female vocals",
+    "trap hi-hats",
+    "edm drops"
+  ],
+  "structure": [
+    "[Intro]",
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Verse 2]",
+    "[Bridge]",
+    "[Final Chorus]",
+    "[Outro]"
+  ],
+  "suno_fields": {
+    "title": "별빛 항해 — 루안 테마송",
+    "style_of_music": "Sung in Korean. Epic heroic orchestral, around 126 BPM. Brass & choir carries the verse and opens up in the chorus; the rhythm stays light in the verses and hits full in the chorus. Bright powerful tenor male vocal with powerful belt delivery: close and conversational in the verses, full voice with harmonies on the hook in the chorus. Close-miked vocal clearly above the band, crisp transients. Mix character: grand hall reverb with powerful brass. Complete every written lyric before a short outro and a clean final stop.",
+    "lyrics": "[Intro | brass & choir intro, soft entry]\n별빛 항해 향해 빛이 번져와\n\n[Verse 1 | close and conversational]\n작은 발걸음 모험이 시작돼\n별빛 향해 문이 열리고 있어\n손을 잡고 함께 걸어가자\n두려움은 바람에 날려버려\n\n[Pre-Chorus | rising, building into the hook]\n심장이 쿵쿵 뛰는 이 순간\n우리의 이야기가 빛나기 시작해\n\n[Chorus | full voice, hook up front]\n루안 함께 가자\n끝없는 하늘 저 너머로\n반짝이는 꿈을 향해 달려\n우리의 노래가 울려 퍼져\n(함께 가자)\n\n[Verse 2 | close and conversational]\n힘든 날도 함께 이겨낼 거야\n웃음소리 가득한 이 길 위에서\n포기하지 않는 마음 하나로\n내일을 향해 한 걸음 더\n\n[Bridge | stripped back, brass & choir only]\n잠시 멈춰 하늘을 올려봐\n우리가 만든 별자리 보여\n\n[Final Chorus | full voice, biggest lift]\n루안 함께 가자\n끝없는 하늘 저 너머로\n반짝이는 꿈을 향해 달려\n우리의 노래가 울려 퍼져\n(함께 가자)\n\n[Outro | short instrumental outro]\n루안 함께 가자\n영원히 빛나는 우리의 노래\n\n[End | clean ending]",
+    "exclude_styles": "off-key vocals, female vocals, trap hi-hats, edm drops",
+    "instrumental_toggle": false
+  },
+  "meta": {
+    "topic": "별빛 항해",
+    "genre": "heroic orchestral",
+    "genre_key": "heroic orchestral",
+    "mood": "epic",
+    "vocal": "male",
+    "language": "ko",
+    "length": "standard",
+    "bpm": 126,
+    "character": "루안",
+    "instrument": "brass & choir",
+    "production": "grand hall reverb with powerful brass",
+    "code_switching": false,
+    "kpop_switchup": false,
+    "bible": {
+      "character": "루안",
+      "genre": "heroic orchestral",
+      "bpm_range": [
+        114,
+        139
+      ],
+      "timbre_keywords": [
+        "bright",
+        "powerful"
+      ],
+      "vocal_range": "tenor",
+      "motif_instrument": "brass & choir",
+      "motif_phrase": "성좌의 선장 (스타라이트 캡틴) signature motif",
+      "forbidden": [
+        "off-key vocals"
+      ]
+    },
+    "input": {
+      "topic": "별빛 항해",
+      "title": "별빛 항해 — 루안 테마송",
+      "character": "루안",
+      "genre": null,
+      "mood": null,
+      "vocal": null,
+      "language": "ko",
+      "length": "standard",
+      "bpm": null,
+      "version": "v6",
+      "extra_tags": [],
+      "avoid": [],
+      "pronunciation_fixes": {},
+      "code_switching": false,
+      "kpop_switchup": false,
+      "hook": null
+    }
+  },
+  "warnings": [],
+  "guide": [
+    "버전 프로파일: v6 — 프로듀서 브리프 서술, 태그 나열·인라인 부정어 무효, Variety 0 권장",
+    "글자 수 제한: Style 1000자 / Lyrics 5000자 / Title 100자 (초과분은 경고 없이 잘리므로 핵심을 앞에 배치)",
+    "태그 순서 = 가중치: (sung in 언어) → Genre → Mood → Instruments → Vocals → Production → BPM",
+    "디스크립터 sweet spot 4~7개. 8개 이상은 희석·무시됨.",
+    "구조 태그는 Lyrics 박스에만 (자기 줄 + 앞뒤 빈 줄). 괄호 ( )는 백킹보컬·애드립처럼 불러지는 내용.",
+    "부정은 Style이 아니라 Exclude Styles에 평문 1~5개 (Style 안 'no …'는 v6에서 역효과).",
+    "믹싱은 품질 판정어(professional/mastered)가 아니라 소리 묘사(plate reverb, punchy snare)로.",
+    "같은 프롬프트로 3회 생성해 고르고, 한 번에 한 재료만 바꿔 실험할 것.",
+    "한국어: 한글 원문 유지 + 'sung in Korean' 첫 태그. 계속 틀리는 단어만 pronunciation_fixes로 음절 하이픈 교정 (예: 사랑해 -> Sa-rang-hae). 받침은 떨어지기 쉬우니 주의.",
+    "v6 설정: Variety 0, Style Influence 70~85% 권장. 파이프 큐와 [End | clean ending] 사용.",
+    "바이블 연동: 루안 — 모티프 'brass & choir', BPM 114~139, 금지 요소는 Exclude로 이동.",
+    "가사 골격의 각 줄은 6~12음절 기준으로 작성됨. 내용을 바꿀 때도 음절 수와 후렴 반복(전문 재사용)을 유지할 것."
+  ]
+}

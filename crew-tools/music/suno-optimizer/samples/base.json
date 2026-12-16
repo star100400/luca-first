@@ -1,0 +1,51 @@
+{
+  "title": "별빛 항해 — 루안 테마송 — Suno 프롬프트 토너먼트",
+  "lyrics_theme": "별빛 항해",
+  "elements": {
+    "genre": "heroic orchestral",
+    "mood": "epic",
+    "instrument": "brass & choir",
+    "vocal": "bright powerful tenor male vocal",
+    "tempo": "126 BPM",
+    "texture": "grand hall reverb with powerful brass"
+  },
+  "pools": {
+    "genre": [
+      "heroic orchestral",
+      "orchestral",
+      "cinematic",
+      "anime opening"
+    ],
+    "mood": [
+      "epic",
+      "adventurous",
+      "intense",
+      "hopeful"
+    ],
+    "tempo": [
+      "114 BPM",
+      "126 BPM",
+      "139 BPM"
+    ],
+    "texture": [
+      "grand hall reverb with powerful brass",
+      "wide polished mix with plate reverb",
+      "punchy snare with tight dry kick",
+      "warm analog saturation with tape delay",
+      "deep sub-bass with sidechain compression"
+    ],
+    "instrument": [
+      "brass & choir"
+    ],
+    "vocal": [
+      "bright powerful tenor male vocal"
+    ]
+  },
+  "fixed": [
+    "instrument",
+    "vocal"
+  ],
+  "extra_tags": [
+    "sung in Korean"
+  ]
+}
