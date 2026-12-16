@@ -1,0 +1,238 @@
+{
+  "mission": {
+    "title": "루루 원정대 특화 기능 개발 파이프라인 (샘플)"
+  },
+  "generated_at": "2026-12-16T17:41:47+09:00",
+  "makespan_hours": 17.0,
+  "critical_path": [
+    "survey",
+    "design",
+    "impl_a",
+    "test",
+    "report"
+  ],
+  "tasks": [
+    {
+      "id": "survey",
+      "title": "요구사항 탐색",
+      "duration": 3.0,
+      "depends_on": [],
+      "successors": [
+        "design",
+        "design_fast"
+      ],
+      "owner": "리오",
+      "resource": "리오",
+      "type": "info",
+      "es": 0.0,
+      "ef": 3.0,
+      "ls": 0.0,
+      "lf": 3.0,
+      "slack": 0.0,
+      "critical": true,
+      "fan_out": 2,
+      "descendant_count": 7
+    },
+    {
+      "id": "design",
+      "title": "상세 설계",
+      "duration": 4.0,
+      "depends_on": [
+        "survey"
+      ],
+      "successors": [
+        "impl_a",
+        "impl_b",
+        "docs"
+      ],
+      "owner": "카이",
+      "resource": "카이",
+      "type": "code",
+      "es": 3.0,
+      "ef": 7.0,
+      "ls": 3.0,
+      "lf": 7.0,
+      "slack": 0.0,
+      "critical": true,
+      "fan_out": 3,
+      "descendant_count": 5
+    },
+    {
+      "id": "design_fast",
+      "title": "간이 설계 (대체안)",
+      "duration": 2.0,
+      "depends_on": [
+        "survey"
+      ],
+      "successors": [],
+      "owner": "카이",
+      "resource": "카이",
+      "type": "code",
+      "es": 3.0,
+      "ef": 5.0,
+      "ls": 15.0,
+      "lf": 17.0,
+      "slack": 12.0,
+      "critical": false,
+      "fan_out": 0,
+      "descendant_count": 0
+    },
+    {
+      "id": "impl_a",
+      "title": "핵심 모듈 구현",
+      "duration": 6.0,
+      "depends_on": [
+        "design"
+      ],
+      "successors": [
+        "test"
+      ],
+      "owner": "타오",
+      "resource": "타오",
+      "type": "code",
+      "es": 7.0,
+      "ef": 13.0,
+      "ls": 7.0,
+      "lf": 13.0,
+      "slack": 0.0,
+      "critical": true,
+      "fan_out": 1,
+      "descendant_count": 2
+    },
+    {
+      "id": "impl_b",
+      "title": "보조 모듈 구현",
+      "duration": 4.0,
+      "depends_on": [
+        "design"
+      ],
+      "successors": [
+        "test"
+      ],
+      "owner": "타오",
+      "resource": "타오",
+      "type": "code",
+      "es": 7.0,
+      "ef": 11.0,
+      "ls": 9.0,
+      "lf": 13.0,
+      "slack": 2.0,
+      "critical": false,
+      "fan_out": 1,
+      "descendant_count": 2
+    },
+    {
+      "id": "docs",
+      "title": "기록·문서화",
+      "duration": 2.0,
+      "depends_on": [
+        "design"
+      ],
+      "successors": [
+        "report"
+      ],
+      "owner": "노아",
+      "resource": "노아",
+      "type": "records",
+      "es": 7.0,
+      "ef": 9.0,
+      "ls": 14.0,
+      "lf": 16.0,
+      "slack": 7.0,
+      "critical": false,
+      "fan_out": 1,
+      "descendant_count": 1
+    },
+    {
+      "id": "test",
+      "title": "복합 검사·검증",
+      "duration": 3.0,
+      "depends_on": [
+        "impl_a",
+        "impl_b"
+      ],
+      "successors": [
+        "report"
+      ],
+      "owner": "렌",
+      "resource": "렌",
+      "type": "code",
+      "es": 13.0,
+      "ef": 16.0,
+      "ls": 13.0,
+      "lf": 16.0,
+      "slack": 0.0,
+      "critical": true,
+      "fan_out": 1,
+      "descendant_count": 1
+    },
+    {
+      "id": "report",
+      "title": "루안 최종 보고",
+      "duration": 1.0,
+      "depends_on": [
+        "test",
+        "docs"
+      ],
+      "successors": [],
+      "owner": "소이",
+      "resource": "소이",
+      "type": "ops",
+      "es": 16.0,
+      "ef": 17.0,
+      "ls": 16.0,
+      "lf": 17.0,
+      "slack": 0.0,
+      "critical": true,
+      "fan_out": 0,
+      "descendant_count": 0
+    }
+  ],
+  "bottlenecks": [
+    {
+      "kind": "critical_path",
+      "task": "impl_a",
+      "detail": "임계경로 작업 5개가 전체 기간(17h)을 결정한다. 그중 최장 작업은 impl_a(핵심 모듈 구현, 6h)로, 이 작업이 늦어지면 임무 전체가 같은 만큼 늦어진다."
+    },
+    {
+      "kind": "fan_out",
+      "task": "design",
+      "detail": "design(상세 설계)의 fan-out이 3로 크다. 후행 작업 5개가 이 작업에 매달려 있어 단일 실패 지점(SPOF) 후보다."
+    },
+    {
+      "kind": "near_critical",
+      "task": "impl_b",
+      "detail": "impl_b(보조 모듈 구현)의 여유(slack)가 2h로 작다(준임계). 조금만 지연돼도 임계경로에 합류한다."
+    },
+    {
+      "kind": "convergence",
+      "task": "test",
+      "detail": "test(복합 검사·검증)는 선행 작업 2개가 합류하는 임계 수렴점이다. 선행 중 하나만 늦어도 이 작업이 밀린다."
+    },
+    {
+      "kind": "convergence",
+      "task": "report",
+      "detail": "report(루안 최종 보고)는 선행 작업 2개가 합류하는 임계 수렴점이다. 선행 중 하나만 늦어도 이 작업이 밀린다."
+    },
+    {
+      "kind": "resource_contention",
+      "task": "design",
+      "detail": "자원 '카이' 경합: design(상세 설계, 3~7h)와 design_fast(간이 설계 (대체안), 3~5h)가 2h 겹친다. 동시 수행이 불가능하면 일정이 밀린다.",
+      "pair": [
+        "design",
+        "design_fast"
+      ],
+      "resource": "카이"
+    },
+    {
+      "kind": "resource_contention",
+      "task": "impl_a",
+      "detail": "자원 '타오' 경합: impl_a(핵심 모듈 구현, 7~13h)와 impl_b(보조 모듈 구현, 7~11h)가 4h 겹친다. 동시 수행이 불가능하면 일정이 밀린다.",
+      "pair": [
+        "impl_a",
+        "impl_b"
+      ],
+      "resource": "타오"
+    }
+  ]
+}

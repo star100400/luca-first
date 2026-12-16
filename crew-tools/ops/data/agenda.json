@@ -1,0 +1,56 @@
+{
+  "next_id": 4,
+  "items": [
+    {
+      "id": 1,
+      "title": "Shop Pay 연결 마무리",
+      "description": "전용 결제 지갑 Shop Pay 연결 승인을 기다리는 중. 충전 금액과 1회 한도는 루안이 직접 정한다.",
+      "status": "pending",
+      "priority": "high",
+      "owner": "루안",
+      "due": "",
+      "tags": [
+        "결제",
+        "연결"
+      ],
+      "notes": [],
+      "created_at": "2026-12-16T16:49:22+09:00",
+      "updated_at": "2026-12-16T16:49:22+09:00",
+      "done_at": ""
+    },
+    {
+      "id": 2,
+      "title": "여행 커넥터(Expedia·MyRealTrip·Klook) 재시도",
+      "description": "이용 가능 여부 확인이 일시적으로 실패해 연기된 여행 커넥터 3종의 연결을 다시 시도한다.",
+      "status": "pending",
+      "priority": "normal",
+      "owner": "루카",
+      "due": "",
+      "tags": [
+        "여행",
+        "커넥터"
+      ],
+      "notes": [],
+      "created_at": "2026-12-16T16:49:22+09:00",
+      "updated_at": "2026-12-16T16:49:22+09:00",
+      "done_at": ""
+    },
+    {
+      "id": 3,
+      "title": "매일 Gmail 요약 설정 여부 결정",
+      "description": "계정·보안 알림과 Suno 곡 활동 업데이트 중심의 매일 Gmail 요약 설정 제안에 대한 루안의 선택을 받는다.",
+      "status": "pending",
+      "priority": "normal",
+      "owner": "루안",
+      "due": "",
+      "tags": [
+        "Gmail",
+        "자동화"
+      ],
+      "notes": [],
+      "created_at": "2026-12-16T16:49:22+09:00",
+      "updated_at": "2026-12-16T16:49:22+09:00",
+      "done_at": ""
+    }
+  ]
+}

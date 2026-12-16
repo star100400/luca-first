@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>임무 그래프 예보 — 루루 원정대 특화 기능 개발 파이프라인 (샘플)</title>
+<style>
+body { font-family: sans-serif; margin: 24px; color: #222; background: #fafafa; }
+h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; }
+.meta { color: #555; font-size: 13px; }
+.graph { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 8px; overflow-x: auto; }
+.node rect { fill: #eef3fb; stroke: #5b7fa6; stroke-width: 1.2; }
+.node.critical rect { fill: #fdecea; stroke: #c0392b; stroke-width: 2; }
+.node.failed rect { fill: #333; stroke: #000; stroke-width: 2; }
+.node.failed text { fill: #fff; }
+.node.direct rect { fill: #fff3cd; stroke: #d39e00; stroke-width: 2; }
+.node.indirect rect { fill: #f3e8fd; stroke: #7d3c98; stroke-width: 1.5; }
+.tid { font-size: 12px; font-weight: bold; }
+.ttitle { font-size: 11px; } .tmeta { font-size: 10px; fill: #555; }
+.node.failed .tmeta { fill: #ddd; }
+.edge { fill: none; stroke: #999; stroke-width: 1.2; }
+.edge.critical { stroke: #c0392b; stroke-width: 2; }
+table { border-collapse: collapse; background: #fff; font-size: 13px; }
+th, td { border: 1px solid #ddd; padding: 5px 9px; text-align: left; }
+th { background: #eef3fb; }
+.badge { background: #5b7fa6; color: #fff; border-radius: 8px; padding: 1px 7px; font-size: 11px; }
+.badge.crit { background: #c0392b; }
+.legend { font-size: 12px; color: #444; }
+</style>
+</head>
+<body>
+<h1>임무 그래프 예보 — 루루 원정대 특화 기능 개발 파이프라인 (샘플)</h1>
+<p class="meta">생성: 2026-12-16T17:41:47+09:00 · 전체 예상 기간 <strong>17h</strong> ·
+임계경로: <strong>survey → design → impl_a → test → report</strong></p>
+<div class="graph">
+<svg width="1144" height="254" viewBox="0 0 1144 254" xmlns="http://www.w3.org/2000/svg" role="img"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666"/></marker><marker id="arrC" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#c0392b"/></marker></defs><path class="edge critical" d="M192,51 C224,51 224,51 256,51" marker-end="url(#arrC)"/><path class="edge" d="M192,51 C224,51 224,127 256,127" marker-end="url(#arr)"/><path class="edge critical" d="M424,51 C456,51 456,127 488,127" marker-end="url(#arrC)"/><path class="edge" d="M424,51 C456,51 456,203 488,203" marker-end="url(#arr)"/><path class="edge" d="M424,51 C456,51 456,51 488,51" marker-end="url(#arr)"/><path class="edge critical" d="M656,127 C688,127 688,51 720,51" marker-end="url(#arrC)"/><path class="edge" d="M656,203 C688,203 688,51 720,51" marker-end="url(#arr)"/><path class="edge critical" d="M888,51 C920,51 920,51 952,51" marker-end="url(#arrC)"/><path class="edge" d="M656,51 C804,51 804,51 952,51" marker-end="url(#arr)"/><g class="node critical" data-task="survey"><rect x="24" y="24" width="168" height="54" rx="8"/><text class="tid" x="32" y="43">survey</text><text class="ttitle" x="32" y="59">요구사항 탐색</text><text class="tmeta" x="32" y="73">3h · 여유 0h</text></g><g class="node critical" data-task="design"><rect x="256" y="24" width="168" height="54" rx="8"/><text class="tid" x="264" y="43">design</text><text class="ttitle" x="264" y="59">상세 설계</text><text class="tmeta" x="264" y="73">4h · 여유 0h</text></g><g class="node" data-task="design_fast"><rect x="256" y="100" width="168" height="54" rx="8"/><text class="tid" x="264" y="119">design_fast</text><text class="ttitle" x="264" y="135">간이 설계 (대체안)</text><text class="tmeta" x="264" y="149">2h · 여유 12h</text></g><g class="node critical" data-task="impl_a"><rect x="488" y="100" width="168" height="54" rx="8"/><text class="tid" x="496" y="119">impl_a</text><text class="ttitle" x="496" y="135">핵심 모듈 구현</text><text class="tmeta" x="496" y="149">6h · 여유 0h</text></g><g class="node" data-task="impl_b"><rect x="488" y="176" width="168" height="54" rx="8"/><text class="tid" x="496" y="195">impl_b</text><text class="ttitle" x="496" y="211">보조 모듈 구현</text><text class="tmeta" x="496" y="225">4h · 여유 2h</text></g><g class="node" data-task="docs"><rect x="488" y="24" width="168" height="54" rx="8"/><text class="tid" x="496" y="43">docs</text><text class="ttitle" x="496" y="59">기록·문서화</text><text class="tmeta" x="496" y="73">2h · 여유 7h</text></g><g class="node critical" data-task="test"><rect x="720" y="24" width="168" height="54" rx="8"/><text class="tid" x="728" y="43">test</text><text class="ttitle" x="728" y="59">복합 검사·검증</text><text class="tmeta" x="728" y="73">3h · 여유 0h</text></g><g class="node critical" data-task="report"><rect x="952" y="24" width="168" height="54" rx="8"/><text class="tid" x="960" y="43">report</text><text class="ttitle" x="960" y="59">루안 최종 보고</text><text class="tmeta" x="960" y="73">1h · 여유 0h</text></g></svg>
+</div>
+<p class="legend">범례: <span class="badge crit">임계</span> 임계경로 작업 ·
+검정 = 실패 주입 작업 · 노랑 = 직접 영향 · 보라 = 간접 영향 · 파랑 = 일반 작업</p>
+<h2>작업별 CPM</h2>
+<table>
+<tr><th>작업</th><th>제목</th><th>기간(h)</th><th>ES</th><th>EF</th><th>LS</th><th>LF</th><th>여유</th><th>임계</th><th>담당</th></tr>
+<tr><td><code>survey</code></td><td>요구사항 탐색</td><td>3</td><td>0</td><td>3</td><td>0</td><td>3</td><td>0</td><td><span class="badge crit">임계</span></td><td>리오</td></tr><tr><td><code>design</code></td><td>상세 설계</td><td>4</td><td>3</td><td>7</td><td>3</td><td>7</td><td>0</td><td><span class="badge crit">임계</span></td><td>카이</td></tr><tr><td><code>design_fast</code></td><td>간이 설계 (대체안)</td><td>2</td><td>3</td><td>5</td><td>15</td><td>17</td><td>12</td><td></td><td>카이</td></tr><tr><td><code>impl_a</code></td><td>핵심 모듈 구현</td><td>6</td><td>7</td><td>13</td><td>7</td><td>13</td><td>0</td><td><span class="badge crit">임계</span></td><td>타오</td></tr><tr><td><code>impl_b</code></td><td>보조 모듈 구현</td><td>4</td><td>7</td><td>11</td><td>9</td><td>13</td><td>2</td><td></td><td>타오</td></tr><tr><td><code>docs</code></td><td>기록·문서화</td><td>2</td><td>7</td><td>9</td><td>14</td><td>16</td><td>7</td><td></td><td>노아</td></tr><tr><td><code>test</code></td><td>복합 검사·검증</td><td>3</td><td>13</td><td>16</td><td>13</td><td>16</td><td>0</td><td><span class="badge crit">임계</span></td><td>렌</td></tr><tr><td><code>report</code></td><td>루안 최종 보고</td><td>1</td><td>16</td><td>17</td><td>16</td><td>17</td><td>0</td><td><span class="badge crit">임계</span></td><td>소이</td></tr>
+</table>
+<h2>병목 예보</h2>
+<ul><li><span class='badge'>critical_path</span> 임계경로 작업 5개가 전체 기간(17h)을 결정한다. 그중 최장 작업은 impl_a(핵심 모듈 구현, 6h)로, 이 작업이 늦어지면 임무 전체가 같은 만큼 늦어진다.</li><li><span class='badge'>fan_out</span> design(상세 설계)의 fan-out이 3로 크다. 후행 작업 5개가 이 작업에 매달려 있어 단일 실패 지점(SPOF) 후보다.</li><li><span class='badge'>near_critical</span> impl_b(보조 모듈 구현)의 여유(slack)가 2h로 작다(준임계). 조금만 지연돼도 임계경로에 합류한다.</li><li><span class='badge'>convergence</span> test(복합 검사·검증)는 선행 작업 2개가 합류하는 임계 수렴점이다. 선행 중 하나만 늦어도 이 작업이 밀린다.</li><li><span class='badge'>convergence</span> report(루안 최종 보고)는 선행 작업 2개가 합류하는 임계 수렴점이다. 선행 중 하나만 늦어도 이 작업이 밀린다.</li><li><span class='badge'>resource_contention</span> 자원 &#x27;카이&#x27; 경합: design(상세 설계, 3~7h)와 design_fast(간이 설계 (대체안), 3~5h)가 2h 겹친다. 동시 수행이 불가능하면 일정이 밀린다.</li><li><span class='badge'>resource_contention</span> 자원 &#x27;타오&#x27; 경합: impl_a(핵심 모듈 구현, 7~13h)와 impl_b(보조 모듈 구현, 7~11h)가 4h 겹친다. 동시 수행이 불가능하면 일정이 밀린다.</li></ul>
+
+</body>
+</html>

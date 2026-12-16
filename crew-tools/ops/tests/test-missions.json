@@ -1,0 +1,126 @@
+{
+  "next_id": 3,
+  "missions": [
+    {
+      "id": 1,
+      "type": "image",
+      "title": "전 인원 단체샷 검수",
+      "owner": "비비",
+      "description": "62명 단체샷 최종 검수",
+      "checklist": [
+        {
+          "item_id": "img_open",
+          "name": "전장 직접 열어 검수",
+          "criteria": "결과 이미지를 전장 열어 직접 확인했다 (보고 전 필수, AGENTS.md 교훈)",
+          "passed": true,
+          "checked_by": "루카",
+          "checked_at": "2026-12-16T16:49:27+09:00",
+          "note": "전장 직접 열어 확인"
+        },
+        {
+          "item_id": "img_identity",
+          "name": "인원·캐릭터 동일성 확인",
+          "criteria": "인원 수와 캐릭터 동일성이 명단·모델 시트와 일치한다",
+          "passed": true,
+          "checked_by": "비비",
+          "checked_at": "2026-12-16T16:49:27+09:00",
+          "note": "62명 전원 일치"
+        },
+        {
+          "item_id": "img_cutout",
+          "name": "컷아웃·합성 경계 확인",
+          "criteria": "컷아웃 컨택트 시트로 전원을 확인했고 합성 경계·잘림이 없다",
+          "passed": true,
+          "checked_by": "비비",
+          "checked_at": "2026-12-16T16:49:30+09:00",
+          "note": "컨택트 시트 62명 확인"
+        },
+        {
+          "item_id": "img_quality",
+          "name": "해상도·파일 형식 확인",
+          "criteria": "해상도와 파일 형식(webp 등)이 용도에 맞고 파일이 정상 열람된다",
+          "passed": true,
+          "checked_by": "비비",
+          "checked_at": "2026-12-16T16:49:30+09:00",
+          "note": ""
+        },
+        {
+          "item_id": "img_naming",
+          "name": "파일 경로·명명 규칙 확인",
+          "criteria": "파일이 정해진 경로에 규칙대로 저장됐다",
+          "passed": true,
+          "checked_by": "비비",
+          "checked_at": "2026-12-16T16:49:30+09:00",
+          "note": ""
+        },
+        {
+          "item_id": "img_luca",
+          "name": "루카 최종 검수",
+          "criteria": "부대장 루카의 최종 검수를 통과했다",
+          "passed": true,
+          "checked_by": "루카",
+          "checked_at": "2026-12-16T16:49:31+09:00",
+          "note": ""
+        }
+      ],
+      "created_at": "2026-12-16T16:49:27+09:00",
+      "updated_at": "2026-12-16T16:49:31+09:00"
+    },
+    {
+      "id": 2,
+      "type": "ops",
+      "title": "운영 도구 배포",
+      "owner": "소라",
+      "description": "",
+      "checklist": [
+        {
+          "item_id": "ops_agenda",
+          "name": "안건·일정 확인",
+          "criteria": "관련 안건과 일정을 agenda_tracker로 확인했다",
+          "passed": true,
+          "checked_by": "소라",
+          "checked_at": "2026-12-16T16:49:34+09:00",
+          "note": "일괄 검수"
+        },
+        {
+          "item_id": "ops_assign",
+          "name": "담당자 배정",
+          "criteria": "정 역할 담당을 먼저 배정했고 필요 시 멀티 지원을 정했다",
+          "passed": true,
+          "checked_by": "소라",
+          "checked_at": "2026-12-16T16:49:34+09:00",
+          "note": "일괄 검수"
+        },
+        {
+          "item_id": "ops_briefing",
+          "name": "브리핑 생성",
+          "criteria": "일일 브리핑에 반영했다",
+          "passed": true,
+          "checked_by": "소라",
+          "checked_at": "2026-12-16T16:49:34+09:00",
+          "note": "일괄 검수"
+        },
+        {
+          "item_id": "ops_followup",
+          "name": "후속 조치 등록",
+          "criteria": "남은 후속 조치를 안건으로 등록했다",
+          "passed": true,
+          "checked_by": "소라",
+          "checked_at": "2026-12-16T16:49:34+09:00",
+          "note": "일괄 검수"
+        },
+        {
+          "item_id": "ops_luca",
+          "name": "루카 최종 검수",
+          "criteria": "부대장 루카의 최종 검수를 통과했다",
+          "passed": true,
+          "checked_by": "소라",
+          "checked_at": "2026-12-16T16:49:34+09:00",
+          "note": "일괄 검수"
+        }
+      ],
+      "created_at": "2026-12-16T16:49:34+09:00",
+      "updated_at": "2026-12-16T16:49:34+09:00"
+    }
+  ]
+}

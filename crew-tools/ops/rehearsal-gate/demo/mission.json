@@ -1,0 +1,49 @@
+{
+  "name": "샘플 임무: 입력 복사·변환·검증",
+  "type": "code",
+  "inputs": [
+    "input.txt",
+    "transform.py"
+  ],
+  "steps": [
+    {
+      "id": "s1_read",
+      "action": "read",
+      "path": "input.txt",
+      "expect_contains": "리허설",
+      "description": "입력 읽기"
+    },
+    {
+      "id": "s2_copy",
+      "action": "copy",
+      "src": "input.txt",
+      "dst": "copied.txt",
+      "description": "입력 복사"
+    },
+    {
+      "id": "s3_run",
+      "action": "run",
+      "command": [
+        "python3",
+        "transform.py"
+      ],
+      "produces": [
+        "result.txt"
+      ],
+      "description": "변환 스크립트 실행"
+    },
+    {
+      "id": "s4_assert",
+      "action": "assert_exists",
+      "path": "result.txt",
+      "description": "산출물 확인"
+    },
+    {
+      "id": "s5_write",
+      "action": "write",
+      "path": "summary.md",
+      "content": "# 요약\n리허설 완료\n",
+      "description": "요약 작성"
+    }
+  ]
+}

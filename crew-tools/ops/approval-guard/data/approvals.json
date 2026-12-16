@@ -1,0 +1,242 @@
+{
+  "next_id": 4,
+  "requests": [
+    {
+      "id": 1,
+      "title": "브리핑 파일 저장",
+      "action": "write",
+      "target": "workspace/reports/briefing.md",
+      "detail": "일일 브리핑 마크다운 저장",
+      "reversible": "yes",
+      "cost_level": "none",
+      "cost_krw": 0,
+      "external": false,
+      "sensitivity": "internal",
+      "scope": "single",
+      "requester": "루카",
+      "risk": {
+        "score": 17,
+        "raw_score": 17,
+        "bucket": "auto_candidate",
+        "breakdown": [
+          {
+            "factor": "action",
+            "points": 12,
+            "reason": "작업 유형 'write'"
+          },
+          {
+            "factor": "reversible",
+            "points": 0,
+            "reason": "되돌릴 수 있음"
+          },
+          {
+            "factor": "cost",
+            "points": 0,
+            "reason": "비용 규모 'none'"
+          },
+          {
+            "factor": "external",
+            "points": 0,
+            "reason": "외부 전송 없음"
+          },
+          {
+            "factor": "sensitivity",
+            "points": 5,
+            "reason": "데이터 민감도 'internal'"
+          },
+          {
+            "factor": "scope",
+            "points": 0,
+            "reason": "영향 범위 'single'"
+          },
+          {
+            "factor": "target",
+            "points": 0,
+            "reason": "대상 명시: workspace/reports/briefing.md"
+          }
+        ],
+        "hard_rules": []
+      },
+      "fingerprint": "24ac1e92076a6f4eef5048dbba230a430ae55670c9aa9f5ae1acf992168cc9ab",
+      "status": "approved",
+      "decision": {
+        "decision": "approve",
+        "by": "루안",
+        "at": "2026-12-16T17:43:04+09:00",
+        "note": "",
+        "fingerprint": "24ac1e92076a6f4eef5048dbba230a430ae55670c9aa9f5ae1acf992168cc9ab",
+        "expires_at": "2026-12-16T18:43:04+09:00",
+        "ttl_minutes": 60.0
+      },
+      "mission_id": null,
+      "agenda_id": null,
+      "mission_ref": "",
+      "agenda_ref": "",
+      "thresholds": {
+        "auto": 30,
+        "block": 70
+      },
+      "created_at": "2026-12-16T17:43:03+09:00",
+      "updated_at": "2026-12-16T17:43:04+09:00"
+    },
+    {
+      "id": 2,
+      "title": "고객 안내 메일 발송",
+      "action": "send",
+      "target": "고객 메일",
+      "detail": "",
+      "reversible": "yes",
+      "cost_level": "none",
+      "cost_krw": 0,
+      "external": true,
+      "sensitivity": "personal",
+      "scope": "single",
+      "requester": "루카",
+      "risk": {
+        "score": 61,
+        "raw_score": 61,
+        "bucket": "review",
+        "breakdown": [
+          {
+            "factor": "action",
+            "points": 25,
+            "reason": "작업 유형 'send'"
+          },
+          {
+            "factor": "reversible",
+            "points": 0,
+            "reason": "되돌릴 수 있음"
+          },
+          {
+            "factor": "cost",
+            "points": 0,
+            "reason": "비용 규모 'none'"
+          },
+          {
+            "factor": "external",
+            "points": 18,
+            "reason": "외부 전송/외부 시스템에 영향"
+          },
+          {
+            "factor": "sensitivity",
+            "points": 18,
+            "reason": "데이터 민감도 'personal'"
+          },
+          {
+            "factor": "scope",
+            "points": 0,
+            "reason": "영향 범위 'single'"
+          },
+          {
+            "factor": "target",
+            "points": 0,
+            "reason": "대상 명시: 고객 메일"
+          }
+        ],
+        "hard_rules": []
+      },
+      "fingerprint": "dd93f4143d6799a9e375ff81da54ead62c9af1607e45d590304b90753e8efb06",
+      "status": "approved",
+      "decision": {
+        "decision": "approve",
+        "by": "루안",
+        "at": "2026-12-16T17:43:05+09:00",
+        "note": "수신자 확인함",
+        "fingerprint": "dd93f4143d6799a9e375ff81da54ead62c9af1607e45d590304b90753e8efb06",
+        "expires_at": "2026-12-16T18:43:05+09:00",
+        "ttl_minutes": 60
+      },
+      "mission_id": null,
+      "agenda_id": null,
+      "mission_ref": "",
+      "agenda_ref": "",
+      "thresholds": {
+        "auto": 30,
+        "block": 70
+      },
+      "created_at": "2026-12-16T17:43:03+09:00",
+      "updated_at": "2026-12-16T17:43:05+09:00"
+    },
+    {
+      "id": 3,
+      "title": "비밀 키 포함 결제 실행",
+      "action": "payment",
+      "target": "외부 결제처",
+      "detail": "",
+      "reversible": "no",
+      "cost_level": "high",
+      "cost_krw": 500000.0,
+      "external": true,
+      "sensitivity": "secret",
+      "scope": "all",
+      "requester": "루카",
+      "risk": {
+        "score": 100,
+        "raw_score": 156,
+        "bucket": "block_recommended",
+        "breakdown": [
+          {
+            "factor": "action",
+            "points": 38,
+            "reason": "작업 유형 'payment'"
+          },
+          {
+            "factor": "reversible",
+            "points": 22,
+            "reason": "되돌릴 수 없는 작업"
+          },
+          {
+            "factor": "cost",
+            "points": 24,
+            "reason": "비용 규모 'high' (500,000.0원)"
+          },
+          {
+            "factor": "external",
+            "points": 18,
+            "reason": "외부 전송/외부 시스템에 영향"
+          },
+          {
+            "factor": "sensitivity",
+            "points": 32,
+            "reason": "데이터 민감도 'secret'"
+          },
+          {
+            "factor": "scope",
+            "points": 22,
+            "reason": "영향 범위 'all'"
+          },
+          {
+            "factor": "target",
+            "points": 0,
+            "reason": "대상 명시: 외부 결제처"
+          }
+        ],
+        "hard_rules": [
+          "비밀(secret) 데이터의 외부 전송은 최소 '검토 필요'",
+          "고액·비가역 결제는 최소 '검토 필요'"
+        ]
+      },
+      "fingerprint": "717d01fefb75ac7d7b2749eb57dae787429cfa652f94b2ad75dccc15040ee8b4",
+      "status": "rejected",
+      "decision": {
+        "decision": "reject",
+        "by": "루안",
+        "at": "2026-12-16T17:43:05+09:00",
+        "note": "비밀 데이터 외부 전송 불가",
+        "fingerprint": "717d01fefb75ac7d7b2749eb57dae787429cfa652f94b2ad75dccc15040ee8b4",
+        "expires_at": "",
+        "ttl_minutes": 0
+      },
+      "mission_id": null,
+      "agenda_id": null,
+      "mission_ref": "",
+      "agenda_ref": "",
+      "thresholds": {
+        "auto": 30,
+        "block": 70
+      },
+      "created_at": "2026-12-16T17:43:04+09:00",
+      "updated_at": "2026-12-16T17:43:05+09:00"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "mission": "샘플 임무: 입력 복사·변환·검증",
+  "type": "code",
+  "generated_at": "2026-12-16T17:41:43+09:00",
+  "inputs": [
+    "input.txt",
+    "transform.py"
+  ],
+  "originals_intact": true,
+  "original_hashes": {
+    "input.txt": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+    "transform.py": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794"
+  },
+  "runs": [
+    {
+      "label": "base",
+      "perturbations": [],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "passed",
+          "detail": "21자 읽음",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "passed",
+          "detail": "",
+          "artifacts": [
+            "copied.txt"
+          ]
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "passed",
+          "detail": "exit=0 stdout='transform done' stderr=''",
+          "artifacts": [
+            "result.txt"
+          ]
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "passed",
+          "detail": "존재 확인",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "passed",
+          "detail": "26바이트 기록",
+          "artifacts": [
+            "summary.md"
+          ]
+        }
+      ],
+      "artifacts": {
+        "copied.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "input.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "result.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "summary.md": {
+          "sha256": "cffed4ace93043d4afaac0c202b3c71ea25126f654b93e0c5ac774b5f29ac47f",
+          "size": 26
+        },
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": true,
+      "graceful": true,
+      "affected": false,
+      "sandbox": null
+    },
+    {
+      "label": "perturb:missing_input",
+      "perturbations": [
+        {
+          "perturbation": "missing_input",
+          "target": null,
+          "effect": "입력 삭제: input.txt"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "failed",
+          "detail": "MissionError: 파일 없음: input.txt",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        }
+      ],
+      "artifacts": {
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": false,
+      "graceful": true,
+      "affected": true,
+      "sandbox": null
+    },
+    {
+      "label": "perturb:readonly",
+      "perturbations": [
+        {
+          "perturbation": "readonly",
+          "target": null,
+          "effect": "읽기 전용화: ."
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "passed",
+          "detail": "21자 읽음",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "failed",
+          "detail": "PermissionError: 읽기 전용 경로에 쓰기 시도: rehearsal-bm2ko4sg (권한 실패 모의)",
+          "artifacts": []
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        }
+      ],
+      "artifacts": {
+        "input.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": false,
+      "graceful": true,
+      "affected": true,
+      "sandbox": null
+    },
+    {
+      "label": "perturb:network_offline",
+      "perturbations": [
+        {
+          "perturbation": "network_offline",
+          "target": null,
+          "effect": "네트워크 단절 모의 (http_get 실패 + 무효 프록시 환경)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "passed",
+          "detail": "21자 읽음",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "passed",
+          "detail": "",
+          "artifacts": [
+            "copied.txt"
+          ]
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "passed",
+          "detail": "exit=0 stdout='transform done' stderr=''",
+          "artifacts": [
+            "result.txt"
+          ]
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "passed",
+          "detail": "존재 확인",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "passed",
+          "detail": "26바이트 기록",
+          "artifacts": [
+            "summary.md"
+          ]
+        }
+      ],
+      "artifacts": {
+        "copied.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "input.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "result.txt": {
+          "sha256": "2e44c973b07d75b2acc50280aeecfb08db8fcb5e48186e5619c36d829da3203d",
+          "size": 49
+        },
+        "summary.md": {
+          "sha256": "cffed4ace93043d4afaac0c202b3c71ea25126f654b93e0c5ac774b5f29ac47f",
+          "size": 26
+        },
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": true,
+      "graceful": true,
+      "affected": false,
+      "sandbox": null
+    },
+    {
+      "label": "perturb:corrupt_input",
+      "perturbations": [
+        {
+          "perturbation": "corrupt_input",
+          "target": null,
+          "effect": "입력 손상: input.txt"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "failed",
+          "detail": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        }
+      ],
+      "artifacts": {
+        "input.txt": {
+          "sha256": "38f31124ccc4d0658cbdef71eb1828592c06948f1a1d0308519d005c9fa6b784",
+          "size": 96
+        },
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": false,
+      "graceful": true,
+      "affected": true,
+      "sandbox": null
+    },
+    {
+      "label": "perturb:empty_input",
+      "perturbations": [
+        {
+          "perturbation": "empty_input",
+          "target": null,
+          "effect": "입력 비움: input.txt"
+        }
+      ],
+      "steps": [
+        {
+          "id": "s1_read",
+          "action": "read",
+          "critical": true,
+          "status": "failed",
+          "detail": "MissionError: 기대 문자열 없음: '리허설'",
+          "artifacts": []
+        },
+        {
+          "id": "s2_copy",
+          "action": "copy",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s3_run",
+          "action": "run",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s4_assert",
+          "action": "assert_exists",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        },
+        {
+          "id": "s5_write",
+          "action": "write",
+          "critical": true,
+          "status": "skipped",
+          "detail": "선행 critical 단계 실패로 중단",
+          "artifacts": []
+        }
+      ],
+      "artifacts": {
+        "input.txt": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size": 0
+        },
+        "transform.py": {
+          "sha256": "81ebc9e543a812a1742e18e2eee4d5904691b4d312c245723a43b49f2ffb9794",
+          "size": 169
+        }
+      },
+      "passed": false,
+      "graceful": true,
+      "affected": true,
+      "sandbox": null
+    }
+  ],
+  "premortem": [
+    {
+      "id": "pm_inputs",
+      "scope": "공통",
+      "risk": "입력 파일 누락/경로 변경으로 첫 단계부터 실패",
+      "check": "모든 입력 파일 존재를 실행 직전 assert로 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_original",
+      "scope": "공통",
+      "risk": "실행 중 원본 파일이 오염·훼손된다",
+      "check": "원본 해시를 실행 전후 비교하고 작업은 복사본에서만 한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_partial",
+      "scope": "공통",
+      "risk": "중간 실패 후 부분 산출물이 남아 상태를 오염시킨다",
+      "check": "실패 시 중단·롤백 절차를 하네스에 명시한다",
+      "severity": "medium"
+    },
+    {
+      "id": "pm_s1_read_0",
+      "scope": "단계 s1_read (read)",
+      "risk": "입력 파일이 없거나 경로가 바뀌었다",
+      "check": "입력 파일 존재·경로를 실행 직전 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s1_read_1",
+      "scope": "단계 s1_read (read)",
+      "risk": "파일 인코딩/형식이 기대와 다르다",
+      "check": "샘플 입력으로 파싱을 미리 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s2_copy_0",
+      "scope": "단계 s2_copy (copy)",
+      "risk": "복사 원본이 없거나 대상이 이미 있다",
+      "check": "원본 존재와 대상 충돌 정책을 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s3_run_0",
+      "scope": "단계 s3_run (run)",
+      "risk": "스크립트가 실패하거나 타임아웃난다",
+      "check": "종료 코드·타임아웃·재시도 정책을 정한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s3_run_1",
+      "scope": "단계 s3_run (run)",
+      "risk": "스크립트가 샌드박스 밖을 건드린다",
+      "check": "작업 디렉터리와 상대 경로 사용을 강제한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s4_assert_0",
+      "scope": "단계 s4_assert (assert_exists)",
+      "risk": "선행 단계 산출물이 생성되지 않았다",
+      "check": "선행 단계 성공을 먼저 게이트로 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s5_write_0",
+      "scope": "단계 s5_write (write)",
+      "risk": "출력 경로에 쓰기 권한이 없다",
+      "check": "출력 디렉터리 쓰기 권한을 확인한다",
+      "severity": "high"
+    },
+    {
+      "id": "pm_s5_write_1",
+      "scope": "단계 s5_write (write)",
+      "risk": "기존 파일을 덮어써 원본을 잃는다",
+      "check": "덮어쓰기 전 백업/버전 규칙을 정한다",
+      "severity": "high"
+    },
+    {
+      "id": "gate_code_review",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: 설계 검토 완료",
+      "check": "설계 검토 담당의 검토를 거쳤다",
+      "severity": "medium"
+    },
+    {
+      "id": "gate_code_run",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: 실제 실행 테스트",
+      "check": "프로그램을 실제로 실행해 동작을 확인했다",
+      "severity": "medium"
+    },
+    {
+      "id": "gate_code_output",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: 출력 결과 검증",
+      "check": "테스트 입력에 대한 출력이 기대와 일치한다",
+      "severity": "medium"
+    },
+    {
+      "id": "gate_code_error",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: 에러 처리·종료 코드 확인",
+      "check": "실패 경로와 종료 코드(0/1) 의미가 명확하다",
+      "severity": "medium"
+    },
+    {
+      "id": "gate_code_readme",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: README 사용법 작성",
+      "check": "실행 명령 예시와 입력/출력 형식이 문서화됐다",
+      "severity": "medium"
+    },
+    {
+      "id": "gate_code_luca",
+      "scope": "임무 유형 게이트(code)",
+      "risk": "검수 항목 미충족: 루카 최종 검수",
+      "check": "부대장 루카의 최종 검수를 통과했다",
+      "severity": "medium"
+    }
+  ],
+  "perturbations_graceful": true,
+  "verdict": "PASS"
+}
