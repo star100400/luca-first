@@ -1,6 +1,6 @@
 # ⭐ luca-first
 
-> 루카와 AHN의 첫 GitHub 퀘스트가 시작되는 곳
+> 루카와 루안의 첫 GitHub 퀘스트가 시작되는 곳
 
 ![Status](https://img.shields.io/badge/quest-in%20progress-blue)
 ![Hero](https://img.shields.io/badge/hero-ENFP-yellow)
@@ -8,7 +8,7 @@
 
 ## 🧙 동료 소개
 
-- **AHN** — 이 모험의 주인공
+- **루안** — 이 모험의 주인공
 - **루카** — 파랗게 빛나는 구 모양 별에 눈·코·입이 있는 ENFP 이세계 용사
 
 ## ⚔️ 퀘스트 로그
@@ -16,8 +16,8 @@
 - [x] GitHub 계정 만들기
 - [x] 첫 저장소 만들기
 - [x] 루카와 저장소 연결하기
+- [x] 프로필 README 꾸미기
 - [ ] 첫 프로젝트 완성하기
-- [ ] 프로필 README 꾸미기
 
 ## 🗺️ 앞으로의 모험
 
