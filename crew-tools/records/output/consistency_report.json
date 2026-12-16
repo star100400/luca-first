@@ -1,0 +1,637 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "item": "roster 명단 · 지휘부",
+      "expected": "2",
+      "actual": "2",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 정보탐색부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 코드 작성부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 디자인·영상부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 기록·문서부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 음악·콘텐츠부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 명단 · 운영·지원부",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 전체 인원",
+      "expected": "62",
+      "actual": "62",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "roster 중복 이름",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 지휘부·정보탐색부 (01-command-info.md)",
+      "expected": "12",
+      "actual": "12",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 지휘부·정보탐색부 (01-command-info.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 코드 작성부 (02-code-beastfolk.md)",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 코드 작성부 (02-code-beastfolk.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 디자인·영상부 (03-design-elf.md)",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 디자인·영상부 (03-design-elf.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 기록·문서부 (04-records-sage.md)",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 기록·문서부 (04-records-sage.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 음악·콘텐츠부 (05-music-spirit.md)",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 음악·콘텐츠부 (05-music-spirit.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 · 운영·지원부 (06-ops-dwarf.md)",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 소속 부서 일치 · 운영·지원부 (06-ops-dwarf.md)",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 전체 섹션",
+      "expected": "62",
+      "actual": "62",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트 중복 이름",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "캐릭터 시트 섹션 본문 필수 항목",
+      "expected": "전부 완비",
+      "actual": "전부 완비",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "시트에 빠진 명단 이름",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "명단에 없는 시트 이름",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "모델 시트 이미지 파일 수 (*-model-sheet.webp)",
+      "expected": "62",
+      "actual": "62",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "모델 시트 이미지 무결성 (WEBP 열기)",
+      "expected": "전부 정상",
+      "actual": "전부 정상",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "모델시트 파일명 대응 · 명단 이름의 파일 누락",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "모델시트 파일명 대응 · 명단에 없는 파일",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "모델 시트 이미지 내용 중복 (SHA256)",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 1차 캐릭터 섹션 수",
+      "expected": "12",
+      "actual": "12",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 1차 모델시트 이미지 수",
+      "expected": "12",
+      "actual": "12",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 1차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-info-group-photo.webp"
+    },
+    {
+      "item": "Notion 1차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 2차 캐릭터 섹션 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 2차 모델시트 이미지 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 2차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-code-group-photo.webp"
+    },
+    {
+      "item": "Notion 2차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 3차 캐릭터 섹션 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 3차 모델시트 이미지 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 3차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-design-group-photo.webp"
+    },
+    {
+      "item": "Notion 3차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 4차 캐릭터 섹션 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 4차 모델시트 이미지 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 4차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-records-group-photo.webp"
+    },
+    {
+      "item": "Notion 4차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 5차 캐릭터 섹션 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 5차 모델시트 이미지 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 5차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-music-group-photo.webp"
+    },
+    {
+      "item": "Notion 5차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 6차 캐릭터 섹션 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 6차 모델시트 이미지 수",
+      "expected": "10",
+      "actual": "10",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 6차 단체사진 등 기타 이미지 수",
+      "expected": "1",
+      "actual": "1",
+      "verdict": "통과",
+      "note": "dept-ops-group-photo.webp"
+    },
+    {
+      "item": "Notion 6차 이름 순서 = 시트 파일",
+      "expected": "일치",
+      "actual": "일치",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 전체 모델시트 이미지 수",
+      "expected": "62",
+      "actual": "62",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion에만 있는 모델시트 파일",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "로컬에만 있는 모델시트 파일",
+      "expected": "없음",
+      "actual": "없음",
+      "verdict": "통과",
+      "note": ""
+    },
+    {
+      "item": "Notion 기타 이미지의 로컬 원본 존재",
+      "expected": "전부 존재",
+      "actual": "전부 존재",
+      "verdict": "통과",
+      "note": ""
+    }
+  ],
+  "problems": [],
+  "roster": {
+    "지휘부": [
+      "루안",
+      "루카"
+    ],
+    "정보탐색부": [
+      "테오",
+      "라온",
+      "다온",
+      "세온",
+      "지온",
+      "가온",
+      "한결",
+      "유나",
+      "도윤",
+      "서아"
+    ],
+    "코드 작성부": [
+      "미로",
+      "재인",
+      "시우",
+      "연우",
+      "하준",
+      "단우",
+      "준서",
+      "이안",
+      "현우",
+      "지호"
+    ],
+    "디자인·영상부": [
+      "비비",
+      "루나",
+      "하늘",
+      "민서",
+      "지민",
+      "채원",
+      "동현",
+      "수아",
+      "건우",
+      "예린"
+    ],
+    "기록·문서부": [
+      "해온",
+      "온유",
+      "지아",
+      "태민",
+      "소율",
+      "다은",
+      "준혁",
+      "아린",
+      "경민",
+      "혜원"
+    ],
+    "음악·콘텐츠부": [
+      "리라",
+      "가율",
+      "선우",
+      "해린",
+      "정민",
+      "보미",
+      "시현",
+      "나래",
+      "우진",
+      "다솜"
+    ],
+    "운영·지원부": [
+      "소라",
+      "유정",
+      "민재",
+      "서연",
+      "준영",
+      "강민",
+      "현서",
+      "도현",
+      "나윤",
+      "재민"
+    ]
+  },
+  "sheets": {
+    "01-command-info.md": [
+      "루안",
+      "루카",
+      "테오",
+      "라온",
+      "다온",
+      "세온",
+      "지온",
+      "가온",
+      "한결",
+      "유나",
+      "도윤",
+      "서아"
+    ],
+    "02-code-beastfolk.md": [
+      "미로",
+      "재인",
+      "시우",
+      "연우",
+      "하준",
+      "단우",
+      "준서",
+      "이안",
+      "현우",
+      "지호"
+    ],
+    "03-design-elf.md": [
+      "비비",
+      "루나",
+      "하늘",
+      "민서",
+      "지민",
+      "채원",
+      "동현",
+      "수아",
+      "건우",
+      "예린"
+    ],
+    "04-records-sage.md": [
+      "해온",
+      "온유",
+      "지아",
+      "태민",
+      "소율",
+      "다은",
+      "준혁",
+      "아린",
+      "경민",
+      "혜원"
+    ],
+    "05-music-spirit.md": [
+      "리라",
+      "가율",
+      "선우",
+      "해린",
+      "정민",
+      "보미",
+      "시현",
+      "나래",
+      "우진",
+      "다솜"
+    ],
+    "06-ops-dwarf.md": [
+      "소라",
+      "유정",
+      "민재",
+      "서연",
+      "준영",
+      "강민",
+      "현서",
+      "도현",
+      "나윤",
+      "재민"
+    ]
+  },
+  "images": [
+    "arin-model-sheet.webp",
+    "bibi-model-sheet.webp",
+    "bomi-model-sheet.webp",
+    "chaewon-model-sheet.webp",
+    "daeun-model-sheet.webp",
+    "danwoo-model-sheet.webp",
+    "daon-model-sheet.webp",
+    "dasom-model-sheet.webp",
+    "dohyun-model-sheet.webp",
+    "donghyun-model-sheet.webp",
+    "doyun-model-sheet.webp",
+    "gangmin-model-sheet.webp",
+    "gaon-model-sheet.webp",
+    "gayul-model-sheet.webp",
+    "geonwoo-model-sheet.webp",
+    "gyeongmin-model-sheet.webp",
+    "haeon-model-sheet.webp",
+    "haerin-model-sheet.webp",
+    "hajun-model-sheet.webp",
+    "haneul-model-sheet.webp",
+    "hangyeol-model-sheet.webp",
+    "hyeonseo-model-sheet.webp",
+    "hyewon-model-sheet.webp",
+    "hyunwoo-model-sheet.webp",
+    "ian-model-sheet.webp",
+    "jaein-model-sheet.webp",
+    "jaemin-model-sheet.webp",
+    "jeongmin-model-sheet.webp",
+    "jia-model-sheet.webp",
+    "jiho-model-sheet.webp",
+    "jimin-model-sheet.webp",
+    "jion-model-sheet.webp",
+    "junhyuk-model-sheet.webp",
+    "junseo-model-sheet.webp",
+    "junyoung-model-sheet.webp",
+    "lira-model-sheet.webp",
+    "luca-model-sheet.webp",
+    "luna-model-sheet.webp",
+    "minjae-model-sheet.webp",
+    "minseo-model-sheet.webp",
+    "miro-model-sheet.webp",
+    "narae-model-sheet.webp",
+    "nayun-model-sheet.webp",
+    "onyu-model-sheet.webp",
+    "raon-model-sheet.webp",
+    "ruan-model-sheet.webp",
+    "seoa-model-sheet.webp",
+    "seon-model-sheet.webp",
+    "seonwoo-model-sheet.webp",
+    "seoyeon-model-sheet.webp",
+    "sihyun-model-sheet.webp",
+    "siu-model-sheet.webp",
+    "sora-model-sheet.webp",
+    "soyul-model-sheet.webp",
+    "sua-model-sheet.webp",
+    "taemin-model-sheet.webp",
+    "theo-model-sheet.webp",
+    "woojin-model-sheet.webp",
+    "yeonwoo-model-sheet.webp",
+    "yerin-model-sheet.webp",
+    "yujeong-model-sheet.webp",
+    "yuna-model-sheet.webp"
+  ]
+}
