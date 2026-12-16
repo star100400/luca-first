@@ -1,0 +1,1535 @@
+{
+  "schema": "style-genome",
+  "genome_version": "1.0",
+  "created_at": "2026-12-16T08:45:12.854742+00:00",
+  "sample_count": 12,
+  "source_files": [
+    "/home/hatch/workspace/party/characters/images/arin-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/bibi-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/bomi-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/chaewon-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/daeun-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/danwoo-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/daon-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/dasom-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/dohyun-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/donghyun-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/doyun-model-sheet.webp",
+    "/home/hatch/workspace/party/characters/images/gangmin-model-sheet.webp"
+  ],
+  "skipped_files": [],
+  "palette": [
+    {
+      "rgb": [
+        197,
+        184,
+        171
+      ],
+      "hex": "#C5B8AB",
+      "weight": 0.2016
+    },
+    {
+      "rgb": [
+        236,
+        227,
+        215
+      ],
+      "hex": "#ECE3D7",
+      "weight": 0.186
+    },
+    {
+      "rgb": [
+        101,
+        69,
+        50
+      ],
+      "hex": "#654532",
+      "weight": 0.1484
+    },
+    {
+      "rgb": [
+        31,
+        47,
+        85
+      ],
+      "hex": "#1F2F55",
+      "weight": 0.1382
+    },
+    {
+      "rgb": [
+        26,
+        32,
+        43
+      ],
+      "hex": "#1A202B",
+      "weight": 0.1352
+    },
+    {
+      "rgb": [
+        142,
+        127,
+        127
+      ],
+      "hex": "#8E7F7F",
+      "weight": 0.0858
+    },
+    {
+      "rgb": [
+        209,
+        119,
+        46
+      ],
+      "hex": "#D1772E",
+      "weight": 0.0634
+    },
+    {
+      "rgb": [
+        78,
+        76,
+        130
+      ],
+      "hex": "#4E4C82",
+      "weight": 0.0414
+    }
+  ],
+  "warmth": {
+    "mean": 0.0659,
+    "std": 0.1636,
+    "min": -0.1634,
+    "max": 0.4391
+  },
+  "warmth_bg": {
+    "mean": 0.0003,
+    "std": 0.001,
+    "min": 0.0,
+    "max": 0.0037
+  },
+  "highlight_lum": {
+    "mean": 0.9964,
+    "std": 0.0018,
+    "min": 0.9922,
+    "max": 1.0
+  },
+  "vivid_saturation": {
+    "mean": 0.5444,
+    "std": 0.1177,
+    "min": 0.294,
+    "max": 0.7133
+  },
+  "brightness_p50": {
+    "mean": 0.44,
+    "std": 0.2353,
+    "min": 0.1765,
+    "max": 0.8742
+  },
+  "saturation_mean": {
+    "mean": 0.3924,
+    "std": 0.1504,
+    "min": 0.1514,
+    "max": 0.6174
+  },
+  "brightness_mean": {
+    "mean": 0.4929,
+    "std": 0.1814,
+    "min": 0.3043,
+    "max": 0.845
+  },
+  "brightness_std": {
+    "mean": 0.2211,
+    "std": 0.0508,
+    "min": 0.1046,
+    "max": 0.2985
+  },
+  "brightness_histogram8_mean": [
+    0.0883,
+    0.2213,
+    0.1174,
+    0.087,
+    0.104,
+    0.1076,
+    0.141,
+    0.1334
+  ],
+  "edge_density": {
+    "mean": 0.4075,
+    "std": 0.0777,
+    "min": 0.236,
+    "max": 0.509
+  },
+  "line_thickness_est": {
+    "mean": 0.9822,
+    "std": 0.0866,
+    "min": 0.803,
+    "max": 1.091
+  },
+  "per_image": [
+    {
+      "foreground_ratio": 0.6082,
+      "bright_rgb": [
+        253.24,
+        253.23,
+        253.23
+      ],
+      "palette": [
+        {
+          "rgb": [
+            241,
+            231,
+            222
+          ],
+          "hex": "#F1E7DE",
+          "weight": 0.3622
+        },
+        {
+          "rgb": [
+            210,
+            199,
+            192
+          ],
+          "hex": "#D2C7C0",
+          "weight": 0.2472
+        },
+        {
+          "rgb": [
+            164,
+            195,
+            220
+          ],
+          "hex": "#A4C3DC",
+          "weight": 0.1414
+        },
+        {
+          "rgb": [
+            179,
+            163,
+            150
+          ],
+          "hex": "#B3A396",
+          "weight": 0.1227
+        },
+        {
+          "rgb": [
+            110,
+            146,
+            175
+          ],
+          "hex": "#6E92AF",
+          "weight": 0.079
+        },
+        {
+          "rgb": [
+            77,
+            86,
+            95
+          ],
+          "hex": "#4D565F",
+          "weight": 0.0474
+        }
+      ],
+      "mean_rgb": [
+        196.53,
+        196.02,
+        195.42
+      ],
+      "warmth": 0.0028,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.3516,
+      "hue_hist12": [
+        0.0799,
+        0.0743,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7435,
+        0.1023,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.1592,
+      "saturation_std": 0.1284,
+      "brightness": {
+        "mean": 0.769,
+        "std": 0.1575,
+        "p10": 0.5577,
+        "p50": 0.7892,
+        "p90": 0.9377,
+        "histogram8": [
+          0.0003,
+          0.0126,
+          0.0185,
+          0.0341,
+          0.0931,
+          0.2202,
+          0.312,
+          0.3092
+        ]
+      },
+      "edge_density": 0.3016,
+      "mean_gradient": 29.74,
+      "line_thickness_est": 0.848,
+      "file": "/home/hatch/workspace/party/characters/images/arin-model-sheet.webp",
+      "size": [
+        1408,
+        1760
+      ]
+    },
+    {
+      "foreground_ratio": 0.59,
+      "bright_rgb": [
+        253.24,
+        253.24,
+        253.23
+      ],
+      "palette": [
+        {
+          "rgb": [
+            235,
+            226,
+            228
+          ],
+          "hex": "#EBE2E4",
+          "weight": 0.3331
+        },
+        {
+          "rgb": [
+            198,
+            190,
+            202
+          ],
+          "hex": "#C6BECA",
+          "weight": 0.2719
+        },
+        {
+          "rgb": [
+            165,
+            158,
+            175
+          ],
+          "hex": "#A59EAF",
+          "weight": 0.2008
+        },
+        {
+          "rgb": [
+            141,
+            123,
+            117
+          ],
+          "hex": "#8D7B75",
+          "weight": 0.076
+        },
+        {
+          "rgb": [
+            82,
+            101,
+            163
+          ],
+          "hex": "#5265A3",
+          "weight": 0.0613
+        },
+        {
+          "rgb": [
+            29,
+            46,
+            99
+          ],
+          "hex": "#1D2E63",
+          "weight": 0.0569
+        }
+      ],
+      "mean_rgb": [
+        183.17,
+        177.22,
+        190.45
+      ],
+      "warmth": -0.0195,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.5245,
+      "hue_hist12": [
+        0.1075,
+        0.0971,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0057,
+        0.7723,
+        0.0084,
+        0.0076,
+        0.0014,
+        0.0
+      ],
+      "saturation_mean": 0.1646,
+      "saturation_std": 0.1953,
+      "brightness": {
+        "mean": 0.7079,
+        "std": 0.1998,
+        "p10": 0.4204,
+        "p50": 0.7469,
+        "p90": 0.9212,
+        "histogram8": [
+          0.0126,
+          0.0303,
+          0.039,
+          0.0623,
+          0.1267,
+          0.2356,
+          0.2501,
+          0.2434
+        ]
+      },
+      "edge_density": 0.4062,
+      "mean_gradient": 38.78,
+      "line_thickness_est": 0.923,
+      "file": "/home/hatch/workspace/party/characters/images/bibi-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.5048,
+      "bright_rgb": [
+        255.0,
+        255.0,
+        253.1
+      ],
+      "palette": [
+        {
+          "rgb": [
+            237,
+            130,
+            42
+          ],
+          "hex": "#ED822A",
+          "weight": 0.2487
+        },
+        {
+          "rgb": [
+            191,
+            87,
+            25
+          ],
+          "hex": "#BF5719",
+          "weight": 0.1941
+        },
+        {
+          "rgb": [
+            241,
+            182,
+            121
+          ],
+          "hex": "#F1B679",
+          "weight": 0.1863
+        },
+        {
+          "rgb": [
+            248,
+            225,
+            194
+          ],
+          "hex": "#F8E1C2",
+          "weight": 0.1628
+        },
+        {
+          "rgb": [
+            192,
+            128,
+            82
+          ],
+          "hex": "#C08052",
+          "weight": 0.1123
+        },
+        {
+          "rgb": [
+            92,
+            56,
+            39
+          ],
+          "hex": "#5C3827",
+          "weight": 0.0958
+        }
+      ],
+      "mean_rgb": [
+        212.54,
+        139.91,
+        82.83
+      ],
+      "warmth": 0.4391,
+      "warmth_bg": 0.0037,
+      "highlight_lum": 0.9991,
+      "vivid_saturation": 0.6669,
+      "hue_hist12": [
+        0.8209,
+        0.1791,
+        0.0001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.6174,
+      "saturation_std": 0.2469,
+      "brightness": {
+        "mean": 0.6083,
+        "std": 0.1945,
+        "p10": 0.3517,
+        "p50": 0.5982,
+        "p90": 0.8825,
+        "histogram8": [
+          0.0017,
+          0.0411,
+          0.0732,
+          0.1689,
+          0.266,
+          0.1901,
+          0.1499,
+          0.1092
+        ]
+      },
+      "edge_density": 0.4262,
+      "mean_gradient": 41.41,
+      "line_thickness_est": 0.945,
+      "file": "/home/hatch/workspace/party/characters/images/bomi-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.529,
+      "bright_rgb": [
+        253.25,
+        253.25,
+        253.25
+      ],
+      "palette": [
+        {
+          "rgb": [
+            76,
+            64,
+            133
+          ],
+          "hex": "#4C4085",
+          "weight": 0.2759
+        },
+        {
+          "rgb": [
+            38,
+            35,
+            88
+          ],
+          "hex": "#262358",
+          "weight": 0.2137
+        },
+        {
+          "rgb": [
+            233,
+            217,
+            215
+          ],
+          "hex": "#E9D9D7",
+          "weight": 0.169
+        },
+        {
+          "rgb": [
+            183,
+            168,
+            184
+          ],
+          "hex": "#B7A8B8",
+          "weight": 0.1402
+        },
+        {
+          "rgb": [
+            118,
+            113,
+            180
+          ],
+          "hex": "#7671B4",
+          "weight": 0.1278
+        },
+        {
+          "rgb": [
+            151,
+            117,
+            112
+          ],
+          "hex": "#977570",
+          "weight": 0.0734
+        }
+      ],
+      "mean_rgb": [
+        119.92,
+        107.67,
+        148.06
+      ],
+      "warmth": -0.105,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.5375,
+      "hue_hist12": [
+        0.0625,
+        0.0099,
+        0.0001,
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.3678,
+        0.5227,
+        0.0261,
+        0.0047,
+        0.0052
+      ],
+      "saturation_mean": 0.3995,
+      "saturation_std": 0.2343,
+      "brightness": {
+        "mean": 0.4547,
+        "std": 0.2539,
+        "p10": 0.1644,
+        "p50": 0.383,
+        "p90": 0.8583,
+        "histogram8": [
+          0.0465,
+          0.2173,
+          0.2278,
+          0.1167,
+          0.1055,
+          0.0998,
+          0.1021,
+          0.0843
+        ]
+      },
+      "edge_density": 0.509,
+      "mean_gradient": 55.78,
+      "line_thickness_est": 1.065,
+      "file": "/home/hatch/workspace/party/characters/images/chaewon-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.5908,
+      "bright_rgb": [
+        253.18,
+        253.18,
+        253.18
+      ],
+      "palette": [
+        {
+          "rgb": [
+            31,
+            45,
+            75
+          ],
+          "hex": "#1F2D4B",
+          "weight": 0.3763
+        },
+        {
+          "rgb": [
+            16,
+            27,
+            47
+          ],
+          "hex": "#101B2F",
+          "weight": 0.2683
+        },
+        {
+          "rgb": [
+            229,
+            217,
+            211
+          ],
+          "hex": "#E5D9D3",
+          "weight": 0.1067
+        },
+        {
+          "rgb": [
+            75,
+            75,
+            85
+          ],
+          "hex": "#4B4B55",
+          "weight": 0.0957
+        },
+        {
+          "rgb": [
+            177,
+            168,
+            168
+          ],
+          "hex": "#B1A8A8",
+          "weight": 0.085
+        },
+        {
+          "rgb": [
+            132,
+            120,
+            116
+          ],
+          "hex": "#847874",
+          "weight": 0.068
+        }
+      ],
+      "mean_rgb": [
+        71.94,
+        77.27,
+        94.03
+      ],
+      "warmth": -0.1331,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9922,
+      "vivid_saturation": 0.6031,
+      "hue_hist12": [
+        0.0335,
+        0.0104,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0027,
+        0.9511,
+        0.0023,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.4611,
+      "saturation_std": 0.258,
+      "brightness": {
+        "mean": 0.3043,
+        "std": 0.2581,
+        "p10": 0.0953,
+        "p50": 0.1765,
+        "p90": 0.7875,
+        "histogram8": [
+          0.2272,
+          0.4301,
+          0.0733,
+          0.0463,
+          0.05,
+          0.0572,
+          0.062,
+          0.0538
+        ]
+      },
+      "edge_density": 0.3419,
+      "mean_gradient": 44.69,
+      "line_thickness_est": 0.972,
+      "file": "/home/hatch/workspace/party/characters/images/daeun-model-sheet.webp",
+      "size": [
+        1408,
+        1760
+      ]
+    },
+    {
+      "foreground_ratio": 0.5037,
+      "bright_rgb": [
+        253.23,
+        253.23,
+        253.23
+      ],
+      "palette": [
+        {
+          "rgb": [
+            32,
+            32,
+            36
+          ],
+          "hex": "#202024",
+          "weight": 0.2697
+        },
+        {
+          "rgb": [
+            203,
+            130,
+            52
+          ],
+          "hex": "#CB8234",
+          "weight": 0.2063
+        },
+        {
+          "rgb": [
+            120,
+            86,
+            53
+          ],
+          "hex": "#785635",
+          "weight": 0.1896
+        },
+        {
+          "rgb": [
+            31,
+            50,
+            91
+          ],
+          "hex": "#1F325B",
+          "weight": 0.1538
+        },
+        {
+          "rgb": [
+            204,
+            170,
+            130
+          ],
+          "hex": "#CCAA82",
+          "weight": 0.1214
+        },
+        {
+          "rgb": [
+            220,
+            215,
+            210
+          ],
+          "hex": "#DCD7D2",
+          "weight": 0.0592
+        }
+      ],
+      "mean_rgb": [
+        116.08,
+        93.43,
+        73.16
+      ],
+      "warmth": 0.2268,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.6524,
+      "hue_hist12": [
+        0.2035,
+        0.4514,
+        0.0004,
+        0.0002,
+        0.0001,
+        0.0001,
+        0.0023,
+        0.3409,
+        0.0011,
+        0.0001,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.5189,
+      "saturation_std": 0.2764,
+      "brightness": {
+        "mean": 0.3839,
+        "std": 0.2412,
+        "p10": 0.1035,
+        "p50": 0.3467,
+        "p90": 0.7457,
+        "histogram8": [
+          0.146,
+          0.2691,
+          0.1132,
+          0.1185,
+          0.1777,
+          0.0778,
+          0.0739,
+          0.0239
+        ]
+      },
+      "edge_density": 0.5043,
+      "mean_gradient": 58.37,
+      "line_thickness_est": 1.086,
+      "file": "/home/hatch/workspace/party/characters/images/danwoo-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.4872,
+      "bright_rgb": [
+        253.23,
+        253.23,
+        253.22
+      ],
+      "palette": [
+        {
+          "rgb": [
+            36,
+            42,
+            76
+          ],
+          "hex": "#242A4C",
+          "weight": 0.2704
+        },
+        {
+          "rgb": [
+            139,
+            89,
+            61
+          ],
+          "hex": "#8B593D",
+          "weight": 0.2086
+        },
+        {
+          "rgb": [
+            85,
+            53,
+            39
+          ],
+          "hex": "#553527",
+          "weight": 0.1708
+        },
+        {
+          "rgb": [
+            239,
+            225,
+            213
+          ],
+          "hex": "#EFE1D5",
+          "weight": 0.1472
+        },
+        {
+          "rgb": [
+            161,
+            129,
+            109
+          ],
+          "hex": "#A1816D",
+          "weight": 0.1037
+        },
+        {
+          "rgb": [
+            201,
+            174,
+            153
+          ],
+          "hex": "#C9AE99",
+          "weight": 0.0993
+        }
+      ],
+      "mean_rgb": [
+        125.99,
+        103.46,
+        97.92
+      ],
+      "warmth": 0.1254,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.5429,
+      "hue_hist12": [
+        0.5817,
+        0.046,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0005,
+        0.3519,
+        0.0188,
+        0.0001,
+        0.0002,
+        0.0009
+      ],
+      "saturation_mean": 0.4311,
+      "saturation_std": 0.2165,
+      "brightness": {
+        "mean": 0.4297,
+        "std": 0.2594,
+        "p10": 0.1497,
+        "p50": 0.3681,
+        "p90": 0.8846,
+        "histogram8": [
+          0.067,
+          0.2675,
+          0.1749,
+          0.1657,
+          0.0773,
+          0.0772,
+          0.0644,
+          0.1061
+        ]
+      },
+      "edge_density": 0.4521,
+      "mean_gradient": 52.41,
+      "line_thickness_est": 1.037,
+      "file": "/home/hatch/workspace/party/characters/images/daon-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.549,
+      "bright_rgb": [
+        254.17,
+        254.16,
+        254.14
+      ],
+      "palette": [
+        {
+          "rgb": [
+            230,
+            234,
+            204
+          ],
+          "hex": "#E6EACC",
+          "weight": 0.2767
+        },
+        {
+          "rgb": [
+            244,
+            243,
+            225
+          ],
+          "hex": "#F4F3E1",
+          "weight": 0.2454
+        },
+        {
+          "rgb": [
+            214,
+            217,
+            184
+          ],
+          "hex": "#D6D9B8",
+          "weight": 0.2039
+        },
+        {
+          "rgb": [
+            192,
+            200,
+            163
+          ],
+          "hex": "#C0C8A3",
+          "weight": 0.1602
+        },
+        {
+          "rgb": [
+            166,
+            177,
+            139
+          ],
+          "hex": "#A6B18B",
+          "weight": 0.0831
+        },
+        {
+          "rgb": [
+            128,
+            143,
+            105
+          ],
+          "hex": "#808F69",
+          "weight": 0.0307
+        }
+      ],
+      "mean_rgb": [
+        216.08,
+        220.1,
+        190.16
+      ],
+      "warmth": 0.0638,
+      "warmth_bg": 0.0001,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.294,
+      "hue_hist12": [
+        0.1097,
+        0.3973,
+        0.383,
+        0.0863,
+        0.0238,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.1514,
+      "saturation_std": 0.0626,
+      "brightness": {
+        "mean": 0.845,
+        "std": 0.1046,
+        "p10": 0.6981,
+        "p50": 0.8742,
+        "p90": 0.9504,
+        "histogram8": [
+          0.0,
+          0.0,
+          0.0006,
+          0.0067,
+          0.0373,
+          0.1266,
+          0.332,
+          0.4968
+        ]
+      },
+      "edge_density": 0.236,
+      "mean_gradient": 24.4,
+      "line_thickness_est": 0.803,
+      "file": "/home/hatch/workspace/party/characters/images/dasom-model-sheet.webp",
+      "size": [
+        1408,
+        1760
+      ]
+    },
+    {
+      "foreground_ratio": 0.495,
+      "bright_rgb": [
+        253.24,
+        253.24,
+        253.24
+      ],
+      "palette": [
+        {
+          "rgb": [
+            35,
+            36,
+            35
+          ],
+          "hex": "#232423",
+          "weight": 0.2518
+        },
+        {
+          "rgb": [
+            85,
+            72,
+            59
+          ],
+          "hex": "#55483B",
+          "weight": 0.2432
+        },
+        {
+          "rgb": [
+            144,
+            128,
+            114
+          ],
+          "hex": "#908072",
+          "weight": 0.1856
+        },
+        {
+          "rgb": [
+            36,
+            66,
+            94
+          ],
+          "hex": "#24425E",
+          "weight": 0.1246
+        },
+        {
+          "rgb": [
+            211,
+            177,
+            147
+          ],
+          "hex": "#D3B193",
+          "weight": 0.1148
+        },
+        {
+          "rgb": [
+            219,
+            215,
+            209
+          ],
+          "hex": "#DBD7D1",
+          "weight": 0.0801
+        }
+      ],
+      "mean_rgb": [
+        102.67,
+        95.64,
+        89.06
+      ],
+      "warmth": 0.071,
+      "warmth_bg": -0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.4893,
+      "hue_hist12": [
+        0.3446,
+        0.2193,
+        0.0004,
+        0.0,
+        0.0001,
+        0.0001,
+        0.262,
+        0.1735,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saturation_mean": 0.3412,
+      "saturation_std": 0.2218,
+      "brightness": {
+        "mean": 0.3804,
+        "std": 0.2358,
+        "p10": 0.129,
+        "p50": 0.2894,
+        "p90": 0.775,
+        "histogram8": [
+          0.091,
+          0.3115,
+          0.1968,
+          0.0992,
+          0.1108,
+          0.0665,
+          0.1044,
+          0.0198
+        ]
+      },
+      "edge_density": 0.444,
+      "mean_gradient": 50.02,
+      "line_thickness_est": 1.017,
+      "file": "/home/hatch/workspace/party/characters/images/dohyun-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.3959,
+      "bright_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "palette": [
+        {
+          "rgb": [
+            18,
+            43,
+            88
+          ],
+          "hex": "#122B58",
+          "weight": 0.3227
+        },
+        {
+          "rgb": [
+            14,
+            27,
+            51
+          ],
+          "hex": "#0E1B33",
+          "weight": 0.2057
+        },
+        {
+          "rgb": [
+            226,
+            223,
+            224
+          ],
+          "hex": "#E2DFE0",
+          "weight": 0.1679
+        },
+        {
+          "rgb": [
+            79,
+            90,
+            117
+          ],
+          "hex": "#4F5A75",
+          "weight": 0.1109
+        },
+        {
+          "rgb": [
+            143,
+            137,
+            146
+          ],
+          "hex": "#8F8992",
+          "weight": 0.1078
+        },
+        {
+          "rgb": [
+            184,
+            182,
+            191
+          ],
+          "hex": "#B8B6BF",
+          "weight": 0.0851
+        }
+      ],
+      "mean_rgb": [
+        87.36,
+        97.47,
+        121.48
+      ],
+      "warmth": -0.1634,
+      "warmth_bg": 0.0,
+      "highlight_lum": 1.0,
+      "vivid_saturation": 0.7133,
+      "hue_hist12": [
+        0.0221,
+        0.0145,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0055,
+        0.9566,
+        0.0012,
+        0.0,
+        0.0,
+        0.0001
+      ],
+      "saturation_mean": 0.4948,
+      "saturation_std": 0.3461,
+      "brightness": {
+        "mean": 0.3811,
+        "std": 0.2985,
+        "p10": 0.0918,
+        "p50": 0.2249,
+        "p90": 0.8689,
+        "histogram8": [
+          0.2058,
+          0.3156,
+          0.0754,
+          0.0642,
+          0.078,
+          0.0607,
+          0.1086,
+          0.0917
+        ]
+      },
+      "edge_density": 0.4608,
+      "mean_gradient": 58.96,
+      "line_thickness_est": 1.091,
+      "file": "/home/hatch/workspace/party/characters/images/donghyun-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    },
+    {
+      "foreground_ratio": 0.5951,
+      "bright_rgb": [
+        253.24,
+        253.24,
+        253.24
+      ],
+      "palette": [
+        {
+          "rgb": [
+            24,
+            35,
+            55
+          ],
+          "hex": "#182337",
+          "weight": 0.377
+        },
+        {
+          "rgb": [
+            66,
+            53,
+            49
+          ],
+          "hex": "#423531",
+          "weight": 0.2084
+        },
+        {
+          "rgb": [
+            120,
+            81,
+            55
+          ],
+          "hex": "#785137",
+          "weight": 0.1326
+        },
+        {
+          "rgb": [
+            236,
+            218,
+            198
+          ],
+          "hex": "#ECDAC6",
+          "weight": 0.1153
+        },
+        {
+          "rgb": [
+            157,
+            127,
+            104
+          ],
+          "hex": "#9D7F68",
+          "weight": 0.1002
+        },
+        {
+          "rgb": [
+            198,
+            175,
+            153
+          ],
+          "hex": "#C6AF99",
+          "weight": 0.0664
+        }
+      ],
+      "mean_rgb": [
+        95.08,
+        84.61,
+        81.58
+      ],
+      "warmth": 0.0764,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.547,
+      "hue_hist12": [
+        0.3705,
+        0.1002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0037,
+        0.5247,
+        0.0005,
+        0.0003,
+        0.0,
+        0.0001
+      ],
+      "saturation_mean": 0.4407,
+      "saturation_std": 0.2334,
+      "brightness": {
+        "mean": 0.3427,
+        "std": 0.2538,
+        "p10": 0.1098,
+        "p50": 0.2312,
+        "p90": 0.8147,
+        "histogram8": [
+          0.1432,
+          0.3849,
+          0.1488,
+          0.0771,
+          0.0703,
+          0.0465,
+          0.0767,
+          0.0527
+        ]
+      },
+      "edge_density": 0.3779,
+      "mean_gradient": 46.12,
+      "line_thickness_est": 0.984,
+      "file": "/home/hatch/workspace/party/characters/images/doyun-model-sheet.webp",
+      "size": [
+        1408,
+        1760
+      ]
+    },
+    {
+      "foreground_ratio": 0.6099,
+      "bright_rgb": [
+        253.21,
+        253.21,
+        253.21
+      ],
+      "palette": [
+        {
+          "rgb": [
+            84,
+            54,
+            36
+          ],
+          "hex": "#543624",
+          "weight": 0.259
+        },
+        {
+          "rgb": [
+            34,
+            31,
+            31
+          ],
+          "hex": "#221F1F",
+          "weight": 0.2443
+        },
+        {
+          "rgb": [
+            140,
+            72,
+            40
+          ],
+          "hex": "#8C4828",
+          "weight": 0.1781
+        },
+        {
+          "rgb": [
+            40,
+            67,
+            101
+          ],
+          "hex": "#284365",
+          "weight": 0.1392
+        },
+        {
+          "rgb": [
+            164,
+            129,
+            98
+          ],
+          "hex": "#A48162",
+          "weight": 0.0898
+        },
+        {
+          "rgb": [
+            226,
+            195,
+            170
+          ],
+          "hex": "#E2C3AA",
+          "weight": 0.0896
+        }
+      ],
+      "mean_rgb": [
+        95.35,
+        72.92,
+        62.76
+      ],
+      "warmth": 0.2061,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.6104,
+      "hue_hist12": [
+        0.6449,
+        0.1044,
+        0.0001,
+        0.0,
+        0.0,
+        0.0001,
+        0.0497,
+        0.1992,
+        0.0006,
+        0.0002,
+        0.0001,
+        0.0007
+      ],
+      "saturation_mean": 0.5291,
+      "saturation_std": 0.2464,
+      "brightness": {
+        "mean": 0.3077,
+        "std": 0.1959,
+        "p10": 0.118,
+        "p50": 0.2515,
+        "p90": 0.6213,
+        "histogram8": [
+          0.1186,
+          0.3759,
+          0.2669,
+          0.084,
+          0.0557,
+          0.0328,
+          0.0559,
+          0.0102
+        ]
+      },
+      "edge_density": 0.4302,
+      "mean_gradient": 49.92,
+      "line_thickness_est": 1.016,
+      "file": "/home/hatch/workspace/party/characters/images/gangmin-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    }
+  ]
+}

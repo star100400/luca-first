@@ -1,0 +1,275 @@
+{
+  "schema": "style-genome",
+  "genome_version": "1.0",
+  "created_at": "2026-12-16T08:45:23.547823+00:00",
+  "sample_count": 1,
+  "source_files": [
+    "/home/hatch/workspace/party/characters/images/bibi-model-sheet.webp"
+  ],
+  "skipped_files": [
+    {
+      "file": "/home/hatch/workspace/crew-tools/design/style-genome/test_artifacts/v8_broken.webp",
+      "error": "UnidentifiedImageError: cannot identify image file '/home/hatch/workspace/crew-tools/design/style-genome/test_artifacts/v8_broken.webp'"
+    }
+  ],
+  "palette": [
+    {
+      "rgb": [
+        235,
+        226,
+        228
+      ],
+      "hex": "#EBE2E4",
+      "weight": 0.3333
+    },
+    {
+      "rgb": [
+        198,
+        190,
+        202
+      ],
+      "hex": "#C6BECA",
+      "weight": 0.2727
+    },
+    {
+      "rgb": [
+        165,
+        158,
+        175
+      ],
+      "hex": "#A59EAF",
+      "weight": 0.202
+    },
+    {
+      "rgb": [
+        141,
+        123,
+        117
+      ],
+      "hex": "#8D7B75",
+      "weight": 0.0758
+    },
+    {
+      "rgb": [
+        82,
+        101,
+        163
+      ],
+      "hex": "#5265A3",
+      "weight": 0.0606
+    },
+    {
+      "rgb": [
+        29,
+        46,
+        99
+      ],
+      "hex": "#1D2E63",
+      "weight": 0.0556
+    },
+    {
+      "rgb": [
+        165,
+        158,
+        175
+      ],
+      "hex": "#A59EAF",
+      "weight": 0.0
+    },
+    {
+      "rgb": [
+        82,
+        101,
+        163
+      ],
+      "hex": "#5265A3",
+      "weight": 0.0
+    }
+  ],
+  "warmth": {
+    "mean": -0.0195,
+    "std": 0.0,
+    "min": -0.0195,
+    "max": -0.0195
+  },
+  "warmth_bg": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  "highlight_lum": {
+    "mean": 0.9961,
+    "std": 0.0,
+    "min": 0.9961,
+    "max": 0.9961
+  },
+  "vivid_saturation": {
+    "mean": 0.5245,
+    "std": 0.0,
+    "min": 0.5245,
+    "max": 0.5245
+  },
+  "brightness_p50": {
+    "mean": 0.7469,
+    "std": 0.0,
+    "min": 0.7469,
+    "max": 0.7469
+  },
+  "saturation_mean": {
+    "mean": 0.1646,
+    "std": 0.0,
+    "min": 0.1646,
+    "max": 0.1646
+  },
+  "brightness_mean": {
+    "mean": 0.7079,
+    "std": 0.0,
+    "min": 0.7079,
+    "max": 0.7079
+  },
+  "brightness_std": {
+    "mean": 0.1998,
+    "std": 0.0,
+    "min": 0.1998,
+    "max": 0.1998
+  },
+  "brightness_histogram8_mean": [
+    0.0126,
+    0.0303,
+    0.039,
+    0.0623,
+    0.1267,
+    0.2356,
+    0.2501,
+    0.2434
+  ],
+  "edge_density": {
+    "mean": 0.4062,
+    "std": 0.0,
+    "min": 0.4062,
+    "max": 0.4062
+  },
+  "line_thickness_est": {
+    "mean": 0.923,
+    "std": 0.0,
+    "min": 0.923,
+    "max": 0.923
+  },
+  "per_image": [
+    {
+      "foreground_ratio": 0.59,
+      "bright_rgb": [
+        253.24,
+        253.24,
+        253.23
+      ],
+      "palette": [
+        {
+          "rgb": [
+            235,
+            226,
+            228
+          ],
+          "hex": "#EBE2E4",
+          "weight": 0.3331
+        },
+        {
+          "rgb": [
+            198,
+            190,
+            202
+          ],
+          "hex": "#C6BECA",
+          "weight": 0.2719
+        },
+        {
+          "rgb": [
+            165,
+            158,
+            175
+          ],
+          "hex": "#A59EAF",
+          "weight": 0.2008
+        },
+        {
+          "rgb": [
+            141,
+            123,
+            117
+          ],
+          "hex": "#8D7B75",
+          "weight": 0.076
+        },
+        {
+          "rgb": [
+            82,
+            101,
+            163
+          ],
+          "hex": "#5265A3",
+          "weight": 0.0613
+        },
+        {
+          "rgb": [
+            29,
+            46,
+            99
+          ],
+          "hex": "#1D2E63",
+          "weight": 0.0569
+        }
+      ],
+      "mean_rgb": [
+        183.17,
+        177.22,
+        190.45
+      ],
+      "warmth": -0.0195,
+      "warmth_bg": 0.0,
+      "highlight_lum": 0.9961,
+      "vivid_saturation": 0.5245,
+      "hue_hist12": [
+        0.1075,
+        0.0971,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0057,
+        0.7723,
+        0.0084,
+        0.0076,
+        0.0014,
+        0.0
+      ],
+      "saturation_mean": 0.1646,
+      "saturation_std": 0.1953,
+      "brightness": {
+        "mean": 0.7079,
+        "std": 0.1998,
+        "p10": 0.4204,
+        "p50": 0.7469,
+        "p90": 0.9212,
+        "histogram8": [
+          0.0126,
+          0.0303,
+          0.039,
+          0.0623,
+          0.1267,
+          0.2356,
+          0.2501,
+          0.2434
+        ]
+      },
+      "edge_density": 0.4062,
+      "mean_gradient": 38.78,
+      "line_thickness_est": 0.923,
+      "file": "/home/hatch/workspace/party/characters/images/bibi-model-sheet.webp",
+      "size": [
+        1792,
+        1344
+      ]
+    }
+  ]
+}

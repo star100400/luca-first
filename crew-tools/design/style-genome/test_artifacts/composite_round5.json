@@ -1,0 +1,65 @@
+{
+  "round": 5,
+  "passed": 10,
+  "total": 10,
+  "all_pass": true,
+  "variables": {
+    "V1": {
+      "name": "게놈 생성 정상",
+      "pass": true,
+      "detail": "exit=0 sample_count=12 palette=8종"
+    },
+    "V2": {
+      "name": "동일 스타일 드리프트 낮음",
+      "pass": true,
+      "detail": "score=99.96 verdict=PASS"
+    },
+    "V3": {
+      "name": "색온도 변경 탐지",
+      "pass": true,
+      "detail": "warmth_penalty=25.0 score=18.98 (원본 99.96)"
+    },
+    "V4": {
+      "name": "팔레트 이탈 탐지",
+      "pass": true,
+      "detail": "palette_penalty=18.89 dist=0.0488 score=80.13"
+    },
+    "V5": {
+      "name": "명암 이탈 탐지",
+      "pass": true,
+      "detail": "brightness_penalty=25.0 histogram_penalty=15.0 score=24.27"
+    },
+    "V6": {
+      "name": "이식 후 드리프트 감소",
+      "pass": true,
+      "detail": "before=18.98 after=69.15 improvement=50.17"
+    },
+    "V7": {
+      "name": "표정 빈칸 목록 정확성",
+      "pass": true,
+      "detail": "have=4 missing=8 prompts_ok=True unknown_exit=2"
+    },
+    "V8": {
+      "name": "깨진 파일 처리",
+      "pass": true,
+      "detail": "drift_exit=3 verdict=ERROR mixed_skipped=1"
+    },
+    "V9": {
+      "name": "빈 입력 처리",
+      "pass": true,
+      "detail": "empty_exit=2 err=empty_input / all_broken_exit=2 err=no_valid_images"
+    },
+    "V10": {
+      "name": "게놈 버전 필드 검증",
+      "pass": true,
+      "detail": "schema=style-genome version=1.0 created_ok=True sample_count=12"
+    }
+  },
+  "scores": {
+    "member": 99.96,
+    "warm": 18.98,
+    "hue": 80.13,
+    "dark": 24.27,
+    "transplant_improvement": 50.17
+  }
+}
