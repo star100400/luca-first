@@ -1,0 +1,67 @@
+{
+  "round": 3,
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "id": "V1",
+      "name": "동일 이미지 쌍 통과",
+      "passed": true,
+      "detail": "score=99.5 verdict=pass rc=0"
+    },
+    {
+      "id": "V2",
+      "name": "배경 교체 탐지",
+      "passed": true,
+      "detail": "score=53.9 codes=['background_change', 'lighting_shift'] rc=1"
+    },
+    {
+      "id": "V3",
+      "name": "조명 급변 탐지",
+      "passed": true,
+      "detail": "score=34.0 lighting=0.0 rc=1"
+    },
+    {
+      "id": "V4",
+      "name": "좌우 반전·180도 축 탐지",
+      "passed": true,
+      "detail": "score=59.0 axis={'score': 0.0, 'diff_original': 0.1226, 'diff_mirrored': 0.0007, 'mirror_ratio': 0.0061, 'centroid_flip': False, 'asymmetry_flip': True, 'axis_violation': True, 'axis_suspect': False} rc=1"
+    },
+    {
+      "id": "V5",
+      "name": "위치 급이동 탐지",
+      "passed": true,
+      "detail": "score=69.0 movement=0.4356 codes=['position_jump'] rc=2"
+    },
+    {
+      "id": "V6",
+      "name": "소품 색상 변경 탐지",
+      "passed": true,
+      "detail": "score=69.0 colors=0.5 codes=['main_color_change', 'prop_color_change'] rc=2"
+    },
+    {
+      "id": "V7",
+      "name": "깨진 파일 처리",
+      "passed": true,
+      "detail": "error=broken_file rc=1"
+    },
+    {
+      "id": "V8",
+      "name": "없는 파일 처리",
+      "passed": true,
+      "detail": "error=missing_file rc=1"
+    },
+    {
+      "id": "V9",
+      "name": "해상도 차이 쌍 처리",
+      "passed": true,
+      "detail": "score=97.2 verdict=pass rc=0"
+    },
+    {
+      "id": "V10",
+      "name": "정상 연속 쌍 무오탐",
+      "passed": true,
+      "detail": "score=96.5 violations=[] rc=0"
+    }
+  ]
+}

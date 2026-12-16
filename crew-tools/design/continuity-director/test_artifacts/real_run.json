@@ -1,0 +1,106 @@
+[
+  {
+    "a": "bibi-model-sheet.webp",
+    "b": "bibi-model-sheet.webp",
+    "score": 100.0,
+    "verdict": "pass",
+    "rc": 0,
+    "items": {
+      "background": 100.0,
+      "lighting": 100.0,
+      "position": 100.0,
+      "colors": 100.0,
+      "axis": 100.0
+    },
+    "violations": [],
+    "bridge_prompt": null
+  },
+  {
+    "a": "bibi-model-sheet.webp",
+    "b": "luna-model-sheet.webp",
+    "score": 79.0,
+    "verdict": "warn",
+    "rc": 2,
+    "items": {
+      "background": 93.5,
+      "lighting": 85.6,
+      "position": 86.9,
+      "colors": 64.8,
+      "axis": 100.0
+    },
+    "violations": [
+      "main_color_change"
+    ],
+    "bridge_prompt": "Single intermediate bridge keyframe between Shot A and Shot B, same character identity, outfit design and anime art style as both shots, seamless visual continuity, no text, no watermark. Shift the dominant character and prop colors gradually from sky blue (#B0B0D0) toward sky blue (#B0B0D0), keeping every prop present and recognizable so the color change feels intentional."
+  },
+  {
+    "a": "ruan-model-sheet.webp",
+    "b": "daeun-model-sheet.webp",
+    "score": 74.6,
+    "verdict": "warn",
+    "rc": 2,
+    "items": {
+      "background": 85.6,
+      "lighting": 47.8,
+      "position": 79.7,
+      "colors": 66.9,
+      "axis": 100.0
+    },
+    "violations": [
+      "lighting_shift"
+    ],
+    "bridge_prompt": "Single intermediate bridge keyframe between Shot A and Shot B, same character identity, outfit design and anime art style as both shots, seamless visual continuity, no text, no watermark. Ease the lighting from bright, neutral-toned lighting in Shot A to mid-level, neutral-toned lighting in Shot B, with soft shadows and no abrupt exposure jump."
+  },
+  {
+    "a": "bibi-model-sheet.webp",
+    "b": "v4_flip.webp",
+    "score": 59.0,
+    "verdict": "reject",
+    "rc": 1,
+    "items": {
+      "background": 99.7,
+      "lighting": 100.0,
+      "position": 83.0,
+      "colors": 97.6,
+      "axis": 0.0
+    },
+    "violations": [
+      "axis_180_violation"
+    ],
+    "bridge_prompt": "Single intermediate bridge keyframe between Shot A and Shot B, same character identity, outfit design and anime art style as both shots, seamless visual continuity, no text, no watermark. Restore the original screen direction: keep the character on the left side of the frame in a near-frontal neutral pose, facing the camera, so the 180-degree axis is re-established before Shot B and the left-right reversal disappears."
+  },
+  {
+    "a": "bibi-model-sheet.webp",
+    "b": "v10_normal.webp",
+    "score": 96.5,
+    "verdict": "pass",
+    "rc": 0,
+    "items": {
+      "background": 97.8,
+      "lighting": 94.1,
+      "position": 97.5,
+      "colors": 94.4,
+      "axis": 100.0
+    },
+    "violations": [],
+    "bridge_prompt": null
+  },
+  {
+    "a": "gaon-model-sheet.webp",
+    "b": "theo-model-sheet.webp",
+    "score": 79.0,
+    "verdict": "warn",
+    "rc": 2,
+    "items": {
+      "background": 89.5,
+      "lighting": 87.6,
+      "position": 92.7,
+      "colors": 47.3,
+      "axis": 100.0
+    },
+    "violations": [
+      "main_color_change"
+    ],
+    "bridge_prompt": "Single intermediate bridge keyframe between Shot A and Shot B, same character identity, outfit design and anime art style as both shots, seamless visual continuity, no text, no watermark. Shift the dominant character and prop colors gradually from black (#303050) toward black (#103050), keeping every prop present and recognizable so the color change feels intentional."
+  }
+]
