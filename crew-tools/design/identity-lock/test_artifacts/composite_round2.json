@@ -1,0 +1,65 @@
+{
+ "round": 2,
+ "results": [
+  {
+   "var": "V1",
+   "name": "본인 시트 통과",
+   "pass": true,
+   "detail": "ruan=100.0(exit0), bibi=100.0(exit0), luca=100.0(exit0)"
+  },
+  {
+   "var": "V2",
+   "name": "타 캐릭터 투입 반려",
+   "pass": true,
+   "detail": "bibi→ruan=47.8(exit1), luna→bibi=69.0(exit1), miro→danwoo=46.6(exit1)"
+  },
+  {
+   "var": "V3",
+   "name": "머리 색상 변경 탐지",
+   "pass": true,
+   "detail": "score=69.0 hair=0.0 verdict=reject"
+  },
+  {
+   "var": "V4",
+   "name": "의상 색상 변경 탐지",
+   "pass": true,
+   "detail": "score=74.7 outfit=44.74 verdict=warn"
+  },
+  {
+   "var": "V5",
+   "name": "종족 특징 제거 탐지",
+   "pass": true,
+   "detail": "score=84.0 species 100→53.25 (하락 47) verdict=warn"
+  },
+  {
+   "var": "V6",
+   "name": "깨진 파일",
+   "pass": true,
+   "detail": "score=0.0 flags=['broken_file'] exit=1"
+  },
+  {
+   "var": "V7",
+   "name": "없는 캐릭터 이름",
+   "pass": true,
+   "detail": "score=0.0 flags=['unknown_stem'] exit=1"
+  },
+  {
+   "var": "V8",
+   "name": "해상도 부족",
+   "pass": true,
+   "detail": "score=69.0 flags=['low_resolution'] fg_h=90"
+  },
+  {
+   "var": "V9",
+   "name": "부분 가림",
+   "pass": true,
+   "detail": "score=80.0 flags=['occlusion_suspect'] hole=0.1212"
+  },
+  {
+   "var": "V10",
+   "name": "정상 변형 무오탐",
+   "pass": true,
+   "detail": "밝기변형=98.3(pass), 측면뷰=83.9(warn)"
+  }
+ ]
+}
