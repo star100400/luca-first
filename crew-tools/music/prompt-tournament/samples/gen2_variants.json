@@ -1,0 +1,361 @@
+{
+  "tournament_id": "t-2-43",
+  "title": "별빛 원정대 — Suno 프롬프트 토너먼트",
+  "generation": 2,
+  "seed": 43,
+  "lyrics_theme": "별을 향한 모험과 우정",
+  "extra_tags": [],
+  "fixed": [],
+  "base": {
+    "elements": {
+      "genre": "k-pop",
+      "mood": "upbeat",
+      "instrument": "bright synth",
+      "vocal": "female vocal",
+      "tempo": "fast tempo",
+      "texture": "polished production"
+    },
+    "style_prompt": "k-pop, upbeat, bright synth, female vocal, fast tempo, polished production"
+  },
+  "pools": {
+    "genre": [
+      "k-pop",
+      "j-pop",
+      "rock",
+      "ballad",
+      "edm",
+      "lofi",
+      "jazz",
+      "folk",
+      "synthwave",
+      "anime opening"
+    ],
+    "mood": [
+      "upbeat",
+      "dreamy",
+      "melancholic",
+      "hopeful",
+      "energetic",
+      "calm",
+      "romantic",
+      "adventurous",
+      "nostalgic",
+      "dark"
+    ],
+    "instrument": [
+      "bright synth",
+      "piano",
+      "acoustic guitar",
+      "electric guitar",
+      "strings",
+      "orchestral",
+      "chiptune",
+      "lo-fi drums",
+      "brass",
+      "bass guitar"
+    ],
+    "vocal": [
+      "female vocal",
+      "male vocal",
+      "duet vocal",
+      "choir",
+      "rap vocal",
+      "instrumental"
+    ],
+    "tempo": [
+      "fast tempo",
+      "slow tempo",
+      "mid tempo"
+    ],
+    "texture": [
+      "polished production",
+      "spacious reverb",
+      "vintage tape",
+      "punchy mix",
+      "minimalist arrangement",
+      "raw live feel"
+    ]
+  },
+  "elites": [
+    "G",
+    "E",
+    "L",
+    "K"
+  ],
+  "variants": [
+    {
+      "id": "g2v11",
+      "label": "A",
+      "elements": {
+        "genre": "k-pop",
+        "mood": "hopeful",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "spacious reverb"
+      },
+      "style_prompt": "k-pop, hopeful, bright synth, female vocal, fast tempo, spacious reverb",
+      "changed": {
+        "mood": {
+          "from": "upbeat",
+          "to": "hopeful"
+        }
+      },
+      "origin": "mutation",
+      "parents": [
+        "g1v02"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v07",
+      "label": "B",
+      "elements": {
+        "genre": "rock",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "spacious reverb"
+      },
+      "style_prompt": "rock, upbeat, bright synth, female vocal, fast tempo, spacious reverb",
+      "changed": {
+        "genre": {
+          "from": "k-pop",
+          "to": "rock"
+        }
+      },
+      "origin": "crossover",
+      "parents": [
+        "g1v02",
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v02",
+      "label": "C",
+      "elements": {
+        "genre": "k-pop",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "polished production"
+      },
+      "style_prompt": "k-pop, upbeat, bright synth, female vocal, fast tempo, polished production",
+      "changed": {},
+      "origin": "elite",
+      "parents": [
+        "g1v01"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v06",
+      "label": "D",
+      "elements": {
+        "genre": "lofi",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "spacious reverb"
+      },
+      "style_prompt": "lofi, upbeat, bright synth, female vocal, fast tempo, spacious reverb",
+      "changed": {
+        "genre": {
+          "from": "k-pop",
+          "to": "lofi"
+        }
+      },
+      "origin": "crossover",
+      "parents": [
+        "g1v02",
+        "g1v03"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v12",
+      "label": "E",
+      "elements": {
+        "genre": "k-pop",
+        "mood": "dark",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "polished production"
+      },
+      "style_prompt": "k-pop, dark, bright synth, female vocal, fast tempo, polished production",
+      "changed": {
+        "mood": {
+          "from": "upbeat",
+          "to": "dark"
+        }
+      },
+      "origin": "mutation",
+      "parents": [
+        "g1v01"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v10",
+      "label": "F",
+      "elements": {
+        "genre": "rock",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "minimalist arrangement"
+      },
+      "style_prompt": "rock, upbeat, bright synth, female vocal, fast tempo, minimalist arrangement",
+      "changed": {
+        "texture": {
+          "from": "vintage tape",
+          "to": "minimalist arrangement"
+        }
+      },
+      "origin": "mutation",
+      "parents": [
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v04",
+      "label": "G",
+      "elements": {
+        "genre": "rock",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "vintage tape"
+      },
+      "style_prompt": "rock, upbeat, bright synth, female vocal, fast tempo, vintage tape",
+      "changed": {},
+      "origin": "elite",
+      "parents": [
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v09",
+      "label": "H",
+      "elements": {
+        "genre": "lofi",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "vintage tape"
+      },
+      "style_prompt": "lofi, upbeat, bright synth, female vocal, fast tempo, vintage tape",
+      "changed": {
+        "texture": {
+          "from": "polished production",
+          "to": "vintage tape"
+        }
+      },
+      "origin": "crossover",
+      "parents": [
+        "g1v03",
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v08",
+      "label": "I",
+      "elements": {
+        "genre": "k-pop",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "vintage tape"
+      },
+      "style_prompt": "k-pop, upbeat, bright synth, female vocal, fast tempo, vintage tape",
+      "changed": {
+        "texture": {
+          "from": "spacious reverb",
+          "to": "vintage tape"
+        }
+      },
+      "origin": "crossover",
+      "parents": [
+        "g1v02",
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v03",
+      "label": "J",
+      "elements": {
+        "genre": "lofi",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "polished production"
+      },
+      "style_prompt": "lofi, upbeat, bright synth, female vocal, fast tempo, polished production",
+      "changed": {},
+      "origin": "elite",
+      "parents": [
+        "g1v03"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v05",
+      "label": "K",
+      "elements": {
+        "genre": "rock",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "polished production"
+      },
+      "style_prompt": "rock, upbeat, bright synth, female vocal, fast tempo, polished production",
+      "changed": {
+        "genre": {
+          "from": "k-pop",
+          "to": "rock"
+        }
+      },
+      "origin": "crossover",
+      "parents": [
+        "g1v01",
+        "g1v07"
+      ],
+      "is_base": false
+    },
+    {
+      "id": "g2v01",
+      "label": "L",
+      "elements": {
+        "genre": "k-pop",
+        "mood": "upbeat",
+        "instrument": "bright synth",
+        "vocal": "female vocal",
+        "tempo": "fast tempo",
+        "texture": "spacious reverb"
+      },
+      "style_prompt": "k-pop, upbeat, bright synth, female vocal, fast tempo, spacious reverb",
+      "changed": {},
+      "origin": "elite",
+      "parents": [
+        "g1v02"
+      ],
+      "is_base": false
+    }
+  ],
+  "created_at": "2026-12-16T08:43:24"
+}

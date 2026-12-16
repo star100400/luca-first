@@ -1,0 +1,132 @@
+{
+  "tournament_id": "t-1-42",
+  "exported_at": "2026-12-16T18:00:00",
+  "matches": [
+    {
+      "a": "K",
+      "b": "I",
+      "winner": "draw",
+      "listen_a_sec": 5.0,
+      "listen_b_sec": 4.5
+    },
+    {
+      "a": "A",
+      "b": "J",
+      "winner": "draw",
+      "listen_a_sec": 6.0,
+      "listen_b_sec": 5.5
+    },
+    {
+      "a": "E",
+      "b": "H",
+      "winner": "E",
+      "listen_a_sec": 7.0,
+      "listen_b_sec": 6.5
+    },
+    {
+      "a": "C",
+      "b": "H",
+      "winner": "H",
+      "listen_a_sec": 8.0,
+      "listen_b_sec": 7.5
+    },
+    {
+      "a": "F",
+      "b": "G",
+      "winner": "G",
+      "listen_a_sec": 9.0,
+      "listen_b_sec": 4.5
+    },
+    {
+      "a": "L",
+      "b": "J",
+      "winner": "L",
+      "listen_a_sec": 5.0,
+      "listen_b_sec": 5.5
+    },
+    {
+      "a": "C",
+      "b": "F",
+      "winner": "C",
+      "listen_a_sec": 6.0,
+      "listen_b_sec": 6.5
+    },
+    {
+      "a": "A",
+      "b": "K",
+      "winner": "K",
+      "listen_a_sec": 7.0,
+      "listen_b_sec": 7.5
+    },
+    {
+      "a": "D",
+      "b": "G",
+      "winner": "G",
+      "listen_a_sec": 8.0,
+      "listen_b_sec": 4.5
+    },
+    {
+      "a": "B",
+      "b": "G",
+      "winner": "G",
+      "listen_a_sec": 9.0,
+      "listen_b_sec": 5.5
+    },
+    {
+      "a": "B",
+      "b": "K",
+      "winner": "draw",
+      "listen_a_sec": 5.0,
+      "listen_b_sec": 6.5
+    },
+    {
+      "a": "E",
+      "b": "F",
+      "winner": "E",
+      "listen_a_sec": 6.0,
+      "listen_b_sec": 7.5
+    },
+    {
+      "a": "C",
+      "b": "J",
+      "winner": "J",
+      "listen_a_sec": 7.0,
+      "listen_b_sec": 4.5
+    },
+    {
+      "a": "L",
+      "b": "H",
+      "winner": "draw",
+      "listen_a_sec": 8.0,
+      "listen_b_sec": 5.5
+    },
+    {
+      "a": "D",
+      "b": "E",
+      "winner": "E",
+      "listen_a_sec": 9.0,
+      "listen_b_sec": 6.5
+    },
+    {
+      "a": "B",
+      "b": "I",
+      "winner": "draw",
+      "listen_a_sec": 5.0,
+      "listen_b_sec": 7.5
+    },
+    {
+      "a": "A",
+      "b": "L",
+      "winner": "L",
+      "listen_a_sec": 6.0,
+      "listen_b_sec": 4.5
+    },
+    {
+      "a": "D",
+      "b": "I",
+      "winner": "I",
+      "listen_a_sec": 7.0,
+      "listen_b_sec": 5.5
+    }
+  ]
+}

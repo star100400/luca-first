@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>별빛 원정대 — Suno 프롬프트 토너먼트 — 블라인드 투표 (세대 1)</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:20px;background:#10131a;color:#e8ecf4}
+h1{font-size:20px} .note{background:#1b2030;border:1px solid #333c55;border-radius:10px;padding:12px;margin:12px 0;font-size:14px;line-height:1.6}
+.audio-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.audio-row strong{min-width:70px}
+input[type=url]{flex:1;min-width:180px;padding:6px;border-radius:6px;border:1px solid #444;background:#0c0f16;color:#e8ecf4}
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0}
+.card{flex:1;min-width:240px;background:#171c28;border:2px solid #2c3550;border-radius:14px;padding:20px;text-align:center}
+.card .big{font-size:44px;font-weight:800;margin:8px 0}
+.card audio{width:100%;margin:10px 0}
+.timer{font-variant-numeric:tabular-nums;color:#9fb4dd}
+.timer.done{color:#7ee2a0;font-weight:700}
+.bar{height:10px;background:#232a3d;border-radius:5px;overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;background:#5b8cff;width:0%}
+.vote-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+button{padding:12px 20px;border-radius:10px;border:1px solid #3a4670;background:#24304f;color:#fff;font-size:15px;cursor:pointer}
+button:disabled{opacity:.35;cursor:not-allowed}
+button.draw{background:#333a4d}
+textarea{width:100%;min-height:120px;background:#0c0f16;color:#cfe3ff;border:1px solid #333c55;border-radius:8px;padding:10px}
+</style>
+</head>
+<body>
+<div id="vote-app">
+<h1>별빛 원정대 — Suno 프롬프트 토너먼트 — 블라인드 A/B 투표 (세대 1)</h1>
+<div class="note">
+<strong>블라인드 규칙:</strong> 후보는 익명 라벨(A, B, C…)로만 표시됩니다. 어떤 프롬프트인지 보지 말고 소리만으로 판단하세요.<br>
+<strong>음원 연결 (수동 업로드 전제):</strong> Suno에는 공식 API가 없어 음원을 자동 생성·연결할 수 없습니다.
+각 변형의 스타일 프롬프트로 Suno에서 곡을 만든 뒤, 아래에서 라벨별 음원 파일(mp3/wav 등)을 직접 업로드하거나 URL을 붙여넣어 연결하세요.<br>
+<strong>최소 청취 시간:</strong> 양쪽 모두 <strong>4초</strong> 이상 들어야 투표 버튼이 활성화됩니다. 타이머가 차오르는 것을 확인하세요.
+</div>
+<h2>1. 라벨별 음원 연결</h2>
+<div id="audio-setup"><div class="audio-row"><strong>후보 A</strong><input type="file" accept="audio/*" data-label="A" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="A" class="url-input"></div>
+<div class="audio-row"><strong>후보 B</strong><input type="file" accept="audio/*" data-label="B" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="B" class="url-input"></div>
+<div class="audio-row"><strong>후보 C</strong><input type="file" accept="audio/*" data-label="C" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="C" class="url-input"></div>
+<div class="audio-row"><strong>후보 D</strong><input type="file" accept="audio/*" data-label="D" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="D" class="url-input"></div>
+<div class="audio-row"><strong>후보 E</strong><input type="file" accept="audio/*" data-label="E" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="E" class="url-input"></div>
+<div class="audio-row"><strong>후보 F</strong><input type="file" accept="audio/*" data-label="F" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="F" class="url-input"></div>
+<div class="audio-row"><strong>후보 G</strong><input type="file" accept="audio/*" data-label="G" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="G" class="url-input"></div>
+<div class="audio-row"><strong>후보 H</strong><input type="file" accept="audio/*" data-label="H" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="H" class="url-input"></div>
+<div class="audio-row"><strong>후보 I</strong><input type="file" accept="audio/*" data-label="I" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="I" class="url-input"></div>
+<div class="audio-row"><strong>후보 J</strong><input type="file" accept="audio/*" data-label="J" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="J" class="url-input"></div>
+<div class="audio-row"><strong>후보 K</strong><input type="file" accept="audio/*" data-label="K" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="K" class="url-input"></div>
+<div class="audio-row"><strong>후보 L</strong><input type="file" accept="audio/*" data-label="L" class="file-input"><input type="url" placeholder="또는 음원 URL" data-label="L" class="url-input"></div></div>
+<h2>2. 대결 투표</h2>
+<div id="progress-text"></div>
+<div class="bar"><i id="progress-bar"></i></div>
+<div class="cards">
+  <div class="card"><div>왼쪽 후보</div><div class="big" id="left-label">-</div>
+    <audio id="audio-left" controls preload="metadata"></audio>
+    <div class="timer" id="timer-left">청취 0.0초 / 4초</div></div>
+  <div class="card"><div>오른쪽 후보</div><div class="big" id="right-label">-</div>
+    <audio id="audio-right" controls preload="metadata"></audio>
+    <div class="timer" id="timer-right">청취 0.0초 / 4초</div></div>
+</div>
+<div class="vote-btns">
+  <button id="btn-left" disabled>왼쪽 승리</button>
+  <button id="btn-draw" class="draw" disabled>무승부</button>
+  <button id="btn-right" disabled>오른쪽 승리</button>
+  <button id="btn-undo">직전 투표 취소</button>
+</div>
+<h2>3. 결과 내보내기</h2>
+<p>모든 대결이 끝나면 결과를 JSON으로 내보내 <code>tournament.py elo results.json</code>에 사용하세요.</p>
+<div class="vote-btns">
+  <button id="btn-download">results.json 다운로드</button>
+  <button id="btn-copy">JSON 복사</button>
+</div>
+<textarea id="export-preview" readonly placeholder="투표 결과가 여기에 표시됩니다"></textarea>
+</div>
+<script>
+const MIN_LISTEN = 4;
+const TOURNAMENT_ID = "t-1-42";
+const LABELS = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L"];
+const MATCHES = [["K", "I"], ["A", "J"], ["E", "H"], ["C", "H"], ["F", "G"], ["L", "J"], ["C", "F"], ["A", "K"], ["D", "G"], ["B", "G"], ["B", "K"], ["E", "F"], ["C", "J"], ["L", "H"], ["D", "E"], ["B", "I"], ["A", "L"], ["D", "I"]];
+const sources = {};
+const results = [];
+let idx = 0;
+let listen = {left: 0, right: 0};
+
+document.querySelectorAll(".file-input").forEach(inp => {
+  inp.addEventListener("change", () => {
+    const f = inp.files[0];
+    if (f) { sources[inp.dataset.label] = URL.createObjectURL(f); renderMatch(); }
+  });
+});
+document.querySelectorAll(".url-input").forEach(inp => {
+  inp.addEventListener("change", () => {
+    if (inp.value.trim()) { sources[inp.dataset.label] = inp.value.trim(); renderMatch(); }
+  });
+});
+
+function trackListen(audioId, side) {
+  const el = document.getElementById(audioId);
+  setInterval(() => {
+    if (!el.paused && !el.ended && el.currentTime > 0) {
+      listen[side] += 0.1;
+      updateTimers();
+    }
+  }, 100);
+}
+trackListen("audio-left", "left");
+trackListen("audio-right", "right");
+
+function updateTimers() {
+  [["timer-left", listen.left], ["timer-right", listen.right]].forEach(([id, sec]) => {
+    const el = document.getElementById(id);
+    el.textContent = "청취 " + sec.toFixed(1) + "초 / " + MIN_LISTEN + "초";
+    el.classList.toggle("done", sec >= MIN_LISTEN);
+  });
+  const ready = idx < MATCHES.length && listen.left >= MIN_LISTEN && listen.right >= MIN_LISTEN;
+  ["btn-left", "btn-draw", "btn-right"].forEach(id => document.getElementById(id).disabled = !ready);
+}
+
+function renderMatch() {
+  const done = idx >= MATCHES.length;
+  document.getElementById("progress-text").textContent =
+    done ? "모든 대결 완료 (" + MATCHES.length + "경기)" : "대결 " + (idx + 1) + " / " + MATCHES.length;
+  document.getElementById("progress-bar").style.width =
+    (MATCHES.length ? (idx / MATCHES.length * 100) : 0) + "%";
+  listen = {left: 0, right: 0};
+  if (!done) {
+    const [a, b] = MATCHES[idx];
+    document.getElementById("left-label").textContent = a;
+    document.getElementById("right-label").textContent = b;
+    const al = document.getElementById("audio-left"), ar = document.getElementById("audio-right");
+    al.src = sources[a] || ""; ar.src = sources[b] || "";
+    al.load(); ar.load();
+  }
+  updateTimers();
+  refreshPreview();
+}
+
+function vote(winner) {
+  if (idx >= MATCHES.length) return;
+  const [a, b] = MATCHES[idx];
+  results.push({a: a, b: b, winner: winner,
+    listen_a_sec: Math.round(listen.left * 10) / 10,
+    listen_b_sec: Math.round(listen.right * 10) / 10});
+  idx += 1;
+  renderMatch();
+}
+document.getElementById("btn-left").addEventListener("click", () => vote(MATCHES[idx][0]));
+document.getElementById("btn-right").addEventListener("click", () => vote(MATCHES[idx][1]));
+document.getElementById("btn-draw").addEventListener("click", () => vote("draw"));
+document.getElementById("btn-undo").addEventListener("click", () => {
+  if (results.length) { results.pop(); idx = Math.max(0, idx - 1); renderMatch(); }
+});
+
+function exportPayload() {
+  return {tournament_id: TOURNAMENT_ID, exported_at: new Date().toISOString(), matches: results};
+}
+function refreshPreview() {
+  document.getElementById("export-preview").value = JSON.stringify(exportPayload(), null, 2);
+}
+document.getElementById("btn-download").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(exportPayload(), null, 2)], {type: "application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "results.json"; a.click();
+  URL.revokeObjectURL(a.href);
+});
+document.getElementById("btn-copy").addEventListener("click", async () => {
+  const text = JSON.stringify(exportPayload(), null, 2);
+  try { await navigator.clipboard.writeText(text); alert("JSON이 복사되었습니다."); }
+  catch (e) { document.getElementById("export-preview").select(); document.execCommand("copy"); }
+});
+renderMatch();
+</script>
+</body>
+</html>

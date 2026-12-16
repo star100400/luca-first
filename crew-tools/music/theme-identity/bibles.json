@@ -1,0 +1,2125 @@
+{
+  "version": 1,
+  "bibles": {
+    "루안": {
+      "character": "루안",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "powerful"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "성좌의 선장 (스타라이트 캡틴) signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 114,
+        "max": 139
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "성좌의 선장 (스타라이트 캡틴)",
+      "department": "지휘부 / 선장",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "루카": {
+      "character": "루카",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "별빛 정령 용사 (스타 스피릿 브레이버) signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 122,
+        "max": 147
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 정령 용사 (스타 스피릿 브레이버)",
+      "department": "지휘부 / 부선장",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "테오": {
+      "character": "테오",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별지도 기록탐색자 (스타 차트 스카우트) signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별지도 기록탐색자 (스타 차트 스카우트)",
+      "department": "정보탐색부 수집팀 / 수집 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "라온": {
+      "character": "라온",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & flute",
+        "phrase": "빛줄기 정찰자 (라이트 러너 스카우트) signature motif"
+      },
+      "genre": "adventure pop",
+      "bpm": {
+        "min": 124,
+        "max": 144
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "빛줄기 정찰자 (라이트 러너 스카우트)",
+      "department": "정보탐색부 수집팀 / 웹 탐색",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "다온": {
+      "character": "다온",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 서고의 기록술사 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 서고의 기록술사",
+      "department": "정보탐색부 수집팀 / 문서 수집",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "세온": {
+      "character": "세온",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & flute",
+        "phrase": "별빛 전령 정찰병 signature motif"
+      },
+      "genre": "adventure pop",
+      "bpm": {
+        "min": 128,
+        "max": 148
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 전령 정찰병",
+      "department": "정보탐색부 수집팀 / SNS·커뮤니티 탐색",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "지온": {
+      "character": "지온",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & vibraphone",
+        "phrase": "별빛 수정 분석술사 signature motif"
+      },
+      "genre": "mystery jazz pop",
+      "bpm": {
+        "min": 95,
+        "max": 120
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 수정 분석술사",
+      "department": "정보탐색부 수집팀 / 데이터 수집",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "가온": {
+      "character": "가온",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "powerful"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & vibraphone",
+        "phrase": "별빛 진실 감정관 signature motif"
+      },
+      "genre": "mystery jazz pop",
+      "bpm": {
+        "min": 99,
+        "max": 124
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 진실 감정관",
+      "department": "정보탐색부 검사팀 / 부서장, 정밀 검사·보고 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "한결": {
+      "character": "한결",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "powerful"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "성광 진실기사 signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 114,
+        "max": 139
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "성광 진실기사",
+      "department": "정보탐색부 검사팀 / 사실 검증",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "유나": {
+      "character": "유나",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "electric guitar riff",
+        "phrase": "기원추적 탐험가 signature motif"
+      },
+      "genre": "dark cinematic rock",
+      "bpm": {
+        "min": 134,
+        "max": 159
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "기원추적 탐험가",
+      "department": "정보탐색부 검사팀 / 출처 확인",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "도윤": {
+      "character": "도윤",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 연대기 서기관 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "별빛 연대기 서기관",
+      "department": "정보탐색부 검사팀 / 보고서 작성",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "서아": {
+      "character": "서아",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "요점정제 사서 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 73,
+        "max": 93
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:01-command-info.md",
+      "character_class": "요점정제 사서",
+      "department": "정보탐색부 검사팀 / 요약·정리",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "미로": {
+      "character": "미로",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "modular synth arpeggio",
+        "phrase": "룬 설계사 signature motif"
+      },
+      "genre": "electronic synthwave",
+      "bpm": {
+        "min": 110,
+        "max": 130
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "룬 설계사",
+      "department": "코드 작성부 설계팀 / 설계·작성 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "재인": {
+      "character": "재인",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "modular synth arpeggio",
+        "phrase": "마도 공학자 signature motif"
+      },
+      "genre": "electronic synthwave",
+      "bpm": {
+        "min": 120,
+        "max": 140
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "마도 공학자",
+      "department": "코드 작성부 설계팀 / 구조 설계",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "시우": {
+      "character": "시우",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "celesta & strings",
+        "phrase": "환영 룬 디자이너 signature motif"
+      },
+      "genre": "dreamy art pop",
+      "bpm": {
+        "min": 102,
+        "max": 122
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "환영 룬 디자이너",
+      "department": "코드 작성부 설계팀 / 화면 설계",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "연우": {
+      "character": "연우",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별기록 사서 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별기록 사서",
+      "department": "코드 작성부 설계팀 / 데이터 설계",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "하준": {
+      "character": "하준",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "modular synth arpeggio",
+        "phrase": "룬 연결술사 signature motif"
+      },
+      "genre": "electronic synthwave",
+      "bpm": {
+        "min": 120,
+        "max": 140
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "룬 연결술사",
+      "department": "코드 작성부 설계팀 / 연결 설계(API)",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "단우": {
+      "character": "단우",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp",
+          "powerful"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "별빛 룬 검수대장 signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 114,
+        "max": 139
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별빛 룬 검수대장",
+      "department": "코드 작성부 수행팀 / 부서장·검토·수행 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "준서": {
+      "character": "준서",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "square-wave arpeggio synth",
+        "phrase": "별빛 룬 감정사 signature motif"
+      },
+      "genre": "chiptune synthwave",
+      "bpm": {
+        "min": 128,
+        "max": 153
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별빛 룬 감정사",
+      "department": "코드 작성부 수행팀 / 코드 검토",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "이안": {
+      "character": "이안",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "square-wave arpeggio synth",
+        "phrase": "별빛 시련 시험관 signature motif"
+      },
+      "genre": "chiptune synthwave",
+      "bpm": {
+        "min": 124,
+        "max": 149
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별빛 시련 시험관",
+      "department": "코드 작성부 수행팀 / 테스트",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "현우": {
+      "character": "현우",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "square-wave arpeggio synth",
+        "phrase": "별빛 항로 배포사 signature motif"
+      },
+      "genre": "chiptune synthwave",
+      "bpm": {
+        "min": 114,
+        "max": 139
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별빛 항로 배포사",
+      "department": "코드 작성부 수행팀 / 실행·배포",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "지호": {
+      "character": "지호",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "square-wave arpeggio synth",
+        "phrase": "별빛 균열 수복 장인 signature motif"
+      },
+      "genre": "chiptune synthwave",
+      "bpm": {
+        "min": 120,
+        "max": 145
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:02-code-beastfolk.md",
+      "character_class": "별빛 균열 수복 장인",
+      "department": "코드 작성부 수행팀 / 버그 수정",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "비비": {
+      "character": "비비",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "celesta & strings",
+        "phrase": "별빛 팔레트 마이스터 signature motif"
+      },
+      "genre": "dreamy art pop",
+      "bpm": {
+        "min": 88,
+        "max": 108
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "별빛 팔레트 마이스터",
+      "department": "디자인·영상부 이미지팀 / 부서장·디자인 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "루나": {
+      "character": "루나",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "celesta & strings",
+        "phrase": "달빛 인물화가 signature motif"
+      },
+      "genre": "dreamy art pop",
+      "bpm": {
+        "min": 80,
+        "max": 100
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "달빛 인물화가",
+      "department": "디자인·영상부 이미지팀 / 캐릭터 디자인",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "하늘": {
+      "character": "하늘",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "music box & strings",
+        "phrase": "창공 풍경술사 signature motif"
+      },
+      "genre": "dreamy orchestral pop",
+      "bpm": {
+        "min": 98,
+        "max": 123
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "창공 풍경술사",
+      "department": "디자인·영상부 이미지팀 / 배경·일러스트",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "민서": {
+      "character": "민서",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "powerful"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "celesta & strings",
+        "phrase": "별빛 재킷 디자이너 signature motif"
+      },
+      "genre": "dreamy art pop",
+      "bpm": {
+        "min": 94,
+        "max": 114
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "별빛 재킷 디자이너",
+      "department": "디자인·영상부 이미지팀 / 앨범 커버",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "지민": {
+      "character": "지민",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "music box & strings",
+        "phrase": "반짝이 유인술사 signature motif"
+      },
+      "genre": "dreamy orchestral pop",
+      "bpm": {
+        "min": 98,
+        "max": 123
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "반짝이 유인술사",
+      "department": "디자인·영상부 이미지팀 / 썸네일",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "채원": {
+      "character": "채원",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "strings & piano",
+        "phrase": "별빛 연출술사 signature motif"
+      },
+      "genre": "cinematic pop",
+      "bpm": {
+        "min": 89,
+        "max": 114
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "별빛 연출술사",
+      "department": "디자인·영상부 영상팀 / 영상 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "동현": {
+      "character": "동현",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "music box & strings",
+        "phrase": "빛의 편집술사 signature motif"
+      },
+      "genre": "dreamy orchestral pop",
+      "bpm": {
+        "min": 90,
+        "max": 115
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "빛의 편집술사",
+      "department": "디자인·영상부 영상팀 / 컷 편집",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "수아": {
+      "character": "수아",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "music box & strings",
+        "phrase": "룬 자막술사 signature motif"
+      },
+      "genre": "dreamy orchestral pop",
+      "bpm": {
+        "min": 78,
+        "max": 103
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "룬 자막술사",
+      "department": "디자인·영상부 영상팀 / 자막",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "건우": {
+      "character": "건우",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "bright"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "strings & piano",
+        "phrase": "잔상 모션술사 signature motif"
+      },
+      "genre": "cinematic pop",
+      "bpm": {
+        "min": 107,
+        "max": 132
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "잔상 모션술사",
+      "department": "디자인·영상부 영상팀 / 모션·효과",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "예린": {
+      "character": "예린",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "starlight keyboard synth",
+        "phrase": "별빛 음향술사 signature motif"
+      },
+      "genre": "synth pop",
+      "bpm": {
+        "min": 98,
+        "max": 123
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:03-design-elf.md",
+      "character_class": "별빛 음향술사",
+      "department": "디자인·영상부 영상팀 / 사운드",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "해온": {
+      "character": "해온",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "clear"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 대기록관 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 63,
+        "max": 83
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 대기록관",
+      "department": "기록·문서부 기록팀 / 기록 총괄 (부서장)",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "온유": {
+      "character": "온유",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "sweet"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "모험 연대기 작가 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 57,
+        "max": 77
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "모험 연대기 작가",
+      "department": "기록·문서부 기록팀 / 모험 일지 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "지아": {
+      "character": "지아",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "clear"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 회의 기록관 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 65,
+        "max": 85
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 회의 기록관",
+      "department": "기록·문서부 기록팀 / 회의 기록 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "태민": {
+      "character": "태민",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "crisp"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 아이디어 수집가 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 69,
+        "max": 89
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 아이디어 수집가",
+      "department": "기록·문서부 기록팀 / 아이디어 기록 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "소율": {
+      "character": "소율",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "ethereal"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 자료 보관사 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 자료 보관사",
+      "department": "기록·문서부 기록팀 / 사진·자료 정리 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "다은": {
+      "character": "다은",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "clear"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 서고 총괄 사서 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 61,
+        "max": 81
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 서고 총괄 사서",
+      "department": "기록·문서부 문서팀 / 문서 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "준혁": {
+      "character": "준혁",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 문서 기록관 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 65,
+        "max": 85
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 문서 기록관",
+      "department": "기록·문서부 문서팀 / 문서화 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "아린": {
+      "character": "아린",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "sweet"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "고대어 번역가 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 67,
+        "max": 87
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "고대어 번역가",
+      "department": "기록·문서부 문서팀 / 번역 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "경민": {
+      "character": "경민",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle",
+          "clear"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "별빛 교정사 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 69,
+        "max": 89
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "별빛 교정사",
+      "department": "기록·문서부 문서팀 / 교정 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "혜원": {
+      "character": "혜원",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "gentle"
+        ],
+        "range_name": "alto",
+        "range_hz": [
+          196.0,
+          783.99
+        ]
+      },
+      "motif": {
+        "instrument": "solo piano",
+        "phrase": "아카이브 수호자 signature motif"
+      },
+      "genre": "ambient piano ballad",
+      "bpm": {
+        "min": 59,
+        "max": 79
+      },
+      "forbidden": [
+        "distortion",
+        "rap",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:04-records-sage.md",
+      "character_class": "아카이브 수호자",
+      "department": "기록·문서부 문서팀 / 아카이브 관리 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "리라": {
+      "character": "리라",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "starlight harp",
+        "phrase": "별빛 음유시인 마이스터 signature motif"
+      },
+      "genre": "orchestral ballad",
+      "bpm": {
+        "min": 73,
+        "max": 93
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "별빛 음유시인 마이스터",
+      "department": "음악·콘텐츠부 음악팀 / 음악 총괄 (부서장)",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "가율": {
+      "character": "가율",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "lute",
+        "phrase": "별빛 운율 시인 signature motif"
+      },
+      "genre": "folk ballad",
+      "bpm": {
+        "min": 60,
+        "max": 80
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "별빛 운율 시인",
+      "department": "음악·콘텐츠부 음악팀 / 작사 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "선우": {
+      "character": "선우",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "crisp"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "starlight keyboard synth",
+        "phrase": "선율 소환사 signature motif"
+      },
+      "genre": "synth pop",
+      "bpm": {
+        "min": 114,
+        "max": 139
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "선율 소환사",
+      "department": "음악·콘텐츠부 음악팀 / 작곡 프롬프트 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "해린": {
+      "character": "해린",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "violin & strings",
+        "phrase": "편곡 연금술사 signature motif"
+      },
+      "genre": "orchestral pop",
+      "bpm": {
+        "min": 108,
+        "max": 133
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "편곡 연금술사",
+      "department": "음악·콘텐츠부 음악팀 / 편곡 아이디어 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "정민": {
+      "character": "정민",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "warm"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "music box",
+        "phrase": "선율 재생술사 signature motif"
+      },
+      "genre": "lofi music-box ambient",
+      "bpm": {
+        "min": 64,
+        "max": 84
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "선율 재생술사",
+      "department": "음악·콘텐츠부 음악팀 / 플레이리스트 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "보미": {
+      "character": "보미",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "sweet"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "music box & narration",
+        "phrase": "별빛 이야기꾼 signature motif"
+      },
+      "genre": "storybook folk",
+      "bpm": {
+        "min": 73,
+        "max": 93
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "별빛 이야기꾼",
+      "department": "음악·콘텐츠부 콘텐츠팀 / 콘텐츠 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "시현": {
+      "character": "시현",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "clear"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "starlight harp",
+        "phrase": "콘텐츠 기획술사 signature motif"
+      },
+      "genre": "orchestral pop",
+      "bpm": {
+        "min": 95,
+        "max": 120
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "콘텐츠 기획술사",
+      "department": "음악·콘텐츠부 콘텐츠팀 / 콘텐츠 기획 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "나래": {
+      "character": "나래",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "warm"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "music box & narration",
+        "phrase": "동화 직조가 signature motif"
+      },
+      "genre": "storybook folk",
+      "bpm": {
+        "min": 65,
+        "max": 85
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "동화 직조가",
+      "department": "음악·콘텐츠부 콘텐츠팀 / 스토리텔링 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "우진": {
+      "character": "우진",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & flute",
+        "phrase": "별빛 전령 콘텐츠러 signature motif"
+      },
+      "genre": "adventure pop",
+      "bpm": {
+        "min": 128,
+        "max": 148
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "별빛 전령 콘텐츠러",
+      "department": "음악·콘텐츠부 콘텐츠팀 / SNS 콘텐츠 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "다솜": {
+      "character": "다솜",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "ethereal",
+          "sweet"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "acoustic guitar & piano",
+        "phrase": "마음 연결술사 signature motif"
+      },
+      "genre": "warm acoustic pop",
+      "bpm": {
+        "min": 83,
+        "max": 103
+      },
+      "forbidden": [
+        "off-key vocals",
+        "muddy mix"
+      ],
+      "reference": null,
+      "source": "seed:05-music-spirit.md",
+      "character_class": "마음 연결술사",
+      "department": "음악·콘텐츠부 콘텐츠팀 / 소통 아이디어 담당",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "소라": {
+      "character": "소라",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong",
+          "powerful"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "acoustic guitar & marching drum",
+        "phrase": "별빛 항로 조율사 signature motif"
+      },
+      "genre": "folk march",
+      "bpm": {
+        "min": 98,
+        "max": 123
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 항로 조율사",
+      "department": "운영·지원부 운영팀 / 운영 총괄 (부서장)",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "유정": {
+      "character": "유정",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong",
+          "clear"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "acoustic guitar & marching drum",
+        "phrase": "별빛 시간표 조율사 signature motif"
+      },
+      "genre": "folk march",
+      "bpm": {
+        "min": 100,
+        "max": 125
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 시간표 조율사",
+      "department": "운영·지원부 운영팀 / 일정 관리",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "민재": {
+      "character": "민재",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & flute",
+        "phrase": "별빛 전령관 signature motif"
+      },
+      "genre": "adventure pop",
+      "bpm": {
+        "min": 114,
+        "max": 134
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 전령관",
+      "department": "운영·지원부 운영팀 / 연락·소통",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "서연": {
+      "character": "서연",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong",
+          "clear"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "acoustic guitar & marching drum",
+        "phrase": "별빛 보급관 signature motif"
+      },
+      "genre": "folk march",
+      "bpm": {
+        "min": 100,
+        "max": 125
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 보급관",
+      "department": "운영·지원부 운영팀 / 예약·준비",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "준영": {
+      "character": "준영",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong",
+          "powerful"
+        ],
+        "range_name": "tenor",
+        "range_hz": [
+          130.81,
+          523.25
+        ]
+      },
+      "motif": {
+        "instrument": "glockenspiel chimes",
+        "phrase": "별빛 종지기 signature motif"
+      },
+      "genre": "chime ambient pop",
+      "bpm": {
+        "min": 89,
+        "max": 109
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 종지기",
+      "department": "운영·지원부 운영팀 / 알림 관리",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "강민": {
+      "character": "강민",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong",
+          "clear"
+        ],
+        "range_name": "baritone",
+        "range_hz": [
+          98.0,
+          392.0
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "별빛 현장 대장 signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 110,
+        "max": 135
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 현장 대장",
+      "department": "운영·지원부 지원팀 / 지원 총괄",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "현서": {
+      "character": "현서",
+      "vocal": {
+        "timbre_keywords": [
+          "clear",
+          "crisp",
+          "warm"
+        ],
+        "range_name": "baritone",
+        "range_hz": [
+          98.0,
+          392.0
+        ]
+      },
+      "motif": {
+        "instrument": "pizzicato strings & flute",
+        "phrase": "별빛 지원 정찰공 signature motif"
+      },
+      "genre": "adventure pop",
+      "bpm": {
+        "min": 114,
+        "max": 134
+      },
+      "forbidden": [
+        "muddy mix",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 지원 정찰공",
+      "department": "운영·지원부 지원팀 / 정보탐색 지원",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "도현": {
+      "character": "도현",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "crisp",
+          "clear"
+        ],
+        "range_name": "baritone",
+        "range_hz": [
+          98.0,
+          392.0
+        ]
+      },
+      "motif": {
+        "instrument": "square-wave arpeggio synth",
+        "phrase": "별빛 룬 수리공 signature motif"
+      },
+      "genre": "chiptune synthwave",
+      "bpm": {
+        "min": 120,
+        "max": 145
+      },
+      "forbidden": [
+        "lo-fi noise",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 룬 수리공",
+      "department": "운영·지원부 지원팀 / 코드 지원",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "나윤": {
+      "character": "나윤",
+      "vocal": {
+        "timbre_keywords": [
+          "dreamy",
+          "sweet",
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "celesta & strings",
+        "phrase": "별빛 색채 지원공 signature motif"
+      },
+      "genre": "dreamy art pop",
+      "bpm": {
+        "min": 98,
+        "max": 118
+      },
+      "forbidden": [
+        "harsh distortion",
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 색채 지원공",
+      "department": "운영·지원부 지원팀 / 디자인 지원",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "재민": {
+      "character": "재민",
+      "vocal": {
+        "timbre_keywords": [
+          "warm",
+          "strong"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "acoustic guitar & marching drum",
+        "phrase": "별빛 긴급 투입대원 signature motif"
+      },
+      "genre": "folk march",
+      "bpm": {
+        "min": 100,
+        "max": 125
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:06-ops-dwarf.md",
+      "character_class": "별빛 긴급 투입대원",
+      "department": "운영·지원부 지원팀 / 긴급 투입",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "카엘": {
+      "character": "카엘",
+      "vocal": {
+        "timbre_keywords": [
+          "bright",
+          "clear"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "brass & choir",
+        "phrase": "반증 사냥꾼 대장 signature motif"
+      },
+      "genre": "heroic orchestral",
+      "bpm": {
+        "min": 110,
+        "max": 135
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:07-hunters.md",
+      "character_class": "반증 사냥꾼 대장",
+      "department": "",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "세라": {
+      "character": "세라",
+      "vocal": {
+        "timbre_keywords": [
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "electric guitar riff",
+        "phrase": "추적 헌터 signature motif"
+      },
+      "genre": "dark cinematic rock",
+      "bpm": {
+        "min": 130,
+        "max": 155
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:07-hunters.md",
+      "character_class": "추적 헌터",
+      "department": "",
+      "updated_at": "2026-12-16T08:44:05"
+    },
+    "바인": {
+      "character": "바인",
+      "vocal": {
+        "timbre_keywords": [
+          "bright"
+        ],
+        "range_name": "soprano",
+        "range_hz": [
+          261.63,
+          1046.5
+        ]
+      },
+      "motif": {
+        "instrument": "starlight harp",
+        "phrase": "대안 가설 분석관 signature motif"
+      },
+      "genre": "orchestral pop",
+      "bpm": {
+        "min": 103,
+        "max": 128
+      },
+      "forbidden": [
+        "off-key vocals"
+      ],
+      "reference": null,
+      "source": "seed:07-hunters.md",
+      "character_class": "대안 가설 분석관",
+      "department": "",
+      "updated_at": "2026-12-16T08:44:05"
+    }
+  }
+}

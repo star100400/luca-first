@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>멜로디 윤곽 스케치보드 — sample_lyrics</title>
+<script src="https://cdn.jsdelivr.net/npm/tone@15.0.4/build/Tone.js"></script>
+<style>
+ body{font-family:system-ui,'Malgun Gothic',sans-serif;background:#14161f;color:#e8eaf2;margin:0;padding:16px}
+ h1{font-size:20px} .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+ button,input,select,textarea{background:#23263a;color:#e8eaf2;border:1px solid #3a3f5c;border-radius:8px;padding:6px 10px}
+ button{cursor:pointer} button:hover{background:#2e3350}
+ #gridwrap{overflow-x:auto;background:#1b1e2e;border-radius:12px;padding:10px}
+ table{border-collapse:collapse} td,th{border:1px solid #2c3050;min-width:30px;height:24px;text-align:center;font-size:12px;user-select:none}
+ td.cell{cursor:pointer} td.cell.on{background:#5b8cff;color:#fff;font-weight:700}
+ td.cell.playing{outline:2px solid #ffd166;outline-offset:-2px}
+ td.restcell{background:#2a2438;color:#8a7fa8}
+ th.syl{background:#262a44;white-space:nowrap} th.sec{background:#3d2c5c;text-align:left;padding-left:6px}
+ .stress{color:#ffd166;font-size:10px} .energy-row{display:flex;gap:10px;align-items:center;margin:4px 0}
+ #energyCanvas{background:#1b1e2e;border-radius:12px;cursor:ns-resize}
+ textarea{width:100%;height:110px} .hint{color:#9aa3c0;font-size:12px}
+</style>
+</head>
+<body>
+<h1>⭐ 멜로디 윤곽 스케치보드 — sample_lyrics</h1>
+<p class="hint">셀을 클릭/드래그해 음높이를 지정하세요. Alt+클릭 또는 '쉼표 모드'로 쉼표를 찍습니다. 강세 음절은 노란 점(●)으로 표시됩니다.</p>
+<div class="bar">
+ <button id="playBtn">▶ 재생</button>
+ <button id="stopBtn">■ 정지</button>
+ <label>템포 <input id="tempo" type="number" min="40" max="220" style="width:64px"> BPM</label>
+ <label><input id="restMode" type="checkbox"> 쉼표 모드</label>
+ <button id="snapBtn">스케일에 맞추기</button>
+ <button id="clearBtn">윤곽 초기화</button>
+ <button id="exportBtn">JSON 내보내기</button>
+ <label>JSON 가져오기 <input id="importFile" type="file" accept=".json,application/json"></label>
+</div>
+<div id="gridwrap"><table id="grid"></table></div>
+<h2>에너지 곡선 타임라인</h2>
+<p class="hint">구간별 에너지를 슬라이더나 곡선 점 드래그로 조절하세요. 에너지가 높을수록 재생 음량이 커지고, 내보낸 태그 제안에 반영됩니다.</p>
+<canvas id="energyCanvas" width="900" height="160"></canvas>
+<div id="energyControls"></div>
+<h2>윤곽 JSON</h2>
+<textarea id="jsonBox" aria-label="윤곽 JSON"></textarea>
+<div class="bar"><button id="applyJsonBtn">JSON 적용</button><button id="copyJsonBtn">JSON 복사</button></div>
+<script>
+let sketch = {
+  "version": 1,
+  "title": "sample_lyrics",
+  "tempo_bpm": 112,
+  "key": {
+    "root_midi": 60,
+    "scale": "major"
+  },
+  "sections": [
+    {
+      "tag": "Intro",
+      "tag_base": "intro",
+      "energy": 0.3,
+      "lines": [
+        {
+          "line_no": 2,
+          "text": "별빛이 쏟아지는 밤하늘 아래",
+          "syllables": [
+            {
+              "text": "별",
+              "midi": 67,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 65,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "쏟",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "아",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "지",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "밤",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "늘",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "아",
+              "midi": 65,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "래",
+              "midi": 64,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Verse 1",
+      "tag_base": "verse",
+      "energy": 0.45,
+      "lines": [
+        {
+          "line_no": 5,
+          "text": "작은 발걸음 모험이 시작돼",
+          "syllables": [
+            {
+              "text": "작",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "은",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "발",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "걸",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "음",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "모",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "험",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "시",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "작",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "돼",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 6,
+          "text": "낯선 세계 문이 열리고 있어",
+          "syllables": [
+            {
+              "text": "낯",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "선",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "세",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "계",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "문",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "열",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "고",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "있",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "어",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 7,
+          "text": "손을 잡고 함께 걸어가자",
+          "syllables": [
+            {
+              "text": "손",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "을",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "잡",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "고",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "함",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "께",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "걸",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "어",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "자",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 8,
+          "text": "두려움은 바람에 날려버려",
+          "syllables": [
+            {
+              "text": "두",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "움",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "은",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "바",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "람",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "에",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "날",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "버",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Pre-Chorus",
+      "tag_base": "pre-chorus",
+      "energy": 0.62,
+      "lines": [
+        {
+          "line_no": 11,
+          "text": "심장이 쿵쿵 뛰는 이 순간",
+          "syllables": [
+            {
+              "text": "심",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "장",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "쿵",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "쿵",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "뛰",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "순",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "간",
+              "midi": 67,
+              "stress": 0.75,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 12,
+          "text": "우리의 이야기가 빛나기 시작해",
+          "syllables": [
+            {
+              "text": "우",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "의",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "야",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "기",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "나",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "기",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "시",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "작",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "해",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Chorus",
+      "tag_base": "chorus",
+      "energy": 0.85,
+      "lines": [
+        {
+          "line_no": 15,
+          "text": "별빛 원정대 함께 가자",
+          "syllables": [
+            {
+              "text": "별",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "원",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "정",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "대",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "함",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "께",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "자",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 16,
+          "text": "끝없는 하늘 저 너머로",
+          "syllables": [
+            {
+              "text": "끝",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "없",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "늘",
+              "midi": 72,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "저",
+              "midi": 72,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "너",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "머",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "로",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 17,
+          "text": "반짝이는 꿈을 향해 달려",
+          "syllables": [
+            {
+              "text": "반",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "짝",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "꿈",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "을",
+              "midi": 72,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "향",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "해",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "달",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 18,
+          "text": "우리의 노래가 울려 퍼져",
+          "syllables": [
+            {
+              "text": "우",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "의",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "노",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "래",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "울",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "퍼",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "져",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Verse 2",
+      "tag_base": "verse",
+      "energy": 0.45,
+      "lines": [
+        {
+          "line_no": 21,
+          "text": "힘든 날도 함께 이겨낼 거야",
+          "syllables": [
+            {
+              "text": "힘",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "든",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "날",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "도",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "함",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "께",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "겨",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "낼",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "거",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "야",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 22,
+          "text": "웃음소리 가득한 이 길 위에서",
+          "syllables": [
+            {
+              "text": "웃",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "음",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "소",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "득",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "한",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "길",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "위",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "에",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "서",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 23,
+          "text": "포기하지 않는 마음 하나로",
+          "syllables": [
+            {
+              "text": "포",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "기",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "지",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "않",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "마",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "음",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "나",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "로",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 24,
+          "text": "내일을 향해 한 걸음 더",
+          "syllables": [
+            {
+              "text": "내",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "일",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "을",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "향",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "해",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "한",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "걸",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "음",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "더",
+              "midi": 67,
+              "stress": 0.95,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Chorus",
+      "tag_base": "chorus",
+      "energy": 0.85,
+      "lines": [
+        {
+          "line_no": 27,
+          "text": "별빛 원정대 함께 가자",
+          "syllables": [
+            {
+              "text": "별",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "원",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "정",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "대",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "함",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "께",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "자",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 28,
+          "text": "끝없는 하늘 저 너머로",
+          "syllables": [
+            {
+              "text": "끝",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "없",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "늘",
+              "midi": 72,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "저",
+              "midi": 72,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "너",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "머",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "로",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 29,
+          "text": "반짝이는 꿈을 향해 달려",
+          "syllables": [
+            {
+              "text": "반",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "짝",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "이",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "꿈",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "을",
+              "midi": 72,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "향",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "해",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "달",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 30,
+          "text": "우리의 노래가 울려 퍼져",
+          "syllables": [
+            {
+              "text": "우",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "의",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "노",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "래",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 72,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "울",
+              "midi": 74,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "퍼",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "져",
+              "midi": 67,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Bridge",
+      "tag_base": "bridge",
+      "energy": 0.55,
+      "lines": [
+        {
+          "line_no": 33,
+          "text": "잠시 멈춰 하늘을 올려봐",
+          "syllables": [
+            {
+              "text": "잠",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "시",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "멈",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "춰",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "하",
+              "midi": 71,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "늘",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "을",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "올",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "려",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "봐",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 34,
+          "text": "우리가 만든 별자리 보여",
+          "syllables": [
+            {
+              "text": "우",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "만",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "든",
+              "midi": 71,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "별",
+              "midi": 72,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "자",
+              "midi": 71,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "보",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "여",
+              "midi": 65,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "Outro",
+      "tag_base": "outro",
+      "energy": 0.35,
+      "lines": [
+        {
+          "line_no": 37,
+          "text": "별빛 원정대 함께 가자",
+          "syllables": [
+            {
+              "text": "별",
+              "midi": 67,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 65,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "원",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "정",
+              "midi": 67,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "대",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "함",
+              "midi": 71,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "께",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "가",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "자",
+              "midi": 64,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        },
+        {
+          "line_no": 38,
+          "text": "영원히 빛나는 우리의 노래",
+          "syllables": [
+            {
+              "text": "영",
+              "midi": 67,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "원",
+              "midi": 65,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "히",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "빛",
+              "midi": 69,
+              "stress": 0.85,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "나",
+              "midi": 69,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "는",
+              "midi": 69,
+              "stress": 0.5,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "우",
+              "midi": 69,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "리",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "의",
+              "midi": 67,
+              "stress": 0.35,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "노",
+              "midi": 67,
+              "stress": 0.7,
+              "duration_beats": 1.0,
+              "rest": false
+            },
+            {
+              "text": "래",
+              "midi": 64,
+              "stress": 0.6,
+              "duration_beats": 2.0,
+              "rest": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+};
+const PITCHES = [84, 83, 81, 79, 77, 76, 74, 72, 71, 69, 67, 65, 64, 62, 60];
+const NOTE_NAMES = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+const noteName = m => NOTE_NAMES[m % 12] + (Math.floor(m / 12) - 1);
+let flat = [], synth = null, timers = [], painting = false, paintRest = false;
+function rebuildFlat(){ flat = []; sketch.sections.forEach((sec,si)=>sec.lines.forEach((line,li)=>line.syllables.forEach((syl,yi)=>flat.push({si,li,yi,syl,sec})))); }
+function render(){
+ rebuildFlat();
+ document.getElementById("tempo").value = sketch.tempo_bpm;
+ const t = document.getElementById("grid"); t.innerHTML = "";
+ const head = document.createElement("tr");
+ head.innerHTML = "<th>음높이\\음절</th>" + flat.map(f=>{
+   const secStart = (f.li===0 && f.yi===0) ? `<div>[${f.sec.tag||"구간"}]</div>` : "";
+   const dot = f.syl.stress >= 0.75 ? '<span class="stress">●</span>' : "";
+   return `<th class="syl">${secStart}${f.syl.text}${dot}</th>`;}).join("");
+ t.appendChild(head);
+ PITCHES.forEach(p=>{
+   const tr = document.createElement("tr");
+   tr.innerHTML = `<th>${noteName(p)} (${p})</th>`;
+   flat.forEach((f,ci)=>{
+     const td = document.createElement("td"); td.className = "cell"; td.dataset.col = ci; td.dataset.pitch = p;
+     if (!f.syl.rest && f.syl.midi === p){ td.classList.add("on"); td.textContent = "♪"; }
+     if (f.syl.rest && p === PITCHES[PITCHES.length-1]){ td.classList.add("restcell"); td.textContent = "쉼"; }
+     td.addEventListener("mousedown", ev=>{ painting = true; paintRest = document.getElementById("restMode").checked || ev.altKey; applyCell(ci,p); });
+     td.addEventListener("mouseenter", ()=>{ if (painting) applyCell(ci,p); });
+     tr.appendChild(td);
+   });
+   t.appendChild(tr);
+ });
+ renderEnergy(); syncJson();
+}
+document.addEventListener("mouseup", ()=> painting = false);
+function applyCell(ci,p){
+ const f = flat[ci];
+ if (paintRest){ f.syl.rest = true; }
+ else { f.syl.rest = false; f.syl.midi = p; previewNote(p); }
+ render();
+}
+function renderEnergy(){
+ const box = document.getElementById("energyControls"); box.innerHTML = "";
+ sketch.sections.forEach((sec,si)=>{
+   const row = document.createElement("div"); row.className = "energy-row";
+   row.innerHTML = `<span style="min-width:130px">[${sec.tag||"구간"}]</span>`;
+   const r = document.createElement("input"); r.type = "range"; r.min = 0; r.max = 100; r.value = Math.round(sec.energy*100); r.style.flex = "1";
+   const v = document.createElement("span"); v.textContent = r.value + "%";
+   r.addEventListener("input", ()=>{ sec.energy = r.value/100; v.textContent = r.value + "%"; drawEnergy(); syncJson(); });
+   row.appendChild(r); row.appendChild(v); box.appendChild(row);
+ });
+ drawEnergy();
+}
+function drawEnergy(){
+ const c = document.getElementById("energyCanvas"), ctx = c.getContext("2d");
+ ctx.clearRect(0,0,c.width,c.height);
+ ctx.strokeStyle = "#3a3f5c"; ctx.beginPath(); ctx.moveTo(30,10); ctx.lineTo(30,140); ctx.lineTo(c.width-10,140); ctx.stroke();
+ const n = sketch.sections.length; if (!n) return;
+ const xs = sketch.sections.map((_,i)=> 40 + i*(c.width-60)/Math.max(1,n-1));
+ ctx.strokeStyle = "#5b8cff"; ctx.lineWidth = 2; ctx.beginPath();
+ sketch.sections.forEach((sec,i)=>{ const y = 140 - sec.energy*125; i===0 ? ctx.moveTo(xs[i],y) : ctx.lineTo(xs[i],y); });
+ ctx.stroke();
+ sketch.sections.forEach((sec,i)=>{ const y = 140 - sec.energy*125; ctx.fillStyle = "#ffd166"; ctx.beginPath(); ctx.arc(xs[i],y,6,0,7); ctx.fill(); ctx.fillStyle = "#e8eaf2"; ctx.fillText(sec.tag||"", xs[i]-18, 155); });
+ c._xs = xs;
+}
+let dragEnergy = -1;
+const ec = document.getElementById("energyCanvas");
+ec.addEventListener("mousedown", ev=>{ const r = ec.getBoundingClientRect(); const x = ev.clientX - r.left;
+ (ec._xs||[]).forEach((px,i)=>{ if (Math.abs(px-x) < 18) dragEnergy = i; }); });
+ec.addEventListener("mousemove", ev=>{ if (dragEnergy < 0) return; const r = ec.getBoundingClientRect();
+ const y = ev.clientY - r.top; sketch.sections[dragEnergy].energy = Math.max(0, Math.min(1, (140-y)/125)); renderEnergy(); syncJson(); });
+document.addEventListener("mouseup", ()=> dragEnergy = -1);
+function syncJson(){ document.getElementById("jsonBox").value = JSON.stringify(sketch, null, 2); }
+async function ensureSynth(){ await Tone.start(); if (!synth) synth = new Tone.Synth({oscillator:{type:"triangle"}}).toDestination(); }
+async function previewNote(p){ try{ await ensureSynth(); synth.triggerAttackRelease(Tone.Frequency(p,"midi"), "16n"); }catch(e){} }
+async function play(){
+ await ensureSynth(); stop();
+ sketch.tempo_bpm = parseInt(document.getElementById("tempo").value) || 100;
+ const spb = 60 / sketch.tempo_bpm; let t = Tone.now() + 0.1; let elapsed = 0;
+ flat.forEach((f,ci)=>{
+   const dur = (f.syl.duration_beats || 1) * spb;
+   if (!f.syl.rest){ synth.volume.value = -14 + (f.sec.energy||0.5)*10; synth.triggerAttackRelease(Tone.Frequency(f.syl.midi,"midi"), dur*0.92, t); }
+   const ms = elapsed*1000; elapsed += dur;
+   timers.push(setTimeout(()=>{ document.querySelectorAll("td.playing").forEach(e=>e.classList.remove("playing"));
+     document.querySelectorAll(`td[data-col="${ci}"]`).forEach(e=>e.classList.add("playing")); }, ms));
+   t += dur;
+ });
+ timers.push(setTimeout(stop, elapsed*1000 + 200));
+}
+function stop(){ timers.forEach(clearTimeout); timers = []; if (synth) synth.triggerRelease();
+ document.querySelectorAll("td.playing").forEach(e=>e.classList.remove("playing")); }
+document.getElementById("playBtn").addEventListener("click", play);
+document.getElementById("stopBtn").addEventListener("click", stop);
+document.getElementById("tempo").addEventListener("change", e=>{ sketch.tempo_bpm = parseInt(e.target.value)||100; syncJson(); });
+document.getElementById("snapBtn").addEventListener("click", ()=>{
+ const steps = {major:[0,2,4,5,7,9,11],minor:[0,2,3,5,7,8,10],major_pentatonic:[0,2,4,7,9],minor_pentatonic:[0,3,5,7,10]}[sketch.key.scale] || [0,2,4,5,7,9,11];
+ flat.forEach(f=>{ if (!f.syl.rest){ let best=f.syl.midi, bd=99; for (let n=f.syl.midi-6;n<=f.syl.midi+6;n++){ if (steps.includes(((n-sketch.key.root_midi)%12+12)%12) && Math.abs(n-f.syl.midi)<bd){bd=Math.abs(n-f.syl.midi);best=n;} } f.syl.midi=best; } });
+ render(); });
+document.getElementById("clearBtn").addEventListener("click", ()=>{ flat.forEach(f=>{ f.syl.rest = false; f.syl.midi = sketch.key.root_midi + 7; }); render(); });
+document.getElementById("exportBtn").addEventListener("click", ()=>{
+ sketch.tempo_bpm = parseInt(document.getElementById("tempo").value) || 100; syncJson();
+ const blob = new Blob([JSON.stringify(sketch,null,2)], {type:"application/json"});
+ const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "sketch.json"; a.click(); URL.revokeObjectURL(a.href); });
+function importSketch(obj){
+ if (!obj || !Array.isArray(obj.sections)) throw new Error("sections 배열이 없는 JSON입니다");
+ obj.sections.forEach(sec=>{ sec.energy = Math.max(0, Math.min(1, Number(sec.energy ?? 0.5)));
+   sec.lines.forEach(line=>line.syllables.forEach(s=>{ s.midi = Math.max(0, Math.min(127, Math.round(Number(s.midi ?? 60)))); s.rest = !!s.rest; s.duration_beats = Number(s.duration_beats) > 0 ? Number(s.duration_beats) : 1; s.stress = Number(s.stress ?? 0.5); })); });
+ sketch = obj; render(); }
+document.getElementById("importFile").addEventListener("change", async e=>{
+ const file = e.target.files[0]; if (!file) return;
+ try{ importSketch(JSON.parse(await file.text())); }catch(err){ alert("JSON 가져오기 실패: " + err.message); } });
+document.getElementById("applyJsonBtn").addEventListener("click", ()=>{
+ try{ importSketch(JSON.parse(document.getElementById("jsonBox").value)); }catch(err){ alert("JSON 적용 실패: " + err.message); } });
+document.getElementById("copyJsonBtn").addEventListener("click", ()=> navigator.clipboard.writeText(document.getElementById("jsonBox").value));
+render();
+</script>
+</body>
+</html>
