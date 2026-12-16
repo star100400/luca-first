@@ -1,0 +1,1846 @@
+{
+  "generated_at": "2026-12-16T07:56:53+00:00",
+  "count": 62,
+  "warnings": [
+    "구버전 혼입: hangyeol-model-sheet-v1.webp (승인본 hangyeol-model-sheet.webp 사용)",
+    "구버전 혼입: jaein-model-sheet-v1.webp (승인본 jaein-model-sheet.webp 사용)",
+    "구버전 혼입: haneul-model-sheet-v1.webp (승인본 haneul-model-sheet.webp 사용)",
+    "구버전 혼입: haeon-model-sheet-v1.webp (승인본 haeon-model-sheet.webp 사용)",
+    "구버전 혼입: onyu-model-sheet-v1.webp (승인본 onyu-model-sheet.webp 사용)",
+    "구버전 혼입: jia-model-sheet-v1.webp (승인본 jia-model-sheet.webp 사용)",
+    "구버전 혼입: taemin-model-sheet-v1.webp (승인본 taemin-model-sheet.webp 사용)",
+    "구버전 혼입: soyul-model-sheet-v1.webp (승인본 soyul-model-sheet.webp 사용)",
+    "구버전 혼입: daeun-model-sheet-v1.webp (승인본 daeun-model-sheet.webp 사용)",
+    "구버전 혼입: junhyuk-model-sheet-v1.webp (승인본 junhyuk-model-sheet.webp 사용)",
+    "구버전 혼입: arin-model-sheet-v1.webp (승인본 arin-model-sheet.webp 사용)",
+    "구버전 혼입: gyeongmin-model-sheet-v1.webp (승인본 gyeongmin-model-sheet.webp 사용)",
+    "구버전 혼입: hyewon-model-sheet-v1.webp (승인본 hyewon-model-sheet.webp 사용)"
+  ],
+  "errors": [],
+  "characters": [
+    {
+      "stem": "ruan",
+      "name": "루안",
+      "dept": "지휘부",
+      "affiliation": "지휘부 / 선장",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/ruan-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "13d9abdf29dc34c30be0321e87c7dca07bbb3f14756647d2eb8d3e73cd2fd6f9",
+      "derivatives": {
+        "cutout": "derivatives/ruan-cutout.png",
+        "face": "derivatives/ruan-face.png",
+        "cutout_size": [
+          459,
+          1223
+        ],
+        "face_box": [
+          4,
+          0,
+          426,
+          422
+        ]
+      }
+    },
+    {
+      "stem": "luca",
+      "name": "루카",
+      "dept": "지휘부",
+      "affiliation": "지휘부 / 부선장",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/luca-model-sheet.webp",
+      "image_size": [
+        1600,
+        1600
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "6496ea6e4ac9528beb467284ae41b41bc9685f5fb3df41e5b49bdcb5b79e92d4",
+      "derivatives": {
+        "cutout": "derivatives/luca-cutout.png",
+        "face": "derivatives/luca-face.png",
+        "cutout_size": [
+          523,
+          812
+        ],
+        "face_box": [
+          0,
+          0,
+          523,
+          523
+        ]
+      }
+    },
+    {
+      "stem": "theo",
+      "name": "테오",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 수집팀 / 수집 총괄",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/theo-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d89ae30792544bebeb1053013f79b1acb22d16bc5e45f1700507b284494cb03b",
+      "derivatives": {
+        "cutout": "derivatives/theo-cutout.png",
+        "face": "derivatives/theo-face.png",
+        "cutout_size": [
+          476,
+          1181
+        ],
+        "face_box": [
+          10,
+          0,
+          420,
+          410
+        ]
+      }
+    },
+    {
+      "stem": "raon",
+      "name": "라온",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 수집팀 / 웹 탐색",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/raon-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "a5069b261ad26d67aa32f493b620a3c081ad1e2b3ce20612cf765e2f8a46a122",
+      "derivatives": {
+        "cutout": "derivatives/raon-cutout.png",
+        "face": "derivatives/raon-face.png",
+        "cutout_size": [
+          404,
+          923
+        ],
+        "face_box": [
+          0,
+          0,
+          404,
+          404
+        ]
+      }
+    },
+    {
+      "stem": "daon",
+      "name": "다온",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 수집팀 / 문서 수집",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/daon-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "08416ed7b7da32f9642ffe9d2f85927f1dd7aa53fefee42d19920e594ade675b",
+      "derivatives": {
+        "cutout": "derivatives/daon-cutout.png",
+        "face": "derivatives/daon-face.png",
+        "cutout_size": [
+          428,
+          923
+        ],
+        "face_box": [
+          0,
+          0,
+          428,
+          428
+        ]
+      }
+    },
+    {
+      "stem": "seon",
+      "name": "세온",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 수집팀 / SNS·커뮤니티 탐색",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/seon-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "f32309f7d7b65cd2894178101cd0d98a77b1d6291472febf6fa19f1ccb38e9c6",
+      "derivatives": {
+        "cutout": "derivatives/seon-cutout.png",
+        "face": "derivatives/seon-face.png",
+        "cutout_size": [
+          517,
+          1178
+        ],
+        "face_box": [
+          0,
+          0,
+          517,
+          517
+        ]
+      }
+    },
+    {
+      "stem": "jion",
+      "name": "지온",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 수집팀 / 데이터 수집",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/jion-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "ea773771f9ccf3130668f150d1064a8628242ec021e0882df1ab0aefe35d6e56",
+      "derivatives": {
+        "cutout": "derivatives/jion-cutout.png",
+        "face": "derivatives/jion-face.png",
+        "cutout_size": [
+          370,
+          899
+        ],
+        "face_box": [
+          12,
+          0,
+          369,
+          357
+        ]
+      }
+    },
+    {
+      "stem": "gaon",
+      "name": "가온",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 검사팀 / 부서장, 정밀 검사·보고 총괄",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/gaon-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "47b549c05421c3645b766a3e9f446cc3301e167ba2b1712caef0542bdae8176b",
+      "derivatives": {
+        "cutout": "derivatives/gaon-cutout.png",
+        "face": "derivatives/gaon-face.png",
+        "cutout_size": [
+          514,
+          1210
+        ],
+        "face_box": [
+          54,
+          0,
+          478,
+          424
+        ]
+      }
+    },
+    {
+      "stem": "hangyeol",
+      "name": "한결",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 검사팀 / 사실 검증",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/hangyeol-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "hangyeol-model-sheet-v1.webp"
+      ],
+      "sha256": "331ae9497088fb2783f296818ee90157874511accd8efa25007067d2797578e7",
+      "derivatives": {
+        "cutout": "derivatives/hangyeol-cutout.png",
+        "face": "derivatives/hangyeol-face.png",
+        "cutout_size": [
+          459,
+          1202
+        ],
+        "face_box": [
+          112,
+          0,
+          392,
+          280
+        ]
+      }
+    },
+    {
+      "stem": "yuna",
+      "name": "유나",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 검사팀 / 출처 확인",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/yuna-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d8fa1d6b01e954a0fd0aeef9ad0a809602f90506b4b16c01078046c039de63db",
+      "derivatives": {
+        "cutout": "derivatives/yuna-cutout.png",
+        "face": "derivatives/yuna-face.png",
+        "cutout_size": [
+          534,
+          1169
+        ],
+        "face_box": [
+          0,
+          0,
+          534,
+          534
+        ]
+      }
+    },
+    {
+      "stem": "doyun",
+      "name": "도윤",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 검사팀 / 보고서 작성",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/doyun-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "47906fc1e4ac6ae144b13ec60d2884e0836b547cbc30034b8edf18ee98473413",
+      "derivatives": {
+        "cutout": "derivatives/doyun-cutout.png",
+        "face": "derivatives/doyun-face.png",
+        "cutout_size": [
+          516,
+          1198
+        ],
+        "face_box": [
+          36,
+          0,
+          475,
+          439
+        ]
+      }
+    },
+    {
+      "stem": "seoa",
+      "name": "서아",
+      "dept": "정보탐색부",
+      "affiliation": "정보탐색부 검사팀 / 요약·정리",
+      "sheet_file": "characters/01-command-info.md",
+      "image_file": "characters/images/seoa-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "59383366df572620fa20e61e52735d60459f30f420fa16beb5d9dc5896de25d6",
+      "derivatives": {
+        "cutout": "derivatives/seoa-cutout.png",
+        "face": "derivatives/seoa-face.png",
+        "cutout_size": [
+          466,
+          1203
+        ],
+        "face_box": [
+          0,
+          0,
+          466,
+          466
+        ]
+      }
+    },
+    {
+      "stem": "miro",
+      "name": "미로",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 설계팀 / 설계·작성 총괄",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/miro-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "3692d123d998ea0cc30a7aa0beb93d3c605e294bd3f4331ccbfd3a44baa4b020",
+      "derivatives": {
+        "cutout": "derivatives/miro-cutout.png",
+        "face": "derivatives/miro-face.png",
+        "cutout_size": [
+          468,
+          1185
+        ],
+        "face_box": [
+          0,
+          0,
+          468,
+          468
+        ]
+      }
+    },
+    {
+      "stem": "jaein",
+      "name": "재인",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 설계팀 / 구조 설계",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/jaein-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "jaein-model-sheet-v1.webp"
+      ],
+      "sha256": "1802839b3dc7e784c98b609f691862a0af5d5589c9e836d67562800ec4439527",
+      "derivatives": {
+        "cutout": "derivatives/jaein-cutout.png",
+        "face": "derivatives/jaein-face.png",
+        "cutout_size": [
+          558,
+          930
+        ],
+        "face_box": [
+          177,
+          0,
+          508,
+          331
+        ]
+      }
+    },
+    {
+      "stem": "siu",
+      "name": "시우",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 설계팀 / 화면 설계",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/siu-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "b110eb78c537d956266bd51929c885cb50f5c4983c5b793aaa16693cc96286f0",
+      "derivatives": {
+        "cutout": "derivatives/siu-cutout.png",
+        "face": "derivatives/siu-face.png",
+        "cutout_size": [
+          600,
+          934
+        ],
+        "face_box": [
+          137,
+          0,
+          547,
+          410
+        ]
+      }
+    },
+    {
+      "stem": "yeonwoo",
+      "name": "연우",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 설계팀 / 데이터 설계",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/yeonwoo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "cead57930e724743a9deac1daf248614446ce7b7537b84423a428653210af422",
+      "derivatives": {
+        "cutout": "derivatives/yeonwoo-cutout.png",
+        "face": "derivatives/yeonwoo-face.png",
+        "cutout_size": [
+          424,
+          932
+        ],
+        "face_box": [
+          7,
+          0,
+          357,
+          350
+        ]
+      }
+    },
+    {
+      "stem": "hajun",
+      "name": "하준",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 설계팀 / 연결 설계(API)",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/hajun-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "7897b6e50b3c11d0f247e7dd7c59caa857d7c1000aac07d577843cc4cf334aff",
+      "derivatives": {
+        "cutout": "derivatives/hajun-cutout.png",
+        "face": "derivatives/hajun-face.png",
+        "cutout_size": [
+          422,
+          897
+        ],
+        "face_box": [
+          16,
+          0,
+          400,
+          384
+        ]
+      }
+    },
+    {
+      "stem": "danwoo",
+      "name": "단우",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 수행팀 / 부서장·검토·수행 총괄",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/danwoo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "e620face22d03cc7361d5108903f8ebd098b699cc67014335c69edb3ad853143",
+      "derivatives": {
+        "cutout": "derivatives/danwoo-cutout.png",
+        "face": "derivatives/danwoo-face.png",
+        "cutout_size": [
+          593,
+          930
+        ],
+        "face_box": [
+          170,
+          0,
+          515,
+          345
+        ]
+      }
+    },
+    {
+      "stem": "junseo",
+      "name": "준서",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 수행팀 / 코드 검토",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/junseo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "0fa1407ffdde5cac21b8e776b1b6769902d6ef1c5fc57082b6048287e0a4c1c9",
+      "derivatives": {
+        "cutout": "derivatives/junseo-cutout.png",
+        "face": "derivatives/junseo-face.png",
+        "cutout_size": [
+          344,
+          908
+        ],
+        "face_box": [
+          9,
+          0,
+          306,
+          297
+        ]
+      }
+    },
+    {
+      "stem": "ian",
+      "name": "이안",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 수행팀 / 테스트",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/ian-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "c8651f2776e8434b7e9645b5a43b19108b64df057ff6759602a2f35f61d289d3",
+      "derivatives": {
+        "cutout": "derivatives/ian-cutout.png",
+        "face": "derivatives/ian-face.png",
+        "cutout_size": [
+          433,
+          926
+        ],
+        "face_box": [
+          0,
+          0,
+          405,
+          405
+        ]
+      }
+    },
+    {
+      "stem": "hyunwoo",
+      "name": "현우",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 수행팀 / 실행·배포",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/hyunwoo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "875b504c66aad623983bf121c4bb5796fb70eec928aee814dd9832225980aec5",
+      "derivatives": {
+        "cutout": "derivatives/hyunwoo-cutout.png",
+        "face": "derivatives/hyunwoo-face.png",
+        "cutout_size": [
+          488,
+          901
+        ],
+        "face_box": [
+          54,
+          0,
+          435,
+          381
+        ]
+      }
+    },
+    {
+      "stem": "jiho",
+      "name": "지호",
+      "dept": "코드 작성부",
+      "affiliation": "코드 작성부 수행팀 / 버그 수정",
+      "sheet_file": "characters/02-code-beastfolk.md",
+      "image_file": "characters/images/jiho-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "362a34e09ef0c666cd822ce9ca0da495cb4b6764c4d8928dfd764d039a2c7d73",
+      "derivatives": {
+        "cutout": "derivatives/jiho-cutout.png",
+        "face": "derivatives/jiho-face.png",
+        "cutout_size": [
+          659,
+          912
+        ],
+        "face_box": [
+          67,
+          0,
+          479,
+          412
+        ]
+      }
+    },
+    {
+      "stem": "bibi",
+      "name": "비비",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 이미지팀 / 부서장·디자인 총괄",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/bibi-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "2c97f92bb91e8afc23991074ffa64df6739b7db63da8651e488ae22c66fc5d05",
+      "derivatives": {
+        "cutout": "derivatives/bibi-cutout.png",
+        "face": "derivatives/bibi-face.png",
+        "cutout_size": [
+          676,
+          925
+        ],
+        "face_box": [
+          73,
+          0,
+          637,
+          564
+        ]
+      }
+    },
+    {
+      "stem": "luna",
+      "name": "루나",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 이미지팀 / 캐릭터 디자인",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/luna-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "a4eab3e310268a802da373a61cb29a7cdd730cb6a6f5d9d463bfdea0c9442867",
+      "derivatives": {
+        "cutout": "derivatives/luna-cutout.png",
+        "face": "derivatives/luna-face.png",
+        "cutout_size": [
+          441,
+          924
+        ],
+        "face_box": [
+          0,
+          0,
+          441,
+          441
+        ]
+      }
+    },
+    {
+      "stem": "haneul",
+      "name": "하늘",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 이미지팀 / 배경·일러스트",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/haneul-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "haneul-model-sheet-v1.webp"
+      ],
+      "sha256": "b0a2bf9ce6bf3749029150982da81f3cda59191e6a199dcad5aa6588ef795579",
+      "derivatives": {
+        "cutout": "derivatives/haneul-cutout.png",
+        "face": "derivatives/haneul-face.png",
+        "cutout_size": [
+          539,
+          1209
+        ],
+        "face_box": [
+          0,
+          0,
+          539,
+          539
+        ]
+      }
+    },
+    {
+      "stem": "minseo",
+      "name": "민서",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 이미지팀 / 앨범 커버",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/minseo-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d4ee3a0fb990a2adddc203b1259d328da1240fa94206e5c52209ebc4f89e990c",
+      "derivatives": {
+        "cutout": "derivatives/minseo-cutout.png",
+        "face": "derivatives/minseo-face.png",
+        "cutout_size": [
+          439,
+          1213
+        ],
+        "face_box": [
+          0,
+          0,
+          439,
+          439
+        ]
+      }
+    },
+    {
+      "stem": "jimin",
+      "name": "지민",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 이미지팀 / 썸네일",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/jimin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d4b29e247ae5690a82f1996823a67d7f6a8d08615084416b207a12a6dccc1788",
+      "derivatives": {
+        "cutout": "derivatives/jimin-cutout.png",
+        "face": "derivatives/jimin-face.png",
+        "cutout_size": [
+          533,
+          933
+        ],
+        "face_box": [
+          17,
+          0,
+          533,
+          516
+        ]
+      }
+    },
+    {
+      "stem": "chaewon",
+      "name": "채원",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 영상팀 / 영상 총괄",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/chaewon-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "13b8cb4b182e4afdcc2b0a1614a295abd0faf40a5e82ec7b84b8d793971efe41",
+      "derivatives": {
+        "cutout": "derivatives/chaewon-cutout.png",
+        "face": "derivatives/chaewon-face.png",
+        "cutout_size": [
+          547,
+          932
+        ],
+        "face_box": [
+          23,
+          0,
+          510,
+          487
+        ]
+      }
+    },
+    {
+      "stem": "donghyun",
+      "name": "동현",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 영상팀 / 컷 편집",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/donghyun-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "8c7ee4616a21cae3815f0e42656dc94073e18a40f4b9550412839a7e90581e79",
+      "derivatives": {
+        "cutout": "derivatives/donghyun-cutout.png",
+        "face": "derivatives/donghyun-face.png",
+        "cutout_size": [
+          487,
+          926
+        ],
+        "face_box": [
+          38,
+          0,
+          486,
+          448
+        ]
+      }
+    },
+    {
+      "stem": "sua",
+      "name": "수아",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 영상팀 / 자막",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/sua-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "c37424931a8b6867e8155c36d59dcf323f00b100e528ba0182de2ce042edd873",
+      "derivatives": {
+        "cutout": "derivatives/sua-cutout.png",
+        "face": "derivatives/sua-face.png",
+        "cutout_size": [
+          540,
+          929
+        ],
+        "face_box": [
+          55,
+          0,
+          539,
+          484
+        ]
+      }
+    },
+    {
+      "stem": "geonwoo",
+      "name": "건우",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 영상팀 / 모션·효과",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/geonwoo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "371aad9664d2a56baf69a064120243942b423a95f6326ffdd78daa3d18636716",
+      "derivatives": {
+        "cutout": "derivatives/geonwoo-cutout.png",
+        "face": "derivatives/geonwoo-face.png",
+        "cutout_size": [
+          491,
+          931
+        ],
+        "face_box": [
+          0,
+          0,
+          491,
+          491
+        ]
+      }
+    },
+    {
+      "stem": "yerin",
+      "name": "예린",
+      "dept": "디자인·영상부",
+      "affiliation": "디자인·영상부 영상팀 / 사운드",
+      "sheet_file": "characters/03-design-elf.md",
+      "image_file": "characters/images/yerin-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "0cff33f0d624e0f643125e83c4146f635dcc12d21418bfbec5acd784236366f8",
+      "derivatives": {
+        "cutout": "derivatives/yerin-cutout.png",
+        "face": "derivatives/yerin-face.png",
+        "cutout_size": [
+          508,
+          1204
+        ],
+        "face_box": [
+          0,
+          0,
+          508,
+          508
+        ]
+      }
+    },
+    {
+      "stem": "haeon",
+      "name": "해온",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 기록팀 / 기록 총괄 (부서장)",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/haeon-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "haeon-model-sheet-v1.webp"
+      ],
+      "sha256": "f1d655153aa21c7dea5f099797a17666375cbaeb7848cca573a363afa81c4089",
+      "derivatives": {
+        "cutout": "derivatives/haeon-cutout.png",
+        "face": "derivatives/haeon-face.png",
+        "cutout_size": [
+          603,
+          934
+        ],
+        "face_box": [
+          77,
+          0,
+          456,
+          379
+        ]
+      }
+    },
+    {
+      "stem": "onyu",
+      "name": "온유",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 기록팀 / 모험 일지 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/onyu-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "onyu-model-sheet-v1.webp"
+      ],
+      "sha256": "6353968b2220aa3003660f6e275e766a2aa3ee58b68a8a20b89b8c70ccdf9d24",
+      "derivatives": {
+        "cutout": "derivatives/onyu-cutout.png",
+        "face": "derivatives/onyu-face.png",
+        "cutout_size": [
+          332,
+          921
+        ],
+        "face_box": [
+          0,
+          0,
+          332,
+          332
+        ]
+      }
+    },
+    {
+      "stem": "jia",
+      "name": "지아",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 기록팀 / 회의 기록 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/jia-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "jia-model-sheet-v1.webp"
+      ],
+      "sha256": "d6047ff84df07eb646e8ba84aec7e4401b422e891c4beeeea5d0f9d67fe09073",
+      "derivatives": {
+        "cutout": "derivatives/jia-cutout.png",
+        "face": "derivatives/jia-face.png",
+        "cutout_size": [
+          361,
+          899
+        ],
+        "face_box": [
+          42,
+          0,
+          358,
+          316
+        ]
+      }
+    },
+    {
+      "stem": "taemin",
+      "name": "태민",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 기록팀 / 아이디어 기록 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/taemin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "taemin-model-sheet-v1.webp"
+      ],
+      "sha256": "3f4dd291961e7151f5754d7d7fb40949452f893b4045136cfb2fcf25db21454b",
+      "derivatives": {
+        "cutout": "derivatives/taemin-cutout.png",
+        "face": "derivatives/taemin-face.png",
+        "cutout_size": [
+          302,
+          931
+        ],
+        "face_box": [
+          0,
+          0,
+          302,
+          302
+        ]
+      }
+    },
+    {
+      "stem": "soyul",
+      "name": "소율",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 기록팀 / 사진·자료 정리 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/soyul-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "soyul-model-sheet-v1.webp"
+      ],
+      "sha256": "77f0dce64ce0f6e80913fee604bc6af08c8f1d11831ec5303015699891b083f2",
+      "derivatives": {
+        "cutout": "derivatives/soyul-cutout.png",
+        "face": "derivatives/soyul-face.png",
+        "cutout_size": [
+          419,
+          919
+        ],
+        "face_box": [
+          0,
+          0,
+          419,
+          419
+        ]
+      }
+    },
+    {
+      "stem": "daeun",
+      "name": "다은",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 문서팀 / 문서 총괄",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/daeun-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "daeun-model-sheet-v1.webp"
+      ],
+      "sha256": "c31266c132119c40515c7a9f5b723fd0914092f4551a67a65ca72eab4c0ca7ed",
+      "derivatives": {
+        "cutout": "derivatives/daeun-cutout.png",
+        "face": "derivatives/daeun-face.png",
+        "cutout_size": [
+          439,
+          1196
+        ],
+        "face_box": [
+          11,
+          0,
+          426,
+          415
+        ]
+      }
+    },
+    {
+      "stem": "junhyuk",
+      "name": "준혁",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 문서팀 / 문서화 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/junhyuk-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "junhyuk-model-sheet-v1.webp"
+      ],
+      "sha256": "2000552ff9c3044059d3c51b13e31f4347ba80c1fb15e6cef0bc4fb498a2d12d",
+      "derivatives": {
+        "cutout": "derivatives/junhyuk-cutout.png",
+        "face": "derivatives/junhyuk-face.png",
+        "cutout_size": [
+          443,
+          1200
+        ],
+        "face_box": [
+          59,
+          0,
+          438,
+          379
+        ]
+      }
+    },
+    {
+      "stem": "arin",
+      "name": "아린",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 문서팀 / 번역 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/arin-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "arin-model-sheet-v1.webp"
+      ],
+      "sha256": "070996fc6b869d59c9526d49980293759612193d0a36c21d0ac99751b93f23c0",
+      "derivatives": {
+        "cutout": "derivatives/arin-cutout.png",
+        "face": "derivatives/arin-face.png",
+        "cutout_size": [
+          466,
+          1184
+        ],
+        "face_box": [
+          0,
+          0,
+          458,
+          458
+        ]
+      }
+    },
+    {
+      "stem": "gyeongmin",
+      "name": "경민",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 문서팀 / 교정 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/gyeongmin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "gyeongmin-model-sheet-v1.webp"
+      ],
+      "sha256": "fd7e9346b93af079f57339e202738beb8ecf005275f5a4c569f8396a8f07c6f2",
+      "derivatives": {
+        "cutout": "derivatives/gyeongmin-cutout.png",
+        "face": "derivatives/gyeongmin-face.png",
+        "cutout_size": [
+          376,
+          926
+        ],
+        "face_box": [
+          76,
+          0,
+          337,
+          261
+        ]
+      }
+    },
+    {
+      "stem": "hyewon",
+      "name": "혜원",
+      "dept": "기록·문서부",
+      "affiliation": "기록·문서부 문서팀 / 아카이브 관리 담당",
+      "sheet_file": "characters/04-records-sage.md",
+      "image_file": "characters/images/hyewon-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v2",
+      "superseded_files": [
+        "hyewon-model-sheet-v1.webp"
+      ],
+      "sha256": "c624a3753ec5af09c932eee2f1d7d0ddd91329ca7bee38a120603520cf19852e",
+      "derivatives": {
+        "cutout": "derivatives/hyewon-cutout.png",
+        "face": "derivatives/hyewon-face.png",
+        "cutout_size": [
+          374,
+          923
+        ],
+        "face_box": [
+          0,
+          0,
+          374,
+          374
+        ]
+      }
+    },
+    {
+      "stem": "lira",
+      "name": "리라",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 음악팀 / 음악 총괄 (부서장)",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/lira-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "390d1dad88802b4282d2ac6915cb6405f48b8d67b26b553200de0f4443cd2596",
+      "derivatives": {
+        "cutout": "derivatives/lira-cutout.png",
+        "face": "derivatives/lira-face.png",
+        "cutout_size": [
+          532,
+          1223
+        ],
+        "face_box": [
+          0,
+          0,
+          532,
+          532
+        ]
+      }
+    },
+    {
+      "stem": "gayul",
+      "name": "가율",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 음악팀 / 작사 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/gayul-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "40b42b0ade3fbfa7c042a1cd400c620716b01885e2d2333b596ced62099fd223",
+      "derivatives": {
+        "cutout": "derivatives/gayul-cutout.png",
+        "face": "derivatives/gayul-face.png",
+        "cutout_size": [
+          491,
+          1207
+        ],
+        "face_box": [
+          45,
+          0,
+          453,
+          408
+        ]
+      }
+    },
+    {
+      "stem": "seonwoo",
+      "name": "선우",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 음악팀 / 작곡 프롬프트 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/seonwoo-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "49fcf82ac210b232df277f063618e33ce60305115a65847e21787471ef893c46",
+      "derivatives": {
+        "cutout": "derivatives/seonwoo-cutout.png",
+        "face": "derivatives/seonwoo-face.png",
+        "cutout_size": [
+          486,
+          1045
+        ],
+        "face_box": [
+          18,
+          0,
+          486,
+          468
+        ]
+      }
+    },
+    {
+      "stem": "haerin",
+      "name": "해린",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 음악팀 / 편곡 아이디어 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/haerin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "434fb7618bbd20962299df3a900b6a9629d20590d0dee9ff473365f53d856c84",
+      "derivatives": {
+        "cutout": "derivatives/haerin-cutout.png",
+        "face": "derivatives/haerin-face.png",
+        "cutout_size": [
+          616,
+          878
+        ],
+        "face_box": [
+          30,
+          0,
+          591,
+          561
+        ]
+      }
+    },
+    {
+      "stem": "jeongmin",
+      "name": "정민",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 음악팀 / 플레이리스트 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/jeongmin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "16ef7e72830b302d319bd84d0005c0a6dd89f0a7e54c9092c521dcd28b430afe",
+      "derivatives": {
+        "cutout": "derivatives/jeongmin-cutout.png",
+        "face": "derivatives/jeongmin-face.png",
+        "cutout_size": [
+          441,
+          923
+        ],
+        "face_box": [
+          9,
+          0,
+          347,
+          338
+        ]
+      }
+    },
+    {
+      "stem": "bomi",
+      "name": "보미",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 콘텐츠팀 / 콘텐츠 총괄",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/bomi-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d5ba891b959b153c5b7bc2119756cef700ab527e934854df71cd65d21763b90d",
+      "derivatives": {
+        "cutout": "derivatives/bomi-cutout.png",
+        "face": "derivatives/bomi-face.png",
+        "cutout_size": [
+          549,
+          913
+        ],
+        "face_box": [
+          67,
+          0,
+          491,
+          424
+        ]
+      }
+    },
+    {
+      "stem": "sihyun",
+      "name": "시현",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 콘텐츠팀 / 콘텐츠 기획 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/sihyun-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "8d1d6814de3b29566e73b36f7c0c0cce63d0178b8a62b50a9aee07e79f5bf651",
+      "derivatives": {
+        "cutout": "derivatives/sihyun-cutout.png",
+        "face": "derivatives/sihyun-face.png",
+        "cutout_size": [
+          455,
+          1171
+        ],
+        "face_box": [
+          0,
+          0,
+          455,
+          455
+        ]
+      }
+    },
+    {
+      "stem": "narae",
+      "name": "나래",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 콘텐츠팀 / 스토리텔링 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/narae-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "8cbb752f9144361ac4a8b0e22325c388943579bc356ee0b3b9621c2335367a4c",
+      "derivatives": {
+        "cutout": "derivatives/narae-cutout.png",
+        "face": "derivatives/narae-face.png",
+        "cutout_size": [
+          515,
+          1177
+        ],
+        "face_box": [
+          49,
+          0,
+          488,
+          439
+        ]
+      }
+    },
+    {
+      "stem": "woojin",
+      "name": "우진",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 콘텐츠팀 / SNS 콘텐츠 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/woojin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "a60877382bfabcc5ac92150dc745aa96db1ada149fb9cc553e40cb8d25a84e79",
+      "derivatives": {
+        "cutout": "derivatives/woojin-cutout.png",
+        "face": "derivatives/woojin-face.png",
+        "cutout_size": [
+          485,
+          902
+        ],
+        "face_box": [
+          39,
+          0,
+          447,
+          408
+        ]
+      }
+    },
+    {
+      "stem": "dasom",
+      "name": "다솜",
+      "dept": "음악·콘텐츠부",
+      "affiliation": "음악·콘텐츠부 콘텐츠팀 / 소통 아이디어 담당",
+      "sheet_file": "characters/05-music-spirit.md",
+      "image_file": "characters/images/dasom-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "e354a97b05356017ef531e90cd6be9887e52c524bff1120f0110a999e8f60e91",
+      "derivatives": {
+        "cutout": "derivatives/dasom-cutout.png",
+        "face": "derivatives/dasom-face.png",
+        "cutout_size": [
+          471,
+          1146
+        ],
+        "face_box": [
+          28,
+          0,
+          450,
+          422
+        ]
+      }
+    },
+    {
+      "stem": "sora",
+      "name": "소라",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 운영팀 / 운영 총괄 (부서장)",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/sora-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "09dfef1b1f7f62c3d209caf40ef61139fd2273a1b96bead9b88ac96de05c0398",
+      "derivatives": {
+        "cutout": "derivatives/sora-cutout.png",
+        "face": "derivatives/sora-face.png",
+        "cutout_size": [
+          668,
+          940
+        ],
+        "face_box": [
+          195,
+          7,
+          617,
+          429
+        ]
+      }
+    },
+    {
+      "stem": "yujeong",
+      "name": "유정",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 운영팀 / 일정 관리",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/yujeong-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "ac3639bf15dc613bc60c63272e9e7bdedaa57e7c9f7df953fb455cc0dc0062d6",
+      "derivatives": {
+        "cutout": "derivatives/yujeong-cutout.png",
+        "face": "derivatives/yujeong-face.png",
+        "cutout_size": [
+          593,
+          931
+        ],
+        "face_box": [
+          93,
+          0,
+          544,
+          451
+        ]
+      }
+    },
+    {
+      "stem": "minjae",
+      "name": "민재",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 운영팀 / 연락·소통",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/minjae-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "29d258cae9d7f9661c1a065ded650ed95c7edff44b0d28a8b350f373fb3fb4ab",
+      "derivatives": {
+        "cutout": "derivatives/minjae-cutout.png",
+        "face": "derivatives/minjae-face.png",
+        "cutout_size": [
+          620,
+          874
+        ],
+        "face_box": [
+          0,
+          0,
+          620,
+          620
+        ]
+      }
+    },
+    {
+      "stem": "seoyeon",
+      "name": "서연",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 운영팀 / 예약·준비",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/seoyeon-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "e91275487b8f81b3d1cac6dff8b8ad0819ce42c38bd0858b18613b10b1b48f12",
+      "derivatives": {
+        "cutout": "derivatives/seoyeon-cutout.png",
+        "face": "derivatives/seoyeon-face.png",
+        "cutout_size": [
+          558,
+          1152
+        ],
+        "face_box": [
+          0,
+          0,
+          558,
+          558
+        ]
+      }
+    },
+    {
+      "stem": "junyoung",
+      "name": "준영",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 운영팀 / 알림 관리",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/junyoung-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "6674542a6ec68a51418091935e1abd11e9d95fe2fd922619f6b995e635225941",
+      "derivatives": {
+        "cutout": "derivatives/junyoung-cutout.png",
+        "face": "derivatives/junyoung-face.png",
+        "cutout_size": [
+          474,
+          928
+        ],
+        "face_box": [
+          77,
+          0,
+          422,
+          345
+        ]
+      }
+    },
+    {
+      "stem": "gangmin",
+      "name": "강민",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 지원팀 / 지원 총괄",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/gangmin-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "b0f0ef7cf25b7613c878c591abcae8341c88e79c2fbb483b90b70a66629a9193",
+      "derivatives": {
+        "cutout": "derivatives/gangmin-cutout.png",
+        "face": "derivatives/gangmin-face.png",
+        "cutout_size": [
+          653,
+          930
+        ],
+        "face_box": [
+          157,
+          0,
+          584,
+          427
+        ]
+      }
+    },
+    {
+      "stem": "hyeonseo",
+      "name": "현서",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 지원팀 / 정보탐색 지원",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/hyeonseo-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "b046c5b7579e41426dd4e83fbecfb217b61645fddcd1aabfb3a079fc4d13a7d1",
+      "derivatives": {
+        "cutout": "derivatives/hyeonseo-cutout.png",
+        "face": "derivatives/hyeonseo-face.png",
+        "cutout_size": [
+          608,
+          895
+        ],
+        "face_box": [
+          44,
+          0,
+          557,
+          513
+        ]
+      }
+    },
+    {
+      "stem": "dohyun",
+      "name": "도현",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 지원팀 / 코드 지원",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/dohyun-model-sheet.webp",
+      "image_size": [
+        1792,
+        1344
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "d6c199c68c26a5829e3bbf33100bc1804785456eab8b9196d0aeb4566aca628c",
+      "derivatives": {
+        "cutout": "derivatives/dohyun-cutout.png",
+        "face": "derivatives/dohyun-face.png",
+        "cutout_size": [
+          590,
+          934
+        ],
+        "face_box": [
+          127,
+          0,
+          556,
+          429
+        ]
+      }
+    },
+    {
+      "stem": "nayun",
+      "name": "나윤",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 지원팀 / 디자인 지원",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/nayun-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "9aad354cca2ba36f8ea8654f47f9c6fd8b7a44201b4fbde857642278a682cbe5",
+      "derivatives": {
+        "cutout": "derivatives/nayun-cutout.png",
+        "face": "derivatives/nayun-face.png",
+        "cutout_size": [
+          535,
+          1100
+        ],
+        "face_box": [
+          0,
+          0,
+          535,
+          535
+        ]
+      }
+    },
+    {
+      "stem": "jaemin",
+      "name": "재민",
+      "dept": "운영·지원부",
+      "affiliation": "운영·지원부 지원팀 / 긴급 투입",
+      "sheet_file": "characters/06-ops-dwarf.md",
+      "image_file": "characters/images/jaemin-model-sheet.webp",
+      "image_size": [
+        1408,
+        1760
+      ],
+      "approved_version": "v1",
+      "superseded_files": [],
+      "sha256": "1323fb0c2e1b8c324518922ae02ec75a00e33ba35551ef2cf80aa7626d9366b2",
+      "derivatives": {
+        "cutout": "derivatives/jaemin-cutout.png",
+        "face": "derivatives/jaemin-face.png",
+        "cutout_size": [
+          485,
+          1204
+        ],
+        "face_box": [
+          0,
+          0,
+          485,
+          485
+        ]
+      }
+    }
+  ]
+}
