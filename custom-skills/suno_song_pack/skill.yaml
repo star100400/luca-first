@@ -1,0 +1,8 @@
+name: "suno_song_pack"
+title: "Suno 곡 팩"
+description: "Suno에 붙여넣을 Title, Style, Lyrics 3블록 곡 팩을 확정 형식으로 만들 때 사용한다."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

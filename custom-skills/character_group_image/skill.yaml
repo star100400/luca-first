@@ -1,0 +1,8 @@
+name: "character_group_image"
+title: "캐릭터 단체샷 제작과 검수"
+description: "정해진 인원의 캐릭터 단체샷이나 그룹 합성 이미지를 만들 때 전원 포함과 컷아웃 품질을 검수하는 데 사용한다."
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
